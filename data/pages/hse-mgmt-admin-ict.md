@@ -1,11 +1,15 @@
 # HSE jobs - Management/Admin/ICT
 URL: https://about.hse.ie/jobs/job-search/?category=management%2Fadmin%2Fict
-Fetched: 2026-11-19T20:34:27+00:00
+Fetched: 2026-11-23T16:02:28+00:00
 Status: ok (HTTP 200), pages read: 4
 
 ## Job-like links
-- [Pensions Manager, Pensions Quality & Standards (Grade VIII) NRS15658](https://about.hse.ie/jobs/job-search/pensions-manager-pensions-quality-standards-grade-viii-nrs15658/)
 - [Grade VII Project Manager NRS15684](https://about.hse.ie/jobs/job-search/grade-vii-project-manager-nrs15684/)
+- [Head of Planning and Portfolio Management, General manager TT7426](https://about.hse.ie/jobs/job-search/head-of-planning-and-portfolio-management-general-manager-tt7426/)
+- [Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195](https://about.hse.ie/jobs/job-search/quality-and-patient-safety-qps-advisor-grade-vii-supplementary-panel-grad-vii-hsemw26195/)
+- [Corlann South Disability Sector Manager CORL106770](https://about.hse.ie/jobs/job-search/corlann-south-disability-sector-manager-corl106770/)
+- [Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190](https://about.hse.ie/jobs/job-search/expression-of-interest-grade-to-grade-grade-vii-integrated-healthcare-area-managers-office-oifig-bhainisteoir-an-cheantair-curam-slainte-comhthaite-grad-vii-hsemw26190/)
+- [Pensions Manager, Pensions Quality & Standards (Grade VIII) NRS15658](https://about.hse.ie/jobs/job-search/pensions-manager-pensions-quality-standards-grade-viii-nrs15658/)
 - [General Manager, ICT Audit NRS15686](https://about.hse.ie/jobs/job-search/general-manager-ict-audit-nrs15686/)
 - [Finance Analyst (Grade VII) NRS15687](https://about.hse.ie/jobs/job-search/finance-analyst-grade-vii-nrs15687/)
 - [Grade VII Head of Service Office, Older Persons Services HSEMW31326](https://about.hse.ie/jobs/job-search/grade-vii-head-of-service-office-older-persons-services-hsemw31326/)
@@ -13,12 +17,10 @@ Status: ok (HTTP 200), pages read: 4
 - [Grade VIII HR Information Systems and Analytics Manager 106487 - Amended](https://about.hse.ie/jobs/job-search/grade-viii-hr-information-systems-and-analytics-manager-106487/)
 - [Regional Director of People DSE1412026](https://about.hse.ie/jobs/job-search/regional-director-of-people-dse1412026/)
 - [Regional Technology Transformation Lead TT7326](https://about.hse.ie/jobs/job-search/regional-technology-transformation-lead-tt7326/)
-- [HR General Manager Employee Relations/Industrial Relations Human Resources Executive HSEMW30626 Repost](https://about.hse.ie/jobs/job-search/hr-general-manager-employee-relationsindustrial-relations-human-resources-executive-hsemw30626-repost/)
 - [Grade VI Human Resources Section Officer NRS15677 AMENDED](https://about.hse.ie/jobs/job-search/grade-vi-human-resources-section-officer-nrs15677/)
 - [Regional Project Management Office PMO Lead Dublin North East – One Health Record TT7226](https://about.hse.ie/jobs/job-search/regional-project-management-office-pmo-lead-dublin-north-east-one-health-record-tt7226/)
 - [Programme Manager PMNCPD2](https://about.hse.ie/jobs/job-search/programme-manager-pmncpd2/)
 - [Interim Chief Information Officer NRS15698](https://about.hse.ie/jobs/job-search/interim-chief-information-officer-nrs15698/)
-- [EOI Grade VII, HSE National Staff Bank RRR091126 - Amended](https://about.hse.ie/jobs/job-search/eoi-grade-vii-hse-national-staff-bank-rrr091126/)
 - [Electronic Health Record (EHR) Application Principal Trainer/Application Analyst Grade V 106336](https://about.hse.ie/jobs/job-search/106336/)
 - [Area Library Manager NRS15641](https://about.hse.ie/jobs/job-search/area-library-manager-nrs15641/)
 - [General Manager, Planning NRS15678](https://about.hse.ie/jobs/job-search/general-manager-planning-nrs15678/)
@@ -27,7 +29,6 @@ Status: ok (HTTP 200), pages read: 4
 - [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 - [Assistant Director of Human Resources & Training HX26100](https://about.hse.ie/jobs/job-search/assistant-director-of-human-resources-training-hx26100/)
 - [Grade VII Data and Digital Communications Operations Lead TANDT6926 Extended](https://about.hse.ie/jobs/job-search/grade-vii-data-and-digital-communications-operations-lead-tandt6926/)
-- [Grade VII Notify Digital Communications Product Owner TT7126](https://about.hse.ie/jobs/job-search/grade-vii-notify-digital-communications-product-owner-tt7126/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?category=management%2Fadmin%2Fict ---
@@ -53,11 +54,69 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 37 results
+Showing 1 to 10 of 40 results
 
 In:
 
 management/admin/ict
+Grade VII Project Manager NRS15684
+
+Category: Management/Admin/ICT
+
+County: Limerick, Cork
+
+Date posted: 23 November 2026
+:
+Head of Planning and Portfolio Management, General manager TT7426
+
+Category: Management/Admin/ICT
+
+County: All
+
+Date posted: 23 November 2026
+:
+Electronic Health Record (EHR) Senior Application Analyst - Grade VI 106854
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 20 November 2026
+:
+Electronic Health Record (EHR) Learning Management System Application Support Grade IV 106756
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 20 November 2026
+:
+Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 20 November 2026
+:
+Corlann South Disability Sector Manager CORL106770
+
+Category: Management/Admin/ICT
+
+County: Cork
+
+Date posted: 20 November 2026
+:
+Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 20 November 2026
+:
 Grade VI HSE Mid West HIPE Supervisor HSEMW31226
 
 Advertisement Type: Internal and Confined competition
@@ -83,66 +142,6 @@ Category: Management/Admin/ICT
 County: Mayo, Donegal
 
 Date posted: 19 November 2026
-:
-Grade VII Project Manager NRS15684
-
-Category: Management/Admin/ICT
-
-County: Limerick, Cork
-
-Date posted: 19 November 2026
-:
-General Manager, ICT Audit NRS15686
-
-Category: Management/Admin/ICT
-
-County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
-:
-Finance Analyst (Grade VII) NRS15687
-
-Category: Management/Admin/ICT
-
-County: Kildare
-
-Date posted: 19 November 2026
-:
-Grade VII Head of Service Office, Older Persons Services HSEMW31326
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Limerick
-
-Date posted: 19 November 2026
-:
-Grade VII Respite and Personalised Budgets Coordinator DNE26222
-
-Category: Management/Admin/ICT
-
-County: Monaghan, Meath, Louth, Dublin North, Cavan
-
-Date posted: 19 November 2026
-:
-Grade VI Integrated Service Lead Office DNE26216
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Dublin North
-
-Date posted: 18 November 2026
-:
-Grade VIII HR Information Systems and Analytics Manager 106487 - Amended
-
-Category: Management/Admin/ICT
-
-County: Dublin North
-
-Date posted: 17 November 2026
 :
 Previous
 Page
@@ -217,11 +216,63 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 20 of 37 results
+Showing 11 to 20 of 40 results
 
 In:
 
 management/admin/ict
+General Manager, ICT Audit NRS15686
+
+Category: Management/Admin/ICT
+
+County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
+
+Date posted: 19 November 2026
+:
+Finance Analyst (Grade VII) NRS15687
+
+Category: Management/Admin/ICT
+
+County: Kildare
+
+Date posted: 19 November 2026
+:
+Grade VII Head of Service Office, Older Persons Services HSEMW31326
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Limerick
+
+Date posted: 19 November 2026
+:
+Grade VII Respite and Personalised Budgets Coordinator DNE26222
+
+Category: Management/Admin/ICT
+
+County: Monaghan, Meath, Louth, Dublin North, Cavan
+
+Date posted: 19 November 2026
+:
+Grade VI Integrated Service Lead Office DNE26216
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Dublin North
+
+Date posted: 18 November 2026
+:
+Grade VIII HR Information Systems and Analytics Manager 106487 - Amended
+
+Category: Management/Admin/ICT
+
+County: Dublin North
+
+Date posted: 17 November 2026
+:
 Regional Director of People DSE1412026
 
 Category: Management/Admin/ICT
@@ -253,58 +304,6 @@ Category: Management/Admin/ICT
 County: All
 
 Date posted: 17 November 2026
-:
-Clinical Lead National Office of Acute Access and Equity CRO26AAE
-
-Category: Management/Admin/ICT
-
-County: All
-
-Date posted: 17 November 2026
-:
-Clinical Lead National Office of Integrated Service Design CRO26ISD
-
-Category: Management/Admin/ICT
-
-County: All
-
-Date posted: 17 November 2026
-:
-HR General Manager Employee Relations/Industrial Relations Human Resources Executive HSEMW30626 Repost
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Limerick
-
-Date posted: 17 November 2026
-:
-Grade V EOISE002 - Amended
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Kilkenny
-
-Date posted: 17 November 2026
-:
-Administrative Assistant (Corlann) 106650
-
-Category: Management/Admin/ICT
-
-County: Roscommon
-
-Date posted: 16 November 2026
-:
-Grade VI Human Resources Section Officer NRS15677 AMENDED
-
-Category: Management/Admin/ICT
-
-County: Leitrim
-
-Date posted: 16 November 2026
 :
 Previous
 Page
@@ -379,11 +378,53 @@ County
 Contract type
 Health Region
 Reset results
-Showing 21 to 30 of 37 results
+Showing 21 to 30 of 40 results
 
 In:
 
 management/admin/ict
+Clinical Lead National Office of Acute Access and Equity CRO26AAE
+
+Category: Management/Admin/ICT
+
+County: All
+
+Date posted: 17 November 2026
+:
+Clinical Lead National Office of Integrated Service Design CRO26ISD
+
+Category: Management/Admin/ICT
+
+County: All
+
+Date posted: 17 November 2026
+:
+Grade V EOISE002 - Amended
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Kilkenny
+
+Date posted: 17 November 2026
+:
+Administrative Assistant (Corlann) 106650
+
+Category: Management/Admin/ICT
+
+County: Roscommon
+
+Date posted: 16 November 2026
+:
+Grade VI Human Resources Section Officer NRS15677 AMENDED
+
+Category: Management/Admin/ICT
+
+County: Leitrim
+
+Date posted: 16 November 2026
+:
 Administrator Corlann Disability Services 106754
 
 Category: Management/Admin/ICT
@@ -427,48 +468,6 @@ Category: Management/Admin/ICT
 County: Tipperary, Sligo, Offaly, Meath, Louth, Limerick, Leitrim, Kerry, Galway, Dublin, Cork, Kilkenny
 
 Date posted: 12 November 2026
-:
-EOI Grade VII, HSE National Staff Bank RRR091126 - Amended
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Leitrim
-
-Date posted: 11 November 2026
-:
-Electronic Health Record (EHR) Application Principal Trainer/Application Analyst Grade V 106336
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 10 November 2026
-:
-Area Library Manager NRS15641
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 10 November 2026
-:
-General Manager, Planning NRS15678
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 10 November 2026
-:
-Grade VIII Contract Data Unit Manager (CDU) NRS15644
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 10 November 2026
 :
 Previous
 Page
@@ -543,11 +542,43 @@ County
 Contract type
 Health Region
 Reset results
-Showing 31 to 37 of 37 results
+Showing 31 to 40 of 40 results
 
 In:
 
 management/admin/ict
+Electronic Health Record (EHR) Application Principal Trainer/Application Analyst Grade V 106336
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 10 November 2026
+:
+Area Library Manager NRS15641
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 10 November 2026
+:
+General Manager, Planning NRS15678
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 10 November 2026
+:
+Grade VIII Contract Data Unit Manager (CDU) NRS15644
+
+Category: Management/Admin/ICT
+
+County: Dublin
+
+Date posted: 10 November 2026
+:
 Grade VIII, Procurement Manager, Application Service NRS15680
 
 Category: Management/Admin/ICT
@@ -591,14 +622,6 @@ Category: Management/Admin/ICT
 County: Dublin
 
 Date posted: 6 November 2026
-:
-Grade VII Notify Digital Communications Product Owner TT7126
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 28 October 2026
 :
 Person in Charge (Disability) ABILITY
 

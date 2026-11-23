@@ -1,6 +1,6 @@
 # HSE jobs - Tipperary
 URL: https://about.hse.ie/jobs/job-search/?county=Tipperary
-Fetched: 2026-11-19T20:33:54+00:00
+Fetched: 2026-11-23T16:01:55+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

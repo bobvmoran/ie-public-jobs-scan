@@ -1,6 +1,6 @@
 # Staffline jobs - Republic of Ireland
 URL: https://stafflinerecruit.com/jobs?country%5B0%5D=Republic%20of%20Ireland
-Fetched: 2026-11-19T20:36:56+00:00
+Fetched: 2026-11-23T16:04:55+00:00
 Status: ok (HTTP 200), pages read: 11
 
 ## Job-like links
@@ -12,25 +12,22 @@ Status: ok (HTTP 200), pages read: 11
 - [Clerical Officer | Naas | HR Dept (job reference J1263_1795086437) Contract (6-12 months) Admin and Secretarial Kildare €30000 - €34000 per annum Apply now](https://stafflinerecruit.com/job/1795086437-clerical-officer-naas-hr-dept)
 - [Customer Service Specialist | Dublin 12 (job reference J4059_1793710943) Permanent Admin and Secretarial Dublin South, Dublin €32000 - €35000 per annum Apply now](https://stafflinerecruit.com/job/1793710943-customer-service-specialist-dublin-12)
 - [Design Engineer | Hybrid (job reference J4076_1794495891) Contract Engineering Cork €51000 - €60000 per annum + negotiable DOE see info below Apply now](https://stafflinerecruit.com/job/1794495892-design-engineer-hybrid)
-- [Electric Design Engineer (job reference J4050_1793615199) Permanent Engineering Dundalk, Louth Apply now](https://stafflinerecruit.com/job/1793615199-electric-design-engineer)
 - [Electric Design Engineer (job reference J4050_1794490030) Permanent Engineering Dundalk, Louth €50000 - €60000 per annum Apply now](https://stafflinerecruit.com/job/1794490030-electric-design-engineer)
 - [Health and Safety Officer (job reference J4083_1794493514) Permanent Health and Safety Limerick €40000 - €50000 per annum Apply now](https://stafflinerecruit.com/job/1794493515-health-and-safety-officer)
 - [HR Administration Officer (job reference J4089_1795001204) Permanent Human Resources and Personnel Thurles, Tipperary €35000 - €40000 per annum Apply now](https://stafflinerecruit.com/job/1795001204-hr-administration-officer)
 - [Hygiene Manager (job reference J4095_1795094172) Permanent Manufacturing and Production Navan, Meath Up to €21 per hour Apply now](https://stafflinerecruit.com/job/1795094173-hygiene-manager)
 - [Information Governance and Compliance Coordinator (job reference J3838_1793378011) Permanent Admin and Secretarial Dublin €51000 - €63000 per annum + see below for additional benefits Apply now](https://stafflinerecruit.com/job/1793378011-information-governance-and-compliance-coordinator)
-- [Infrastructure Protection Engineer (job reference J40276_1794463899) Permanent Engineering Cork €54000 - €67000 per annum + negotiable DOE see info below Apply now](https://stafflinerecruit.com/job/1794463899-infrastructure-protection-engineer)
 - [Junior QA Technologist (job reference J4063_1793796969) Permanent FMCG Tipperary €35000 - €40000 per annum Apply now](https://stafflinerecruit.com/job/1793796969-junior-qa-technologist)
 - [Mechanical Design Engineer - Automation (job reference J4085_1794895913) Permanent Engineering Dundalk, Louth €50000 - €58000 per annum Apply now](https://stafflinerecruit.com/job/1794895913-mechanical-design-engineer-automation)
 - [Office Support Manager (job reference 741963_1794846792) Permanent Travel and Tourism Dundalk, Louth €35000 - €42000 per annum Apply now](https://stafflinerecruit.com/job/1794846792-office-support-manager)
+- [Pipeline Protection Engineer (job reference J40276_1794463899) Permanent Engineering Cork €54000 - €67000 per annum + negotiable DOE see info below Apply now](https://stafflinerecruit.com/job/1794463899-infrastructure-protection-engineer)
 - [Procurement Administrator | Dublin 22 (job reference J4079_1794417553) Permanent Engineering Dublin South, Dublin Up to €35000 per annum Apply now](https://stafflinerecruit.com/job/1794417553-procurement-administrator-dublin-22)
-- [PROJECT MANAGEMENT COORDINATOR (MODULAR) (job reference J4053_1793616600) Permanent (ASAP) Building and Construction Dundalk, Louth Apply now](https://stafflinerecruit.com/job/1793616600-project-management-coordinator-modular)
 - [Project Manager (Modular) (job reference J4051_1793615491) Permanent (ASAP) Building and Construction Dundalk, Louth €65000 - €75000 per annum Apply now](https://stafflinerecruit.com/job/1793615491-project-manager-modular)
 - [Retail Store Manager (job reference J4037_1793269616) Permanent Retail Dublin South, Dublin €38000 - €40000 per annum Apply now](https://stafflinerecruit.com/job/1793269616-retail-store-manager)
 - [Retail Store Manager (job reference J4037_1793357679) Permanent Retail Dublin South, Dublin €38000 - €40000 per annum Apply now](https://stafflinerecruit.com/job/1793357680-retail-store-manager)
 - [Sales & Marketing Manager (job reference J4078_1794491643) Permanent Hospitality and Catering Leitrim Apply now](https://stafflinerecruit.com/job/1794491643-sales-marketing-manager)
 - [Senior/Lead Design Engineer (Mechanical or Electrical) (job reference J2942_1794493661) Temporary (12 months +) Engineering Leinster €70000 - €800000 per annum Apply now](https://stafflinerecruit.com/job/1794493662-design-lead-senior-design-engineer-mechanical-electrical)
 - [Stores Technician and Procurement Support (job reference DWSHC1611_1794895905) Permanent Engineering Cork €35000 - €40000 per annum + Parking, uplift in annual leave, bonus Apply now](https://stafflinerecruit.com/job/1794895905-stores-technician-and-procurement-support)
-- [Technical Support CAD Specialist (job reference J3990_1793882866) Permanent Engineering Dublin South, Dublin €35000 - €40000 per annum + DOE Apply now](https://stafflinerecruit.com/job/1793882866-technical-support-cad-specialist)
 
 ## Page text
 --- page 1: https://stafflinerecruit.com/jobs?country%5B0%5D=Republic%20of%20Ireland ---
@@ -60,7 +57,7 @@ Industry
 All industries
 Location
 All locations
-Showing: 1 - 9 of 94 vacancies for jobs in Republic of Ireland
+Showing: 1 - 9 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
 Accounts & Office Coordinator
@@ -97,6 +94,15 @@ Cork
 Apply now
 Save job
 : Artic Driver
+Assistant to CEO | Public Sector
+(job reference J4102_1795196577)
+Permanent
+Public Sector and Government
+Dublin City Centre, Dublin
+Up to €32000 per annum
+Apply now
+Save job
+: Assistant to CEO | Public Sector
 BIM Engineer
 (job reference J4052_1793615760)
 Permanent (ASAP)
@@ -132,15 +138,6 @@ Up to €40000 per annum
 Apply now
 Save job
 : Business Development Manager - Food
-Cell Leader/Team Leader
-(job reference BEL-TL_1794580511)
-Temporary
-Manufacturing and Production
-Longford
-€16.21 - €17.50 per hour + holidays, free parking
-Apply now
-Save job
-: Cell Leader/Team Leader
 1
 2
 3
@@ -211,9 +208,18 @@ Industry
 All industries
 Location
 All locations
-Showing: 10 - 18 of 94 vacancies for jobs in Republic of Ireland
+Showing: 10 - 18 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
+Cell Leader/Team Leader
+(job reference BEL-TL_1794580511)
+Temporary
+Manufacturing and Production
+Longford
+€16.21 - €17.50 per hour + holidays, free parking
+Apply now
+Save job
+: Cell Leader/Team Leader
 Clerical Officer | Healthcare | Dublin 8
 (job reference J4091_1795007297)
 Temporary (6-12 months)
@@ -240,15 +246,15 @@ Galway
 Apply now
 Save job
 : Construction Counter Shop Assistant
-Credit Control Administrator
-(job reference LC1332_1794231492)
+Customer Service Administrator | Dublin 12
+(job reference J4105_1795438005)
 Permanent
 Admin and Secretarial
 Dublin South, Dublin
-€34000 - €36000 per annum
+Up to €33150 per annum
 Apply now
 Save job
-: Credit Control Administrator
+: Customer Service Administrator | Dublin 12
 Customer Service Specialist | Dublin 12
 (job reference J4059_1793710943)
 Permanent
@@ -259,19 +265,19 @@ Apply now
 Save job
 : Customer Service Specialist | Dublin 12
 Day Care Oncology Nurse
+(job reference J3861_1793708254)
+Permanent
+Medical and Nursing
+Dublin South, Dublin
+Apply now
+Save job
+: Day Care Oncology Nurse
+Day Care Oncology Nurse
 (job reference J3861_1793790652)
 Permanent
 Medical and Nursing
 Dublin South, Dublin
 €45000 - €60000 per annum
-Apply now
-Save job
-: Day Care Oncology Nurse
-Day Care Oncology Nurse
-(job reference J3861_1793708254)
-Permanent
-Medical and Nursing
-Dublin South, Dublin
 Apply now
 Save job
 : Day Care Oncology Nurse
@@ -284,15 +290,6 @@ Dublin
 Apply now
 Save job
 : Dental Hygienist
-Design Engineer | Hybrid
-(job reference J4076_1794495891)
-Contract
-Engineering
-Cork
-€51000 - €60000 per annum + negotiable DOE see info below
-Apply now
-Save job
-: Design Engineer | Hybrid
 Previous Page
 1
 2
@@ -364,17 +361,18 @@ Industry
 All industries
 Location
 All locations
-Showing: 19 - 27 of 94 vacancies for jobs in Republic of Ireland
+Showing: 19 - 27 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
-Document Controller
-(job reference J4054_1793617141)
-Permanent (ASAP)
-Building and Construction
-Dundalk, Louth
+Design Engineer | Hybrid
+(job reference J4076_1794495891)
+Contract
+Engineering
+Cork
+€51000 - €60000 per annum + negotiable DOE see info below
 Apply now
 Save job
-: Document Controller
+: Design Engineer | Hybrid
 Driver Merchandiser
 (job reference J4060_1793716227)
 Permanent
@@ -393,14 +391,6 @@ Apply now
 Save job
 : DRIVERS REQUIRED | HGV CLASS 1 & HGV CLASS 2
 Electric Design Engineer
-(job reference J4050_1793615199)
-Permanent
-Engineering
-Dundalk, Louth
-Apply now
-Save job
-: Electric Design Engineer
-Electric Design Engineer
 (job reference J4050_1794490030)
 Permanent
 Engineering
@@ -418,15 +408,6 @@ Apply now
 Save job
 : Experienced Travel Agent
 Forklift Driver
-(job reference BEL/FLD_1795092262)
-Permanent (On Going)
-Manufacturing and Production
-Longford
-Up to €16.15 per hour + Onsite Canteen, Free Parking
-Apply now
-Save job
-: Forklift Driver
-Forklift Driver
 (job reference BEN/FLD_1795092368)
 Permanent
 Manufacturing and Production
@@ -435,8 +416,17 @@ Naas, Kildare
 Apply now
 Save job
 : Forklift Driver
+Forklift Driver
+(job reference BEL/FLD_1795092262)
+Permanent (On Going)
+Manufacturing and Production
+Longford
+Up to €16.15 per hour + Onsite Canteen, Free Parking
+Apply now
+Save job
+: Forklift Driver
 Forklift Driver/General Operative
-(job reference INDCRK24_1794216523)
+(job reference INDCRK24_1795173900)
 Temporary
 Manufacturing and Production
 Cork
@@ -444,6 +434,15 @@ Up to €15.28 per hour
 Apply now
 Save job
 : Forklift Driver/General Operative
+Forklift Driving Roles North County Dublin
+(job reference J3821_1794935747)
+Temporary
+FMCG
+Dublin North, Dublin
+€17.00 - €17.85 per annum
+Apply now
+Save job
+: Forklift Driving Roles North County Dublin
 Previous Page
 1
 2
@@ -515,18 +514,9 @@ Industry
 All industries
 Location
 All locations
-Showing: 28 - 36 of 94 vacancies for jobs in Republic of Ireland
+Showing: 28 - 36 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
-Forklift Driving Roles North County Dublin
-(job reference J3821_1794935747)
-Temporary
-FMCG
-Dublin North, Dublin
-€17.00 - €17.85 per annum
-Apply now
-Save job
-: Forklift Driving Roles North County Dublin
 Furniture Assembler
 (job reference J3918_1794407957)
 Temporary
@@ -537,20 +527,20 @@ Apply now
 Save job
 : Furniture Assembler
 General Operative
-(job reference INDCRK24_1794396572)
-Temporary
-FMCG
-Cork
-Up to €14.15 per hour
-Apply now
-Save job
-: General Operative
-General Operative
 (job reference BAIL-GO_1794992660)
 Permanent (Ongoing)
 Manufacturing and Production
 Clondalkin, Dublin
 Up to €20.80 per hour
+Apply now
+Save job
+: General Operative
+General Operative
+(job reference INDCRK24_1794396572)
+Temporary
+FMCG
+Cork
+Up to €14.15 per hour
 Apply now
 Save job
 : General Operative
@@ -563,6 +553,23 @@ Up to €15.00 per hour
 Apply now
 Save job
 : General Operative
+General Operative
+(job reference J4056_1795175001)
+Permanent (ASAP)
+Building and Construction
+Dundalk, Louth
+Up to €16 per hour
+Apply now
+Save job
+: General Operative
+General Operative
+(job reference INDCRK25_1795188008)
+Temporary
+Manufacturing and Production
+Cork
+Apply now
+Save job
+: General Operative
 General Operative Drogheda
 (job reference DKN131126_1794585194)
 Temporary
@@ -571,29 +578,21 @@ Louth
 Apply now
 Save job
 : General Operative Drogheda
-General Operative/Forklift Driver
-(job reference INDCRK25_1793963318)
-Permanent
-Manufacturing and Production
-Cork
-Apply now
-Save job
-: General Operative/Forklift Driver
-General Operatives
-(job reference J4082_1794486413)
-Temporary
-Manufacturing and Production
-Roscommon
-€14.15 - €16.00 per annum + Overtime
-Apply now
-Save job
-: General Operatives
 General Operatives
 (job reference J3884_1794218552)
 Temporary
 Manufacturing and Production
 Leitrim
 Up to €14.15 per hour + Overtime
+Apply now
+Save job
+: General Operatives
+General Operatives
+(job reference J4082_1794486413)
+Temporary
+Manufacturing and Production
+Roscommon
+€14.15 - €16.00 per annum + Overtime
 Apply now
 Save job
 : General Operatives
@@ -668,7 +667,7 @@ Industry
 All industries
 Location
 All locations
-Showing: 37 - 45 of 94 vacancies for jobs in Republic of Ireland
+Showing: 37 - 45 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
 Handyman/Facilities Operative
@@ -734,6 +733,14 @@ Up to €21 per hour
 Apply now
 Save job
 : Hygiene Manager
+Hygiene Supervisor - Weekends Only
+(job reference BEN/HYG_1795171777)
+Temporary
+Manufacturing and Production
+Naas, Kildare
+Apply now
+Save job
+: Hygiene Supervisor - Weekends Only
 Information Governance and Compliance Coordinator
 (job reference J3838_1793378011)
 Permanent
@@ -743,15 +750,6 @@ Dublin
 Apply now
 Save job
 : Information Governance and Compliance Coordinator
-Infrastructure Protection Engineer
-(job reference J40276_1794463899)
-Permanent
-Engineering
-Cork
-€54000 - €67000 per annum + negotiable DOE see info below
-Apply now
-Save job
-: Infrastructure Protection Engineer
 Previous Page
 3
 4
@@ -823,7 +821,7 @@ Industry
 All industries
 Location
 All locations
-Showing: 46 - 54 of 94 vacancies for jobs in Republic of Ireland
+Showing: 46 - 54 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
 Inventory Technician
@@ -977,9 +975,18 @@ Industry
 All industries
 Location
 All locations
-Showing: 55 - 63 of 94 vacancies for jobs in Republic of Ireland
+Showing: 55 - 63 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
+Medical Receptionist
+(job reference J3883_1795427556)
+Temporary (6 months +)
+Medical and Nursing
+Dublin City Centre, Dublin
+Up to €19 per hour
+Apply now
+Save job
+: Medical Receptionist
 Medical Secretary
 (job reference J2786_1795019461)
 Permanent
@@ -988,6 +995,14 @@ Mayo
 Apply now
 Save job
 : Medical Secretary
+Mixing Plant Operative - Carrickmacross, Co. Monaghan
+(job reference 789123_1795442025)
+Temporary
+Manufacturing and Production
+Carrickmacross, Monaghan
+Apply now
+Save job
+: Mixing Plant Operative - Carrickmacross, Co. Monaghan
 Mobile Phone Repair Technician
 (job reference MPRT1_1794325815)
 Permanent (Permanent)
@@ -1042,24 +1057,6 @@ Up to €15 per hour
 Apply now
 Save job
 : On call Reception | Arklow
-Procurement Administrator | Dublin 22
-(job reference J4079_1794417553)
-Permanent
-Engineering
-Dublin South, Dublin
-Up to €35000 per annum
-Apply now
-Save job
-: Procurement Administrator | Dublin 22
-Production Operative
-(job reference J4094_1795090684)
-Temporary
-Manufacturing and Production
-Dublin North, Dublin
-€15.00 - €15.50 per hour
-Apply now
-Save job
-: Production Operative
 Previous Page
 5
 6
@@ -1131,9 +1128,36 @@ Industry
 All industries
 Location
 All locations
-Showing: 64 - 72 of 94 vacancies for jobs in Republic of Ireland
+Showing: 64 - 72 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
+Part-Time Medical Secretary | Wexford
+(job reference J4101_1795193675)
+Permanent
+Admin and Secretarial
+Wexford
+Up to €17 per hour
+Apply now
+Save job
+: Part-Time Medical Secretary | Wexford
+Pipeline Protection Engineer
+(job reference J40276_1794463899)
+Permanent
+Engineering
+Cork
+€54000 - €67000 per annum + negotiable DOE see info below
+Apply now
+Save job
+: Pipeline Protection Engineer
+Procurement Administrator | Dublin 22
+(job reference J4079_1794417553)
+Permanent
+Engineering
+Dublin South, Dublin
+Up to €35000 per annum
+Apply now
+Save job
+: Procurement Administrator | Dublin 22
 Production Operative
 (job reference TAY123_1794993300)
 Temporary
@@ -1143,14 +1167,15 @@ Ashbourne, Meath
 Apply now
 Save job
 : Production Operative
-PROJECT MANAGEMENT COORDINATOR (MODULAR)
-(job reference J4053_1793616600)
-Permanent (ASAP)
-Building and Construction
-Dundalk, Louth
+Production Operative
+(job reference J4094_1795090684)
+Temporary
+Manufacturing and Production
+Dublin North, Dublin
+€15.00 - €15.50 per hour
 Apply now
 Save job
-: PROJECT MANAGEMENT COORDINATOR (MODULAR)
+: Production Operative
 Project Manager (Modular)
 (job reference J4051_1793615491)
 Permanent (ASAP)
@@ -1169,15 +1194,15 @@ Navan, Meath
 Apply now
 Save job
 : Quality Assurance / Technical Assistant
-Retail Sales Representatives
-(job reference J4047_1793353732)
+Reach and Counterbalance
+(job reference DWAN2311_1795426630)
 Permanent
-Retail
-Ennis, Clare
-€40000 - €55000 per annum
+Logistics Distribution and Supply Chain
+Dublin South, Dublin
+€23.00 - €25.00 per hour + Monday to Friday
 Apply now
 Save job
-: Retail Sales Representatives
+: Reach and Counterbalance
 Retail Store Manager
 (job reference J4037_1793269616)
 Permanent
@@ -1187,32 +1212,6 @@ Dublin South, Dublin
 Apply now
 Save job
 : Retail Store Manager
-Retail Store Manager
-(job reference J4037_1793357679)
-Permanent
-Retail
-Dublin South, Dublin
-€38000 - €40000 per annum
-Apply now
-Save job
-: Retail Store Manager
-Road Freight Forwarder
-(job reference J3850_1794377526)
-Permanent
-Logistics Distribution and Supply Chain
-Blanchardstown, Dublin
-€38000 - €40000 per annum + see info below
-Apply now
-Save job
-: Road Freight Forwarder
-Sales & Marketing Manager
-(job reference J4078_1794491643)
-Permanent
-Hospitality and Catering
-Leitrim
-Apply now
-Save job
-: Sales & Marketing Manager
 Previous Page
 6
 7
@@ -1284,9 +1283,35 @@ Industry
 All industries
 Location
 All locations
-Showing: 73 - 81 of 94 vacancies for jobs in Republic of Ireland
+Showing: 73 - 81 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
+Retail Store Manager
+(job reference J4037_1793357679)
+Permanent
+Retail
+Dublin South, Dublin
+€38000 - €40000 per annum
+Apply now
+Save job
+: Retail Store Manager
+Road Freight Forwarder
+(job reference J3850_1794377526)
+Permanent
+Logistics Distribution and Supply Chain
+Blanchardstown, Dublin
+€38000 - €40000 per annum + see info below
+Apply now
+Save job
+: Road Freight Forwarder
+Sales & Marketing Manager
+(job reference J4078_1794491643)
+Permanent
+Hospitality and Catering
+Leitrim
+Apply now
+Save job
+: Sales & Marketing Manager
 Sales Office Coordinator
 (job reference J4081_1794484222)
 Permanent
@@ -1305,15 +1330,6 @@ Apply now
 Save job
 : Sales Representative
 School Groundskeeper | Dublin 15
-(job reference J4030_1794993179)
-Permanent
-Trade and Services
-Dublin
-€30000 - €40000 per annum
-Apply now
-Save job
-: School Groundskeeper | Dublin 15
-School Groundskeeper | Dublin 15
 (job reference J4030_1793799409)
 Permanent
 Trade and Services
@@ -1331,6 +1347,15 @@ Dublin
 Apply now
 Save job
 : School Groundskeeper | Dublin 15
+School Groundskeeper | Dublin 15
+(job reference J4030_1794993179)
+Permanent
+Trade and Services
+Dublin
+€30000 - €40000 per annum
+Apply now
+Save job
+: School Groundskeeper | Dublin 15
 Seasonal General Operatives - Drogheda
 (job reference DRHF2_1794565508)
 Contract (Ongoing)
@@ -1340,33 +1365,6 @@ Up to €14.59 per hour + free parking,subsidised canteen,paid breaks
 Apply now
 Save job
 : Seasonal General Operatives - Drogheda
-Senior Loading Operative
-(job reference J4067_1793892805)
-Temporary
-Logistics Distribution and Supply Chain
-Nenagh, Tipperary
-€17 - €18 per hour
-Apply now
-Save job
-: Senior Loading Operative
-Senior/Lead Design Engineer (Mechanical or Electrical)
-(job reference J2942_1794493661)
-Temporary (12 months +)
-Engineering
-Leinster
-€70000 - €800000 per annum
-Apply now
-Save job
-: Senior/Lead Design Engineer (Mechanical or Electrical)
-Social Care Worker
-(job reference J3869_1795100069)
-Permanent
-Social Care
-Kildare
-€42000 - €50000 per annum
-Apply now
-Save job
-: Social Care Worker
 Previous Page
 7
 8
@@ -1438,9 +1436,36 @@ Industry
 All industries
 Location
 All locations
-Showing: 82 - 90 of 94 vacancies for jobs in Republic of Ireland
+Showing: 82 - 90 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
+Senior Loading Operative
+(job reference J4067_1793892805)
+Temporary
+Logistics Distribution and Supply Chain
+Nenagh, Tipperary
+€17 - €18 per hour
+Apply now
+Save job
+: Senior Loading Operative
+Senior/Lead Design Engineer (Mechanical or Electrical)
+(job reference J2942_1794493661)
+Temporary (12 months +)
+Engineering
+Leinster
+€70000 - €800000 per annum
+Apply now
+Save job
+: Senior/Lead Design Engineer (Mechanical or Electrical)
+Social Care Worker
+(job reference J3869_1795100069)
+Permanent
+Social Care
+Kildare
+€42000 - €50000 per annum
+Apply now
+Save job
+: Social Care Worker
 Social Care Worker
 (job reference J3948_1794487708)
 Permanent
@@ -1486,15 +1511,6 @@ Cork
 Apply now
 Save job
 : Stores Technician and Procurement Support
-Technical Support CAD Specialist
-(job reference J3990_1793882866)
-Permanent
-Engineering
-Dublin South, Dublin
-€35000 - €40000 per annum + DOE
-Apply now
-Save job
-: Technical Support CAD Specialist
 Transport Planner
 (job reference J3970_1793355606)
 Permanent
@@ -1503,24 +1519,6 @@ Tipperary
 Apply now
 Save job
 : Transport Planner
-Van Driver - Electrical Wholesale
-(job reference J3739_1794329732)
-Permanent
-Electronics
-Dundalk, Louth
-€15 - €15.00 per hour
-Apply now
-Save job
-: Van Driver - Electrical Wholesale
-Warehouse Operative
-(job reference INDCRK25_1794391245)
-Permanent
-Logistics Distribution and Supply Chain
-Cork
-Up to €14.80 per hour
-Apply now
-Save job
-: Warehouse Operative
 Previous Page
 7
 8
@@ -1592,15 +1590,42 @@ Industry
 All industries
 Location
 All locations
-Showing: 91 - 94 of 94 vacancies for jobs in Republic of Ireland
+Showing: 91 - 97 of 97 vacancies for jobs in Republic of Ireland
 View all vacancies
 Job results
-Warehouse Operative
-(job reference INDCRK25_1794391245)
+Van Driver - Dublin 9
+(job reference XEDOC - V1_1795180644)
 Permanent
 Logistics Distribution and Supply Chain
-Cork
-Up to €14.80 per hour
+Glasnevin, Dublin
+Up to €16.41 per hour
+Apply now
+Save job
+: Van Driver - Dublin 9
+Van Driver - Electrical Wholesale
+(job reference J3739_1794329732)
+Permanent
+Electronics
+Dundalk, Louth
+€15 - €15.00 per hour
+Apply now
+Save job
+: Van Driver - Electrical Wholesale
+Warehouse Co Ordinator
+(job reference DWJF2311_1795447041)
+Permanent
+Manufacturing and Production
+Dublin South, Dublin
+€21000 - €35000 per annum + Monday to Friday
+Apply now
+Save job
+: Warehouse Co Ordinator
+Warehouse Operative
+(job reference J4087_1794895901)
+Permanent
+Logistics Distribution and Supply Chain
+Ennis, Clare
+€30000 - €37000 per annum
 Apply now
 Save job
 : Warehouse Operative
@@ -1613,15 +1638,15 @@ Newbridge, Kildare
 Apply now
 Save job
 : Warehouse Operative
-Warehouse Operative
-(job reference J4087_1794895901)
+Warehouse Operative / Order pickerl
+(job reference Ware-OP_1795435634)
 Permanent
 Logistics Distribution and Supply Chain
-Ennis, Clare
-€30000 - €37000 per annum
+Coolock, Dublin
+€14.3 - €14.65 per hour
 Apply now
 Save job
-: Warehouse Operative
+: Warehouse Operative / Order pickerl
 Warehouse Supervisor
 (job reference 1234_1794410528)
 Permanent

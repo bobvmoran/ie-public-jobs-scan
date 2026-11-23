@@ -1,6 +1,6 @@
 # HIQA careers
 URL: https://www.hiqa.ie/about-us/careers
-Fetched: 2026-11-19T20:38:00+00:00
+Fetched: 2026-11-23T16:06:03+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -94,9 +94,14 @@ Download
 Please note that we do not accept unsolicited CVs or respond to employment queries unrelated to advertised posts. Further information and the link to application forms is available below.
 
 Current vacancies
-Chief Executive Officer
+Chief Executive Officer/ Príomhoifigeach Feidhmiúcháin
 Closing date
 5:00pm on 09 Dec 2026
+Senior Researcher - Health Information and Standards / Taighdeoir Sinsearach - Faisnéis agus Caighdeáin Sláinte
+Location
+Dublin, Cork or Galway / Baile Átha Cliath, Corcaigh nó Gaillimh
+Closing date
+5:00pm on 07 Dec 2026
 Senior Legal Advisor / Comhairleoir Dlí Sinsearach
 Location
 Cork or Dublin / Corcaigh nó Baile Átha Cliath

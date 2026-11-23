@@ -1,19 +1,18 @@
 # HSE jobs - Limerick
 URL: https://about.hse.ie/jobs/job-search/?county=Limerick
-Fetched: 2026-11-19T20:33:25+00:00
+Fetched: 2026-11-23T16:01:25+00:00
 Status: ok (HTTP 200), pages read: 3
 
 ## Job-like links
 - [Grade VII Project Manager NRS15684](https://about.hse.ie/jobs/job-search/grade-vii-project-manager-nrs15684/)
+- [Clinical Nurse Specialist - Medical Oncology HSEMW31526](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-medical-oncology-hsemw31526/)
+- [Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195](https://about.hse.ie/jobs/job-search/quality-and-patient-safety-qps-advisor-grade-vii-supplementary-panel-grad-vii-hsemw26195/)
+- [Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190](https://about.hse.ie/jobs/job-search/expression-of-interest-grade-to-grade-grade-vii-integrated-healthcare-area-managers-office-oifig-bhainisteoir-an-cheantair-curam-slainte-comhthaite-grad-vii-hsemw26190/)
 - [General Manager, ICT Audit NRS15686](https://about.hse.ie/jobs/job-search/general-manager-ict-audit-nrs15686/)
 - [Grade VII Head of Service Office, Older Persons Services HSEMW31326](https://about.hse.ie/jobs/job-search/grade-vii-head-of-service-office-older-persons-services-hsemw31326/)
-- [HR General Manager Employee Relations/Industrial Relations Human Resources Executive HSEMW30626 Repost](https://about.hse.ie/jobs/job-search/hr-general-manager-employee-relationsindustrial-relations-human-resources-executive-hsemw30626-repost/)
-- [Senior House Officer in Rehabilitation Unit - Limerick MW26PW16](https://about.hse.ie/jobs/job-search/senior-house-officer-in-rehabilitation-unit-limerick-mw26pw16/)
 - [Interim Chief Information Officer NRS15698](https://about.hse.ie/jobs/job-search/interim-chief-information-officer-nrs15698/)
 - [Director of Nursing, Assistant (Non Band) HSEMW30826](https://about.hse.ie/jobs/job-search/director-of-nursing-assistant-non-band-hsemw30826/)
 - [Clinical Nurse Manager 3 - Urgent and Acute Care Emergency Directorate HSEMW30726](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-3-urgent-and-acute-care-emergency-directorate-hsemw30726/)
-- [Clinical Nurse Specialist – Paediatric Community Integration HSEMW30326](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-paediatric-community-integration-hsemw30326/)
-- [Clinical Nurse Specialist – Paediatric Community Integration HSEMW30226](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-paediatric-community-integration-hsemw30226/)
 - [Chief Assistant Technical Services Officer NRS15593](https://about.hse.ie/jobs/job-search/chief-assistant-technical-services-officer-nrs15593/)
 - [Clinical Nurse Manager 1 Emergency Directorate HSEMW05026](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-emergency-directorate-hsemw05026/)
 
@@ -41,11 +40,69 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 28 results
+Showing 1 to 10 of 27 results
 
 In:
 
 Limerick
+Grade VII Project Manager NRS15684
+
+Category: Management/Admin/ICT
+
+County: Limerick, Cork
+
+Date posted: 23 November 2026
+:
+Medical Scientist Staff Grade Histology HSEMW30926
+
+Category: Health and Social Care Professionals
+
+County: Limerick
+
+Date posted: 23 November 2026
+:
+Clinical Nurse Specialist - Medical Oncology HSEMW31526
+
+Category: Nursing and Midwifery
+
+County: Limerick
+
+Date posted: 20 November 2026
+:
+Professionally Qualified Social Worker Social Worker Medical, Supplementary Panel HSEMW26194
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 20 November 2026
+:
+Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 20 November 2026
+:
+Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 20 November 2026
+:
+Domestic Supervisor St Itas Hospital Newcastle West HSEMW31426
+
+Category: General Support
+
+County: Limerick
+
+Date posted: 20 November 2026
+:
 Grade VI HSE Mid West HIPE Supervisor HSEMW31226
 
 Advertisement Type: Internal and Confined competition
@@ -53,14 +110,6 @@ Advertisement Type: Internal and Confined competition
 Category: Management/Admin/ICT
 
 County: Limerick
-
-Date posted: 19 November 2026
-:
-Grade VII Project Manager NRS15684
-
-Category: Management/Admin/ICT
-
-County: Limerick, Cork
 
 Date posted: 19 November 2026
 :
@@ -81,56 +130,6 @@ Category: Management/Admin/ICT
 County: Limerick
 
 Date posted: 19 November 2026
-:
-interRAI Care Needs Facilitator HSEMW31126
-
-Category: Health and Social Care Professionals
-
-County: Limerick
-
-Date posted: 18 November 2026
-:
-HR General Manager Employee Relations/Industrial Relations Human Resources Executive HSEMW30626 Repost
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Limerick
-
-Date posted: 17 November 2026
-:
-Social Worker, Senior Medical, CAMHS, 5 OVER7 ROLE HSEMW26192
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 17 November 2026
-:
-Social Worker, Medical Staff Grade HSEMW29926
-
-Category: Health and Social Care Professionals
-
-County: Limerick
-
-Date posted: 17 November 2026
-:
-Senior House Officer in Rehabilitation Unit - Limerick MW26PW16
-
-Category: Medical and Dental
-
-County: Limerick
-
-Date posted: 13 November 2026
-:
-Registrar in Rehabilitation Unit - Limerick MW26PW15
-
-Category: Medical and Dental
-
-County: Limerick
-
-Date posted: 13 November 2026
 :
 Previous
 Page
@@ -203,11 +202,43 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 20 of 28 results
+Showing 11 to 20 of 27 results
 
 In:
 
 Limerick
+interRAI Care Needs Facilitator HSEMW31126
+
+Category: Health and Social Care Professionals
+
+County: Limerick
+
+Date posted: 18 November 2026
+:
+Social Worker, Senior Medical, CAMHS, 5 OVER7 ROLE HSEMW26192
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 17 November 2026
+:
+Social Worker, Medical Staff Grade HSEMW29926
+
+Category: Health and Social Care Professionals
+
+County: Limerick
+
+Date posted: 17 November 2026
+:
+Registrar in Rehabilitation Unit - Limerick MW26PW15
+
+Category: Medical and Dental
+
+County: Limerick
+
+Date posted: 13 November 2026
+:
 Interim Chief Information Officer NRS15698
 
 Advertisement Type: Internal and Confined competition
@@ -250,45 +281,13 @@ County: Tipperary (North), Limerick, Clare
 
 Date posted: 9 November 2026
 :
-Clinical Nurse Specialist – Paediatric Community Integration HSEMW30326
+Chief Assistant Technical Services Officer NRS15593
 
-Category: Nursing and Midwifery
-
-County: Limerick
-
-Date posted: 6 November 2026
-:
-Clinical Nurse Specialist – Paediatric Community Integration HSEMW30226
-
-Category: Nursing and Midwifery
+Category: General Support
 
 County: Limerick
 
-Date posted: 6 November 2026
-:
-Clinical Skills Facilitator Emergency Department CNM2 HSEMW30126
-
-Category: Nursing and Midwifery
-
-County: Limerick
-
-Date posted: 6 November 2026
-:
-Chiropodist/ Podiatrist, Senior Supplementary Panel Coslia/ Póidiatraí, Sinsearach HSEMW26188
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 6 November 2026
-:
-Occupational Therapist Senior Supplementary Panel HSEMW30026
-
-Category: Health and Social Care Professionals
-
-County: Limerick
-
-Date posted: 5 November 2026
+Date posted: 4 November 2026
 :
 Previous
 Page
@@ -361,19 +360,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 21 to 28 of 28 results
+Showing 21 to 27 of 27 results
 
 In:
 
 Limerick
-Chief Assistant Technical Services Officer NRS15593
-
-Category: General Support
-
-County: Limerick
-
-Date posted: 4 November 2026
-:
 Staff Bank Nurse HSE Mid West Health Region HSEMW27026 Amended
 
 Category: Nursing and Midwifery

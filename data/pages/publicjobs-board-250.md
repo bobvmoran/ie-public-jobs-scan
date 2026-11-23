@@ -1,6 +1,6 @@
 # publicjobs job board (from 250)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=250
-Fetched: 2026-11-19T20:33:04+00:00
+Fetched: 2026-11-23T16:01:02+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -209,13 +209,7 @@ Medical Specialism
 Job search
 Keyword Search
  
-251 results match
-External Recruiter
-Special Care Worker Children Residential Services Special Care Units
-Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
-Advertising Date: 19 Feb 2026
-Closing Date: 31 Dec 2026
+249 results match
 Previous page
 Create New Job Alert
 

@@ -1,6 +1,6 @@
 # Tusla live jobs
 URL: https://tusla-candidate.thehirelab.com/livejobs
-Fetched: 2026-11-19T20:34:41+00:00
+Fetched: 2026-11-23T16:02:42+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -8,15 +8,12 @@ Status: ok (HTTP 200), pages read: 1
 - [**EXTENDED Closing date** Deputy Social Care Manager (On Shift) Special Care Dublin units- rolling campaign](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVA5S2N5E5J)
 - [Principal Social Worker Southwest](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVA9EUGGYGP)
 - [Social Care Manager Childrens Residential Services Iolar House, Dublin 9 (Temporary)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVBAM5M94H9)
-- [Technical Services Officer, Senior Assistant North & South](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVCCHEQW9UU)
 - [Grade VII Legal Advisor](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVE427NC72S)
 - [Principal Social Worker Limerick North West / North Tipperary, Limerick South and East](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVEUZ4UE5T5)
 - [Grade VII Finance Officer Southwest](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVGJAQ4NYEU)
 - [Social Care Leader Airne Villa Rolling 2026](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVJ7GRPP82Q)
 - [Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVJYBEVPVRN)
-- [Grade VII - Birth Information and Tracing (BIT) Information Officer](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVUKKQMC4M6)
 - [Education Welfare Officer (Cork, Bray & Dublin Only)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVUQ6TWANPL)
-- [Grade VI Service and Integration National Commissiong Unit System and Data Officer](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVW6HFTP9BR)
 - [Alternative Care Inspection Monitoring Service (ACIMS) Inspection Manager](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVX3YZ49WVU)
 - [Grade VII Data Subject Rights Requests (DSRR) Lead](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVX9DMMRCX9)
 - [**Extended closing date** Social Care Manager Children Residential Services- Special Care Units Dublin Units rolling campaign](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVZNYAH4WE9)
@@ -28,10 +25,6 @@ Grade V Finance Southwest.
 
 Location: Ireland
 
-Social Care Leader (Community)- Kildare North Dublin West and Dublin South City
-
-Location: The current vacancies are in Cherry Orchard, Ballyfermot, Dublin 10 and Lord Edward Street Dublin 2. However, the initial assignment will be confirmed upon appointment.
-
 Social Care Worker Airne Villa Rolling 2026
 
 Location: Airne Villa Assessment & Resource Centre Killarney Co Kerry
@@ -39,10 +32,6 @@ Location: Airne Villa Assessment & Resource Centre Killarney Co Kerry
 Senior Occupational Therapist Dublin Mid Leinster, Dublin North-East and Mid-West Regions
 
 Location: The current vacancies are in Dublin Mid Leinster, Dublin North-East and Mid-West Regions . However, the initial assignment will be confirmed upon appointment.
-
-Grade V Donegal
-
-Location: The initial vacancy is temporary and based in Letterkenny, Co. Donegal. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in Donegal. The future vacancies may arise across Tusla Region of West Northeast / Network of Donegal. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
 Social Work Team Lead Rolling Campaign Dublin Mid Leinster Region
 
@@ -92,10 +81,6 @@ GRADUATE SOCIAL CARE WORKER Childrens Residential Services and Special Care 2027
 
 Location: Ireland
 
-Technical Services Officer, Senior Assistant North & South
-
-Location: The two current vacancies are based in; 1. Estates Department, Brunel Building Heuston South Quarter Dublin 8. 2. Cork However, the initial assignment will be confirmed upon appointment.
-
 Professionally Qualified Social Worker with International Qualification
 
 Location: Nationwide
@@ -107,10 +92,6 @@ Location: Children’s Residential Centres in the MidWest.
 Grade VII Legal Advisor
 
 Location: Dublin, Ireland
-
-Aftercare Worker Separated Children Seeking International Protection (SCSIP)
-
-Location: The current vacancy is in Herbert Place, Dublin 2. However, the initial assignment will be confirmed upon appointment.
 
 Professionally Qualified Social Worker Rolling Campaign South East Region
 
@@ -220,17 +201,9 @@ Social Care Worker - Childrens Residential Services - Dublin South
 
 Location: Children’s Residential Centres in the Dublin 8, 14, 22
 
-Staff Grade Psychologist Midwest
-
-Location: The current vacancy base is negotiable within the Midwest Region. However, the initial assignment will be confirmed upon appointment A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
-
 Social Work Team Lead Rolling Campaign Southwest Region
 
 Location: Southwest Ireland
-
-Grade VII - Birth Information and Tracing (BIT) Information Officer
-
-Location: The current vacancy base is to be determined at time of appointment.
 
 Education Welfare Officer (Cork, Bray & Dublin Only)
 
@@ -251,10 +224,6 @@ Location: The current vacancy is in Teach Laighne, Tubbercurry, Co. Sligo. Howev
 Senior Social Work Practitioner Rolling Campaign 2026 South-East Region
 
 Location: Carlow, Kilkenny, Dublin South East, Waterford, South Kilkenny, Wexford, Wicklow
-
-Grade VI Service and Integration National Commissiong Unit System and Data Officer
-
-Location: The current vacancy/vacancies is/are in The Brunel Building, Heuston, South Quarter, Dublin.
 
 Professionally Qualified Social Worker Rolling Campaign Dublin Mid Leinster Region
 

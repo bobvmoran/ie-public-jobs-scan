@@ -1,43 +1,40 @@
 # publicjobs job board (from 50)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=50
-Fetched: 2026-11-19T20:32:39+00:00
+Fetched: 2026-11-23T16:00:36+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Deputy Programme Director, Office of Organisational Transformation, AO, 1 FTE, SPC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10802-Deputy-Programme-Director-Office-of-Organisational-Transformation-AO-1-FTE-SPC/en-GB)
-- [Site and Science Manager – Aquatic Research & Operations (including Long Term Ecological Research)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10797-Site-and-Science-Manager-Aquatic-Research-Operations-including-Long-Term-Ecological-Research/en-GB)
-- [MARINE OFFICER](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10735-MARINE-OFFICER/en-GB)
-- [EXECUTIVE HEALTH AND SAFETY OFFICER](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10734-EXECUTIVE-HEALTH-AND-SAFETY-OFFICER/en-GB)
-- [Professor in Cancer Nursing, Permanent, 1FTE, Joint appointment with Saolta University Health Care Group 012035](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10725-Professor-in-Cancer-Nursing-Permanent-1FTE-Joint-appointment-with-Saolta-University-Health-Care-Group-012035/en-GB)
-- [Seasonal Guide Information Guide](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10399-Seasonal-Guide-Information-Guide/en-GB)
-- [Staff Officer - Employee Relations](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10779-Staff-Officer-Employee-Relations/en-GB)
-- [Post-Doctoral Researcher – Pathway Project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10778-Post-Doctoral-Researcher-Pathway-Project/en-GB)
-- [Senior HR Administrative Officer - Resource Planning, Recruitment, and Selection](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10724-Senior-HR-Administrative-Officer-Resource-Planning-Recruitment-and-Selection/en-GB)
-- [Assistant Lecturer in Construction Management](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10723-Assistant-Lecturer-in-Construction-Management/en-GB)
-- [Senior Director – Consumer Protection](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10888-Senior-Director-Consumer-Protection/en-GB)
-- [Policy and Statistics Executive (Higher Executive Officer Level)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10707-Policy-and-Statistics-Executive-Higher-Executive-Officer-Level/en-GB)
-- [Research Officer - Marine Team](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10684-Research-Officer-Marine-Team/en-GB)
-- [Assistant Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10645-Assistant-Engineer/en-GB)
-- [General Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10615-General-Manager/en-GB)
-- [Deputy Director](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10668-Deputy-Director/en-GB)
-- [Deputy Director](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10667-Deputy-Director/en-GB)
-- [Marketing and Communications Coordinator (Executive Officer Level)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10669-Marketing-and-Communications-Coordinator-Executive-Officer-Level/en-GB)
-- [Expenditure Manager, Goods & Services, Financial Accounting, Grade 5, 1 FTE, SPC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10703-Expenditure-Manager-Goods-Services-Financial-Accounting-Grade-5-1-FTE-SPC/en-GB)
-- [Learning, Development and Onboarding Specialist](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10671-Learning-Development-and-Onboarding-Specialist/en-GB)
-- [Buildings and Security Manager at Higher Executive Officer level](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10798-Buildings-and-Security-Manager-at-Higher-Executive-Officer-level/en-GB)
-- [Services Officer in the Department of Rural and Community Development and the Gaeltacht](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10673-Services-Officer-in-the-Department-of-Rural-and-Community-Development-and-the-Gaeltacht/en-GB)
-- [Lecturer in Children’s Studies (Adolescent Health), Specific-Purpose Contract, 1 FTE, Contract Type A](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10694-Lecturer-in-Children-s-Studies-Adolescent-Health-Specific-Purpose-Contract-1-FTE-Contract-Type-A/en-GB)
-- [Deputy Director of Research](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10659-Deputy-Director-of-Research/en-GB)
-- [Property Management Officer (Rolling Recruitment – please check SDCC website for closing date)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10613-Property-Management-Officer-Rolling-Recruitment-please-check-SDCC-website-for-closing-date/en-GB)
-- [Clerical Officer Grade III](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10608-Clerical-Officer-Grade-III/en-GB)
-- [Senior Manager (Level 2) Water and Radiation Laboratories - Post No.000619](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10627-Senior-Manager-Level-2-Water-and-Radiation-Laboratories-Post-No-000619/en-GB)
-- [Professor of Health and Life Sciences (Permanent Wholetime) (Reference: 553/2026) ID 045983](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10675-Professor-of-Health-and-Life-Sciences-Permanent-Wholetime-Reference-553-2026-ID-045983/en-GB)
-- [Professor of Agri-Food and Bioeconomy Systems (Permanent Wholetime) (Reference: 552/2026)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10674-Professor-of-Agri-Food-and-Bioeconomy-Systems-Permanent-Wholetime-Reference-552-2026/en-GB)
-- [Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10632-Social-Care-Manager-Temporary-Emergency-Placements-TEP-Fixed-Term-1-year/en-GB)
-- [Health & Safety Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10614-Health-Safety-Officer/en-GB)
-- [Higher Scientific Officer MOSAIC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10696-Higher-Scientific-Officer-MOSAIC/en-GB)
-- [Senior Project Manager MOSAIC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10695-Senior-Project-Manager-MOSAIC/en-GB)
-- [Data Insights and Marketing Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-66712c606405/candidate/so/pm/1/pl/3/opp/10709-Data-Insights-and-Marketing-Manager/en-GB)
+- [Governance Specialist](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10780-Governance-Specialist/en-GB)
+- [Specialist in Strategic Human Resource Management and People Development](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10742-Specialist-in-Strategic-Human-Resource-Management-and-People-Development/en-GB)
+- [Enterprise Systems Specialist](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10739-Enterprise-Systems-Specialist/en-GB)
+- [Education Welfare Officer - Dublin, Cork, Wicklow](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10719-Education-Welfare-Officer-Dublin-Cork-Wicklow/en-GB)
+- [Social Care Manager – Children’s Residential Services – Dublin (Temporary)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10715-Social-Care-Manager-Children-s-Residential-Services-Dublin-Temporary/en-GB)
+- [Grade VII – Legal Advisor - Dublin](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10718-Grade-VII-Legal-Advisor-Dublin/en-GB)
+- [Principal Social Worker - South West Region](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10714-Principal-Social-Worker-South-West-Region/en-GB)
+- [Grade VII - Finance Officer - South West Region](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10713-Grade-VII-Finance-Officer-South-West-Region/en-GB)
+- [Pensions Manager, Pensions Quality & Standards (Grade VIII) NRS15658](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10672-Pensions-Manager-Pensions-Quality-Standards-Grade-VIII-NRS15658/en-GB)
+- [General Manager, ICT Audit NRS15686](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10617-General-Manager-ICT-Audit-NRS15686/en-GB)
+- [Property Manager (Technical Services Officer, Chief Assistant) NRS15551](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10616-Property-Manager-Technical-Services-Officer-Chief-Assistant-NRS15551/en-GB)
+- [Assistant Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10732-Assistant-Engineer/en-GB)
+- [Public Participation Network (PPN) Resource Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10729-Public-Participation-Network-PPN-Resource-Officer/en-GB)
+- [Executive Construction Project Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10857-Executive-Construction-Project-Manager/en-GB)
+- [Asset Manager – Light Rail Network](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10860-Asset-Manager-Light-Rail-Network/en-GB)
+- [ZEVI Local Authority Infrastructure Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10859-ZEVI-Local-Authority-Infrastructure-Manager/en-GB)
+- [Senior Data Analyst, Turas, Grade 5, 1 FTE, SPC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10807-Senior-Data-Analyst-Turas-Grade-5-1-FTE-SPC/en-GB)
+- [Deputy Programme Director, Office of Organisational Transformation, AO, 1 FTE, SPC](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10802-Deputy-Programme-Director-Office-of-Organisational-Transformation-AO-1-FTE-SPC/en-GB)
+- [Site and Science Manager – Aquatic Research & Operations (including Long Term Ecological Research)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10797-Site-and-Science-Manager-Aquatic-Research-Operations-including-Long-Term-Ecological-Research/en-GB)
+- [MARINE OFFICER](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10735-MARINE-OFFICER/en-GB)
+- [EXECUTIVE HEALTH AND SAFETY OFFICER](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10734-EXECUTIVE-HEALTH-AND-SAFETY-OFFICER/en-GB)
+- [Professor in Cancer Nursing, Permanent, 1FTE, Joint appointment with Saolta University Health Care Group 012035](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10725-Professor-in-Cancer-Nursing-Permanent-1FTE-Joint-appointment-with-Saolta-University-Health-Care-Group-012035/en-GB)
+- [Seasonal Guide Information Guide](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10399-Seasonal-Guide-Information-Guide/en-GB)
+- [Staff Officer - Employee Relations](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10779-Staff-Officer-Employee-Relations/en-GB)
+- [Post-Doctoral Researcher – Pathway Project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10778-Post-Doctoral-Researcher-Pathway-Project/en-GB)
+- [Senior HR Administrative Officer - Resource Planning, Recruitment, and Selection](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10724-Senior-HR-Administrative-Officer-Resource-Planning-Recruitment-and-Selection/en-GB)
+- [Assistant Lecturer in Construction Management](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10723-Assistant-Lecturer-in-Construction-Management/en-GB)
+- [Senior Director – Consumer Protection](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10888-Senior-Director-Consumer-Protection/en-GB)
+- [Policy and Statistics Executive (Higher Executive Officer Level)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10707-Policy-and-Statistics-Executive-Higher-Executive-Officer-Level/en-GB)
+- [Research Officer - Marine Team](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10684-Research-Officer-Marine-Team/en-GB)
+- [Assistant Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-dbd758d69581/candidate/so/pm/1/pl/3/opp/10645-Assistant-Engineer/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -243,7 +240,199 @@ Medical Specialism
 Job search
 Keyword Search
  
-251 results match
+249 results match
+External Recruiter
+Governance Specialist
+Department/Organisation: Institute of Public Administration
+Location: Dublin
+Advertising Date: 21 Nov 2026
+Closing Date: 11 Dec 2026
+External Recruiter
+Specialist in Strategic Human Resource Management and People Development
+Department/Organisation: Institute of Public Administration
+Location: Dublin
+Advertising Date: 21 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Enterprise Systems Specialist
+Department/Organisation: Institute of Public Administration
+Location: Dublin
+Advertising Date: 21 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Senior Addiction Counsellor - Dublin Mid Leinster - Temporary
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Apprenticeship in Social Care
+Department/Organisation: Child and Family Agency - Tusla
+Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Supervising Teacher - Cork Prison Education Unit
+Department/Organisation: Cork Education and Training Board
+Location: Cork
+Advertising Date: 19 Nov 2026
+Closing Date: 3 Dec 2026
+External Recruiter
+Senior Psychologist - Dublin
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Family Support Practitioner - limerick, Tipperary
+Department/Organisation: Child and Family Agency - Tusla
+Location: Limerick, Tipperary
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Social Work Team Leader - Signs of Safety - West North-East Region
+Department/Organisation: Child and Family Agency - Tusla
+Location: Cavan, Donegal, Leitrim, Louth, Mayo, Monaghan, Roscommon, Sligo
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Education Welfare Officer - Dublin, Cork, Wicklow
+Department/Organisation: Child and Family Agency - Tusla
+Location: Cork, Dublin, Wicklow
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Social Care Leader - Children’s Residential Services – Limerick
+Department/Organisation: Child and Family Agency - Tusla
+Location: Limerick
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Social Care Manager – Children’s Residential Services – Dublin (Temporary)
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Grade VII – Legal Advisor - Dublin
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Social Care Worker – Children’s Residential Services - Dublin
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Principal Social Worker - South West Region
+Department/Organisation: Child and Family Agency - Tusla
+Location: Cork, Kerry, Tipperary
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Grade VII - Finance Officer - South West Region
+Department/Organisation: Child and Family Agency - Tusla
+Location: Cork, Kerry, Tipperary
+Advertising Date: 19 Nov 2026
+Closing Date: 7 Dec 2026
+External Recruiter
+Consultant Physician in Geriatric Medicine
+Department/Organisation: St. John’s Hospital
+Location: St. John's Hospital
+Advertising Date: 19 Nov 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+Grants Administrator
+Department/Organisation: Bord Iascaigh Mhara
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 4 Dec 2026
+External Recruiter
+Pensions Manager, Pensions Quality & Standards (Grade VIII) NRS15658
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+General Manager, ICT Audit NRS15686
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Property Manager (Technical Services Officer, Chief Assistant) NRS15551
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Civil Technician Grade I
+Department/Organisation: Roscommon County Council
+Location: Roscommon County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Assistant Engineer
+Department/Organisation: Roscommon County Council
+Location: Roscommon County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Executive Technician - Civil
+Department/Organisation: Roscommon County Council
+Location: Roscommon County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Public Participation Network (PPN) Resource Officer
+Department/Organisation: Roscommon County Council
+Location: Roscommon County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Assistant Planner
+Department/Organisation: Roscommon County Council
+Location: Roscommon County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Executive Construction Project Manager
+Department/Organisation: Longford County Council
+Location: Longford County Council
+Advertising Date: 19 Nov 2026
+Closing Date: 4 Dec 2026
+External Recruiter
+Oifigeach Feidhmiúcháin (Margaíocht) sa Rannóg Cumarsáide
+Department/Organisation: Údarás na Gaeltachta
+Location: Galway
+Advertising Date: 19 Nov 2026
+Closing Date: 11 Dec 2026
+External Recruiter
+Asset Manager – Light Rail Network
+Department/Organisation: Transport Infrastructure Ireland
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Feidhmeannach Caidrimh Phoiblí agus na Meán - Rannóg Cumarsáide
+Department/Organisation: Údarás na Gaeltachta
+Location: Galway
+Advertising Date: 19 Nov 2026
+Closing Date: 11 Dec 2026
+External Recruiter
+ZEVI Local Authority Infrastructure Manager
+Department/Organisation: Transport Infrastructure Ireland
+Location: Dublin
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
+External Recruiter
+Senior Data Analyst, Turas, Grade 5, 1 FTE, SPC
+Department/Organisation: University of Galway
+Location: Galway City
+Advertising Date: 19 Nov 2026
+Closing Date: 10 Dec 2026
 External Recruiter
 Deputy Programme Director, Office of Organisational Transformation, AO, 1 FTE, SPC
 Department/Organisation: University of Galway
@@ -352,198 +541,6 @@ Department/Organisation: Royal Irish Academy
 Location: Dublin City
 Advertising Date: 18 Nov 2026
 Closing Date: 2 Dec 2026
-External Recruiter
-General Manager
-Department/Organisation: Clare Tourism Development DAC
-Location: Clare
-Advertising Date: 18 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Deputy Director
-Department/Organisation: Oberstown Children Detention Campus
-Location: North County Dublin
-Advertising Date: 18 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Deputy Director
-Department/Organisation: Oberstown Children Detention Campus
-Location: North County Dublin
-Advertising Date: 18 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Marketing and Communications Coordinator (Executive Officer Level)
-Department/Organisation: Screen Ireland
-Location: Dublin
-Advertising Date: 17 Nov 2026
-Closing Date: 1 Dec 2026
-External Recruiter
-Expenditure Manager, Goods & Services, Financial Accounting, Grade 5, 1 FTE, SPC
-Department/Organisation: University of Galway
-Location: Galway City
-Advertising Date: 17 Nov 2026
-Closing Date: 3 Dec 2026
-External Recruiter
-Learning, Development and Onboarding Specialist
-Department/Organisation: Oberstown Children Detention Campus
-Location: North County Dublin
-Advertising Date: 17 Nov 2026
-Closing Date: 1 Dec 2026
-External Recruiter
-Legal Counsel
-Department/Organisation: The Land Development Agency
-Location: Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Buildings and Security Manager at Higher Executive Officer level
-Department/Organisation: National Library of Ireland
-Location: Dublin City
-Advertising Date: 16 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Executive Technician
-Department/Organisation: Clare County Council
-Location: Clare County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Laboratory Analyst
-Department/Organisation: The State Laboratory
-Location: Celbridge, South County Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 14 Dec 2026
-External Recruiter
-Executive Scientist
-Department/Organisation: Clare County Council
-Location: Clare County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Services Officer in the Department of Rural and Community Development and the Gaeltacht
-Department/Organisation: Department of Rural and Community Development and The Gaeltacht
-Location: Na Forbacha
-Advertising Date: 16 Nov 2026
-Closing Date: 15 Jan 2027
-External Recruiter
-Special Educational Needs Organiser (SENO)
-Department/Organisation: National Council for Special Education
-Location: Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 2 Dec 2026
-External Recruiter
-Lecturer in Children’s Studies (Adolescent Health), Specific-Purpose Contract, 1 FTE, Contract Type A
-Department/Organisation: University of Galway
-Location: Galway City
-Advertising Date: 16 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Deputy Director of Research
-Department/Organisation: The Law Reform Commission
-Location: Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 2 Dec 2026
-External Recruiter
-Support, Business, Festivals and Major Sports Events
-Department/Organisation: Fáilte Ireland
-Location: Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Property Management Officer (Rolling Recruitment – please check SDCC website for closing date)
-Department/Organisation: South Dublin County Council
-Location: South Dublin County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-FET Organiser
-Department/Organisation: Galway and Roscommon Education and Training Board
-Location: Roscommon
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Clerical Officer Grade III
-Department/Organisation: Laois County Council
-Location: Laois County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Senior Manager (Level 2) Water and Radiation Laboratories - Post No.000619
-Department/Organisation: Environmental Protection Agency
-Location: Dublin
-Advertising Date: 16 Nov 2026
-Closing Date: 30 Nov 2026
-External Recruiter
-Museum Curator (Grade VI)
-Department/Organisation: Sligo County Council
-Location: Sligo County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 3 Dec 2026
-External Recruiter
-Archivist (Grade VI)
-Department/Organisation: Sligo County Council
-Location: Sligo County Council
-Advertising Date: 16 Nov 2026
-Closing Date: 3 Dec 2026
-External Recruiter
-Executive Scientist
-Department/Organisation: Galway City Council
-Location: Galway City
-Advertising Date: 16 Nov 2026
-Closing Date: 3 Dec 2026
-External Recruiter
-Laboratory Analyst - Chemistry
-Department/Organisation: Department of Agriculture, Food and the Marine
-Location: Celbridge
-Advertising Date: 16 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Professor of Health and Life Sciences (Permanent Wholetime) (Reference: 553/2026) ID 045983
-Department/Organisation: Technological University Dublin
-Location: Dublin City
-Advertising Date: 15 Nov 2026
-Closing Date: 8 Jan 2027
-External Recruiter
-Professor of Agri-Food and Bioeconomy Systems (Permanent Wholetime) (Reference: 552/2026)
-Department/Organisation: Technological University Dublin
-Location: Dublin
-Advertising Date: 15 Nov 2026
-Closing Date: 8 Jan 2027
-External Recruiter
-Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)
-Department/Organisation: Child and Family Agency - Tusla
-Location: Cork, Dublin, Galway, Limerick
-Advertising Date: 15 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Health & Safety Officer
-Department/Organisation: Clare Tourism Development DAC
-Location: Ennis
-Advertising Date: 15 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Higher Scientific Officer MOSAIC
-Department/Organisation: Loughs Agency
-Location: Other
-Advertising Date: 12 Nov 2026
-Closing Date: 27 Nov 2026
-External Recruiter
-Senior Project Manager MOSAIC
-Department/Organisation: Loughs Agency
-Location: Other
-Advertising Date: 12 Nov 2026
-Closing Date: 27 Nov 2026
-External Recruiter
-Data Insights and Marketing Manager
-Department/Organisation: Water Safety Ireland
-Location: Galway City
-Advertising Date: 12 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Social Care Leader - Children's Residential Services - Donegal
-Department/Organisation: Child and Family Agency - Tusla
-Location: Donegal
-Advertising Date: 12 Nov 2026
-Closing Date: 30 Nov 2026
 Previous page Next page
 Create New Job Alert
 

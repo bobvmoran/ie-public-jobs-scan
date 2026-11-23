@@ -1,6 +1,6 @@
 # Staffline - An Garda Siochana client page
 URL: https://stafflinerecruit.com/clients/an-garda-siochana
-Fetched: 2026-11-19T20:36:08+00:00
+Fetched: 2026-11-23T16:04:07+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

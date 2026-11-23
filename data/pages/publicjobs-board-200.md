@@ -1,26 +1,23 @@
 # publicjobs job board (from 200)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=200
-Fetched: 2026-11-19T20:32:58+00:00
+Fetched: 2026-11-23T16:00:55+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Digitalisation Manager (Service Manager)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10111-Digitalisation-Manager-Service-Manager/en-GB)
-- [Head of Modern Methods of Construction (MMC)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10027-Head-of-Modern-Methods-of-Construction-MMC/en-GB)
-- [Principal, The High School, Dublin](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10310-Principal-The-High-School-Dublin/en-GB)
-- [Director of Planning](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/9820-Director-of-Planning/en-GB)
-- [Procurement Specialist (Senior Staff Officer - Grade 6)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10235-Procurement-Specialist-Senior-Staff-Officer-Grade-6/en-GB)
-- [Chief Specialist, Chemical Safety](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10182-Chief-Specialist-Chemical-Safety/en-GB)
-- [ICT Support Technician](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10189-ICT-Support-Technician/en-GB)
-- [Invasive Species Programme Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10192-Invasive-Species-Programme-Manager/en-GB)
-- [Communications Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10232-Communications-Officer/en-GB)
-- [Lecturer in Health Promotion, 1FTE, Permanent, Contract Type B](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10161-Lecturer-in-Health-Promotion-1FTE-Permanent-Contract-Type-B/en-GB)
-- [Lecturer in Preventive Cardiology, 1FTE, Specific Purpose Contract. 012010](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10114-Lecturer-in-Preventive-Cardiology-1FTE-Specific-Purpose-Contract-012010/en-GB)
-- [Assistant Parks and Landscape Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10014-Assistant-Parks-and-Landscape-Officer/en-GB)
-- [Director of Nursing - Band 1 - National Digital Health Clinical Safety Lead - Digital Transformation Office](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/10139-Director-of-Nursing-Band-1-National-Digital-Health-Clinical-Safety-Lead-Digital-Transformation-Office/en-GB)
-- [Temporary Clerical Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/9416-Temporary-Clerical-Officer/en-GB)
-- [Housing Welfare Officer (Rolling Competition)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/7627-Housing-Welfare-Officer-Rolling-Competition/en-GB)
-- [Social Care Leader Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/2626-Social-Care-Leader-Airne-Villa-Rolling-2026/en-GB)
-- [Social Care Worker – Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2355ce517e03/candidate/so/pm/1/pl/3/opp/2625-Social-Care-Worker-Airne-Villa-Rolling-2026/en-GB)
+- [Director of Nursing 1, Chief Nursing Midwifery Information Officer NRS15675](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10239-Director-of-Nursing-1-Chief-Nursing-Midwifery-Information-Officer-NRS15675/en-GB)
+- [Chief Assistant Technical Services Officer NRS15593](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10196-Chief-Assistant-Technical-Services-Officer-NRS15593/en-GB)
+- [Digitalisation Manager (Service Manager)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10111-Digitalisation-Manager-Service-Manager/en-GB)
+- [Head of Modern Methods of Construction (MMC)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10027-Head-of-Modern-Methods-of-Construction-MMC/en-GB)
+- [Principal, The High School, Dublin](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10310-Principal-The-High-School-Dublin/en-GB)
+- [Chief Specialist, Chemical Safety](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10182-Chief-Specialist-Chemical-Safety/en-GB)
+- [ICT Support Technician](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10189-ICT-Support-Technician/en-GB)
+- [Invasive Species Programme Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10192-Invasive-Species-Programme-Manager/en-GB)
+- [Lecturer in Health Promotion, 1FTE, Permanent, Contract Type B](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10161-Lecturer-in-Health-Promotion-1FTE-Permanent-Contract-Type-B/en-GB)
+- [Lecturer in Preventive Cardiology, 1FTE, Specific Purpose Contract. 012010](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/10114-Lecturer-in-Preventive-Cardiology-1FTE-Specific-Purpose-Contract-012010/en-GB)
+- [Temporary Clerical Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/9416-Temporary-Clerical-Officer/en-GB)
+- [Housing Welfare Officer (Rolling Competition)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/7627-Housing-Welfare-Officer-Rolling-Competition/en-GB)
+- [Social Care Leader Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/2626-Social-Care-Leader-Airne-Villa-Rolling-2026/en-GB)
+- [Social Care Worker – Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-73d4c4059fa6/candidate/so/pm/1/pl/3/opp/2625-Social-Care-Worker-Airne-Villa-Rolling-2026/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -226,7 +223,37 @@ Medical Specialism
 Job search
 Keyword Search
  
-251 results match
+249 results match
+External Recruiter
+Technician Grade I
+Department/Organisation: Limerick City and County Council
+Location: Limerick City & County Council
+Advertising Date: 5 Nov 2026
+Closing Date: 26 Nov 2026
+External Recruiter
+Senior Executive Technician
+Department/Organisation: Limerick City and County Council
+Location: Limerick City & County Council
+Advertising Date: 5 Nov 2026
+Closing Date: 26 Nov 2026
+External Recruiter
+General Operative & General Operative Driver C1
+Department/Organisation: Limerick City and County Council
+Location: Limerick City & County Council
+Advertising Date: 5 Nov 2026
+Closing Date: 26 Nov 2026
+External Recruiter
+Director of Nursing 1, Chief Nursing Midwifery Information Officer NRS15675
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 4 Nov 2026
+Closing Date: 25 Nov 2026
+External Recruiter
+Chief Assistant Technical Services Officer NRS15593
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 4 Nov 2026
+Closing Date: 25 Nov 2026
 External Recruiter
 Digitalisation Manager (Service Manager)
 Department/Organisation: Office of Public Works
@@ -246,23 +273,11 @@ Location: Dublin
 Advertising Date: 3 Nov 2026
 Closing Date: 15 Jan 2027
 External Recruiter
-Director of Planning
-Department/Organisation: An Coimisiún Pleanála
-Location: Dublin
-Advertising Date: 3 Nov 2026
-Closing Date: 23 Nov 2026
-External Recruiter
 Professionally Qualified Social Worker - Graduate Recruitment - 2027
 Department/Organisation: Child and Family Agency - Tusla
 Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
 Advertising Date: 2 Nov 2026
 Closing Date: 31 Dec 2026
-External Recruiter
-Procurement Specialist (Senior Staff Officer - Grade 6)
-Department/Organisation: Approved Housing Bodies Regulatory Authority
-Location: Dublin
-Advertising Date: 2 Nov 2026
-Closing Date: 20 Nov 2026
 External Recruiter
 Chief Specialist, Chemical Safety
 Department/Organisation: Food Safety Authority of Ireland
@@ -300,12 +315,6 @@ Location: Wicklow County Council
 Advertising Date: 31 Oct 2026
 Closing Date: 26 Nov 2026
 External Recruiter
-Communications Officer
-Department/Organisation: Westmeath County Council
-Location: Westmeath
-Advertising Date: 31 Oct 2026
-Closing Date: 20 Nov 2026
-External Recruiter
 Lecturer in Health Promotion, 1FTE, Permanent, Contract Type B
 Department/Organisation: University of Galway
 Location: Galway
@@ -317,30 +326,6 @@ Department/Organisation: University of Galway
 Location: Galway
 Advertising Date: 29 Oct 2026
 Closing Date: 26 Nov 2026
-External Recruiter
-Assistant Parks and Landscape Officer
-Department/Organisation: Monaghan County Council
-Location: Monaghan County Council
-Advertising Date: 28 Oct 2026
-Closing Date: 20 Nov 2026
-External Recruiter
-Senior Clinical Psychologist
-Department/Organisation: Acquired Brain Injury Ireland
-Location: Donegal
-Advertising Date: 28 Oct 2026
-Closing Date: 22 Nov 2026
-External Recruiter
-Director of Nursing - Band 1 - National Digital Health Clinical Safety Lead - Digital Transformation Office
-Department/Organisation: HSE Technology & Transformation
-Location: Other
-Advertising Date: 27 Oct 2026
-Closing Date: 20 Nov 2026
-External Recruiter
-Headmaster/Headmistress
-Department/Organisation: Clongowes Wood College SJ
-Location: Kildare
-Advertising Date: 27 Oct 2026
-Closing Date: 23 Nov 2026
 External Recruiter
 Social Work Team Lead Rolling Campaign – Southwest Region.
 Department/Organisation: Child and Family Agency - Tusla
@@ -527,7 +512,13 @@ Department/Organisation: Child and Family Agency - Tusla
 Location: Dublin, Meath
 Advertising Date: 5 Mar 2026
 Closing Date: 28 Dec 2026
-Previous page Next page
+External Recruiter
+Special Care Worker Children Residential Services Special Care Units
+Department/Organisation: Child and Family Agency - Tusla
+Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
+Advertising Date: 19 Feb 2026
+Closing Date: 31 Dec 2026
+Previous page
 Create New Job Alert
 
 Please see our Privacy Statement here.

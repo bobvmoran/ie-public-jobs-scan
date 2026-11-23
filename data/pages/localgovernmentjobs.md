@@ -1,11 +1,9 @@
 # localgovernmentjobs.ie vacancies
 URL: https://www.localgovernmentjobs.ie/Search/Vacancies
-Fetched: 2026-11-19T20:35:57+00:00
+Fetched: 2026-11-23T16:03:54+00:00
 Status: ok (HTTP 200), pages read: 5
 
 ## Job-like links
-- [Communications Officer](https://www.localgovernmentjobs.ie/jobs/Westmeath-County-Council/Communications-Officer)
-- [Assistant Fire Prevention Officer](https://www.localgovernmentjobs.ie/jobs/Cork-City-Council/Assistant-Fire-Prevention-Officer)
 - [Marketing Officer (AO Grade VII)](https://www.localgovernmentjobs.ie/jobs/Limerick-City-and-County-Council/Marketing-Officer-(Administrative-Officer-Grade-VI)
 - [Clerical Officer](https://www.localgovernmentjobs.ie/jobs/Eastern-and-Midland-Regional-Assembly/Clerical-Officer-Grade-3)
 - [Senior Executive Parks and Landscape Officer](https://www.localgovernmentjobs.ie/jobs/Kildare-County-Council/Senior-Executive-Parks-and-Landscape-Officer)
@@ -45,57 +43,9 @@ Graduates
 Vacancies
  
 Advanced Search
-Showing 1-12 of 50 results
+Showing 1-12 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
-Assistant Foreman Craft (Housing Maintenance)
-
-Limerick City and County Council
-
-Advertised Date: 29 Oct 2026
-
-Closing Date: 20 Nov 2026, 11:59 PM
-
-Grade: Assistant Foreman Craft
-
-Salary Scale: €986.13 - €1,037.74 per week inclusive of LSIs
-
-Pay Type: Annual Salary
-
-Location: Limerick
-
-Communications Officer
-
-Westmeath County Council
-
-Advertised Date: 29 Oct 2026
-
-Closing Date: 20 Nov 2026, 11:59 PM
-
-Grade: Communications Officer (analogous Grade VI)
-
-Salary Scale: €58,474 - €71,437
-
-Pay Type: Annual Salary
-
-Location: Westmeath
-
-Assistant Fire Prevention Officer
-
-Cork City Council
-
-Advertised Date: 11 Nov 2026
-
-Closing Date: 23 Nov 2026, 04:00 PM
-
-Grade: Assistant Fire Prevention Officer
-
-Salary Scale: €48,248- €50,942 - €52,949 - €55,032 - €57,166 - €59,335 - €61,524 - €63,714 - €65,903 - €68,095 - €70,299 (Max), €72,552 (LSI1) - €74,809 (LSI2)
-
-Pay Type: Annual Salary
-
-Location: Cork
-
 Marketing Officer (AO Grade VII)
 
 Limerick City and County Council
@@ -238,36 +188,6 @@ Pay Type: Annual Salary
 
 Location: Kerry
 
-Showing 1-12 of 50 results
-Show 12 24 36 All
-1 2 3 4 5
-By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
-
-Allow all cookies
-
-Allow essential cookies only
-
-Copyright ©  2026
-Privacy Policy
-Contact Us
-Cookie Preferences
-
---- page 2: https://www.localgovernmentjobs.ie/Search/Vacancies ---
-My Account
-English Gaeilge
-Local Government Jobs 
-Search jobs
-Working in local government
-What we offer
-How we recruit
-Graduates
-  Vacancies
-Vacancies
- 
-Advanced Search
-Showing 13-24 of 50 results
-Show 12 24 36 All
-1 2 3 4 5
 Assistant Staff Officer
 
 Sligo County Council
@@ -312,6 +232,36 @@ Pay Type: Annual Salary
 
 Location:
 
+Showing 1-12 of 49 results
+Show 12 24 36 All
+1 2 3 4 5
+By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
+
+Allow all cookies
+
+Allow essential cookies only
+
+Copyright ©  2026
+Privacy Policy
+Contact Us
+Cookie Preferences
+
+--- page 2: https://www.localgovernmentjobs.ie/Search/Vacancies ---
+My Account
+English Gaeilge
+Local Government Jobs 
+Search jobs
+Working in local government
+What we offer
+How we recruit
+Graduates
+  Vacancies
+Vacancies
+ 
+Advanced Search
+Showing 13-24 of 49 results
+Show 12 24 36 All
+1 2 3 4 5
 Senior Executive Technician
 
 Advertised Date: 05 Nov 2026
@@ -454,36 +404,6 @@ Pay Type: Annual Salary
 
 Location: Sligo
 
-Showing 13-24 of 50 results
-Show 12 24 36 All
-1 2 3 4 5
-By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
-
-Allow all cookies
-
-Allow essential cookies only
-
-Copyright ©  2026
-Privacy Policy
-Contact Us
-Cookie Preferences
-
---- page 3: https://www.localgovernmentjobs.ie/Search/Vacancies ---
-My Account
-English Gaeilge
-Local Government Jobs 
-Search jobs
-Working in local government
-What we offer
-How we recruit
-Graduates
-  Vacancies
-Vacancies
- 
-Advanced Search
-Showing 25-36 of 50 results
-Show 12 24 36 All
-1 2 3 4 5
 Clerical Officer
 
 Clerical Officer
@@ -532,6 +452,36 @@ Pay Type: Annual Salary
 
 Location: Meath
 
+Showing 13-24 of 49 results
+Show 12 24 36 All
+1 2 3 4 5
+By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
+
+Allow all cookies
+
+Allow essential cookies only
+
+Copyright ©  2026
+Privacy Policy
+Contact Us
+Cookie Preferences
+
+--- page 3: https://www.localgovernmentjobs.ie/Search/Vacancies ---
+My Account
+English Gaeilge
+Local Government Jobs 
+Search jobs
+Working in local government
+What we offer
+How we recruit
+Graduates
+  Vacancies
+Vacancies
+ 
+Advanced Search
+Showing 25-36 of 49 results
+Show 12 24 36 All
+1 2 3 4 5
 Assistant Engineer
 
 Meath County Council
@@ -660,6 +610,38 @@ Pay Type: Annual Salary
 
 Location: Roscommon
 
+Emergency Services Controller, East Region Communi
+
+Dublin City Council
+
+Advertised Date: 23 Nov 2026
+
+Closing Date: 11 Dec 2026, 12:00 AM
+
+Grade: Craft
+
+Salary Scale: €34,544.12 - 43,662.84
+
+Pay Type: Annual Salary
+
+Location: Dublin
+
+General Services Supervisor
+
+Kilkenny County Council
+
+Advertised Date: 23 Nov 2026
+
+Closing Date: 11 Dec 2026, 04:00 PM
+
+Grade: General Services Supervisor
+
+Salary Scale: The current salary scale for this positiion is €923.97 (minimum of the scale) to €1,088.14 (maximum of the scale) gross weekly pay.
+
+Pay Type: Weekly Rate
+
+Location: Kilkenny
+
 Executive Fire Prevention Officer
 
 Dublin City Council
@@ -676,7 +658,23 @@ Pay Type: Annual Salary
 
 Location: Dublin
 
-Showing 25-36 of 50 results
+Graduate Engineer 25.33
+
+Clerical Officer
+
+Advertised Date: 12 Nov 2025
+
+Closing Date: 31 Dec 2026, 12:00 PM
+
+Grade: Graduate
+
+Salary Scale: Year 1 €39,346, Year 2 €42,184.
+
+Pay Type: Annual Salary
+
+Location: Laois
+
+Showing 25-36 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
 By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
@@ -703,25 +701,9 @@ Graduates
 Vacancies
  
 Advanced Search
-Showing 37-48 of 50 results
+Showing 37-48 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
-Graduate Engineer 25.33
-
-Clerical Officer
-
-Advertised Date: 12 Nov 2025
-
-Closing Date: 31 Dec 2026, 12:00 PM
-
-Grade: Graduate
-
-Salary Scale: Year 1 €39,346, Year 2 €42,184.
-
-Pay Type: Annual Salary
-
-Location: Laois
-
 Lifeguard/Leisure Attendant
 
 Tipperary County Council
@@ -896,7 +878,23 @@ Pay Type: Annual Salary
 
 Location: Monaghan
 
-Showing 37-48 of 50 results
+Temporary Clerical Officer (Rolling Competition)
+
+Carlow County Council
+
+Advertised Date: 12 Oct 2026
+
+Closing Date: 31 Dec 2027, 12:00 PM
+
+Grade: Clerical Officer
+
+Salary Scale: €31,935 - €49,413 (LSI1)
+
+Pay Type: Annual Salary
+
+Location: Carlow
+
+Showing 37-48 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
 By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
@@ -923,25 +921,9 @@ Graduates
 Vacancies
  
 Advanced Search
-Showing 49-50 of 50 results
+Showing 49-49 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
-Temporary Clerical Officer (Rolling Competition)
-
-Carlow County Council
-
-Advertised Date: 12 Oct 2026
-
-Closing Date: 31 Dec 2027, 12:00 PM
-
-Grade: Clerical Officer
-
-Salary Scale: €31,935 - €49,413 (LSI1)
-
-Pay Type: Annual Salary
-
-Location: Carlow
-
 Executive Planner (Permanent) Rolling Competition
 
 Carlow County Council
@@ -958,7 +940,7 @@ Pay Type: Annual Salary
 
 Location: Carlow
 
-Showing 49-50 of 50 results
+Showing 49-49 of 49 results
 Show 12 24 36 All
 1 2 3 4 5
 By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.

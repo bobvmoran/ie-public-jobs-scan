@@ -1,13 +1,10 @@
 # Coimisiun na Mean vacancies
 URL: https://www.cnam.ie/about/careers/current-vacancies/
-Fetched: 2026-11-19T20:37:54+00:00
+Fetched: 2026-11-23T16:05:57+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Broadcasting, on-demand & digital](https://www.cnam.ie/industry-and-professionals/broadcasting-on-demand-digital/)
-- [Information Pack (PDF)](https://www.cnam.ie/app/uploads/2026/11/HEO-Procurement-ENG.pdf)
-- [Information Pack (PDF)](https://www.cnam.ie/app/uploads/2026/11/HEO-Financial-Planning-Analysis-Mgr-ENG.pdf)
-- [Information Pack (PDF)](https://www.cnam.ie/app/uploads/2026/10/ARC-External-Member-Information-Pack-ENG.pdf)
 - [Research programme](https://www.cnam.ie/about/research/research-programme/)
 
 ## Page text
@@ -24,27 +21,7 @@ Industry & professionals
 You are here: About/ Careers/ Current vacancies 
 Current vacancies 
 
-Click on the role below to learn more.
-
-Procurement Manager (Fixed-term contract)
-
-Closing Date: 23.11.2026 @3pm
-
-Information Pack (PDF)
-Apply now via CPL
-Financial Planning & Analysis Manager
-
-Closing Date: 23.11.2026 @3pm
-
-Information Pack (PDF)
-Apply now via CPL
-Audit & Risk Committee member
-
-Closing Date: 19.11.2026 @3pm
-
-Information Pack (PDF)
-
-Email ARCrecruitment@cnam.ie to apply.
+There are currently no open roles at Coimisiún na Meán.
 
 Equality, diversity & inclusion
 

@@ -1,13 +1,12 @@
 # Commission for Railway Regulation careers
 URL: https://www.crr.ie/about/careers/
-Fetched: 2026-11-19T20:37:27+00:00
+Fetched: 2026-11-23T16:05:26+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Corporate information](https://www.crr.ie/about/corporate/)
 - [Network Information Systems](https://www.crr.ie/additional-transport-regulation/network-information-systems/)
 - [Artificial Intelligence](https://www.crr.ie/additional-transport-regulation/artificial-intelligence/)
-- [Role and Application Information.](https://www.consciatalent.com/CRR)
 - [Digital Revolutionaries](https://www.revolutionaries.ie/)
 
 ## Page text
@@ -41,17 +40,11 @@ LinkedIn
 Email
 
 Careers
-The CRR is currently recruiting:
+The CRR is currently not recruiting.
 
  
 
-Cybersecurity, Critical Infrastructure and Artificial Intelligence Division.
-Grade I Regulation Inspector.
-Grade II Regulation Inspector.
-
  
-
-Role and Application Information.
 
  
 

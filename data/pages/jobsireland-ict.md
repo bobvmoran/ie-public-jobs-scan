@@ -1,16 +1,17 @@
 # jobsireland.ie search: ict
 URL: https://jobsireland.ie/search-jobs?what=ict
-Fetched: 2026-11-19T20:34:57+00:00
+Fetched: 2026-11-23T16:02:58+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Paid Position ICT Business Data Analyst JOE DUFFY (MOTORS) LIMITED DUBLIN 11 IRELAND, Dublin Full-time, On-site 9 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=71dbda37f51042cea25f73d5fccb1418)
-- [Paid Position IT Helpdesk Engineer Sigma Irish Acquico Limited Ballsbridge, Dublin 4 Full-time, Hybrid Today](https://jobsireland.ie/search-jobs/description?what=ict&jobId=b6110bf2812c4d55ae4df2586f10327a)
-- [Paid Position IT Helpdesk Engineer Sigma Irish Acquico Limited Ballsbridge, Dublin 4 Full-time, Hybrid Today](https://jobsireland.ie/search-jobs/description?what=ict&jobId=fe90694227d44e23a30c53ea4a10719d)
-- [Paid Position IT Engineer Blake's Cross Rs Services Limited Lusk, Co. Dublin Full-time, On-site 1 day ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=4d5f5d7f99cb4c87aa1e8e2085c0ced3)
-- [Paid Position ICT Financial Data Analyst ADECCO IRELAND LIMITED Dublin 2, Dublin 2 Full-time, On-site 8 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=972c8e586cb5454799afa6495a453324)
-- [Paid Position ICT Digital Marketing Executive AMAI LIMITED Dublin, Dublin Full-time, On-site 8 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=d5a61a2996b74cfda8feb732911255da)
-- [Paid Position Information Systems Analyst ERRIGAL COUNTRY HOUSE HOTEL LIMITED COOTEHILL, CAVAN, IRELAND, Cavan Full-time, On-site 15 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=69d5da45d625441ea49e1fe6eaf06f0a)
+- [Paid Position ICT Business Data Analyst JOE DUFFY (MOTORS) LIMITED DUBLIN 11 IRELAND, Dublin Full-time, On-site 13 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=71dbda37f51042cea25f73d5fccb1418)
+- [Paid Position IT Engineer B2B Office Solutions Tallaght, Dublin 24 Full-time, On-site Today](https://jobsireland.ie/search-jobs/description?what=ict&jobId=e25e978f35ac45499d2d8449e56a861a)
+- [Paid Position IT Helpdesk Engineer Sigma Irish Acquico Limited Ballsbridge, Dublin 4 Full-time, Hybrid 4 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=b6110bf2812c4d55ae4df2586f10327a)
+- [Paid Position IT Helpdesk Engineer Sigma Irish Acquico Limited Ballsbridge, Dublin 4 Full-time, Hybrid 4 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=fe90694227d44e23a30c53ea4a10719d)
+- [Paid Position IT Engineer Blake's Cross Rs Services Limited Lusk, Co. Dublin Full-time, On-site 5 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=4d5f5d7f99cb4c87aa1e8e2085c0ced3)
+- [Paid Position ICT Financial Data Analyst ADECCO IRELAND LIMITED Dublin 2, Dublin 2 Full-time, On-site 12 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=972c8e586cb5454799afa6495a453324)
+- [Paid Position ICT Digital Marketing Executive AMAI LIMITED Dublin, Dublin Full-time, On-site 12 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=d5a61a2996b74cfda8feb732911255da)
+- [Paid Position Information Systems Analyst ERRIGAL COUNTRY HOUSE HOTEL LIMITED COOTEHILL, CAVAN, IRELAND, Cavan Full-time, On-site 19 days ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=69d5da45d625441ea49e1fe6eaf06f0a)
 - [Community Employment Programme (CE) Caretaker with IT Support Skills Employment, Development & Information Centre Athlone Rd, Longford, Longford Full-time, On-site 1 month ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=cfded3e35997459c81983c75e0d2d906)
 - [Community Employment Programme (CE) Caretaker with IT Support Skills Employment, Development & Information Centre Athlone Rd, Longford, Longford Full-time, On-site 1 month ago](https://jobsireland.ie/search-jobs/description?what=ict&jobId=c80729dcc5c748bb94366c4e69ab00db)
 
@@ -27,55 +28,73 @@ Discover Jobs
 Search
 More Options
 Select Filter
-10 Ict Jobs Available
+13 Ict Jobs Available
 Paid Position
 ICT Business Data Analyst
 JOE DUFFY (MOTORS) LIMITED
 DUBLIN 11 IRELAND, Dublin
 Full-time, On-site
-9 days ago
+13 days ago
+Paid Position
+IT Administrator
+NUTRITICS LIMITED
+SWORDS CO. DUBLIN, Dublin
+Full-time, Hybrid
+Today
+Paid Position
+IT Engineer
+B2B Office Solutions
+Tallaght, Dublin 24
+Full-time, On-site
+Today
+Paid Position
+Mobile and Laptop TECHNICIAN
+MR SMARTPHONE LIMITED
+Carrickmacross, Co. Monaghan
+Full-time, On-site
+2 days ago
 Paid Position
 IT Helpdesk Engineer
 Sigma Irish Acquico Limited
 Ballsbridge, Dublin 4
 Full-time, Hybrid
-Today
+4 days ago
 Paid Position
 IT Helpdesk Engineer
 Sigma Irish Acquico Limited
 Ballsbridge, Dublin 4
 Full-time, Hybrid
-Today
+4 days ago
 Paid Position
 IT Engineer
 Blake's Cross Rs Services Limited
 Lusk, Co. Dublin
 Full-time, On-site
-1 day ago
+5 days ago
 Paid Position
 ICT Financial Data Analyst
 ADECCO IRELAND LIMITED
 Dublin 2, Dublin 2
 Full-time, On-site
-8 days ago
+12 days ago
 Paid Position
 ICT Digital Marketing Executive
 AMAI LIMITED
 Dublin, Dublin
 Full-time, On-site
-8 days ago
+12 days ago
 Paid Position
 Information Systems Analyst
 ERRIGAL COUNTRY HOUSE HOTEL LIMITED
 COOTEHILL, CAVAN, IRELAND, Cavan
 Full-time, On-site
-15 days ago
+19 days ago
 Paid Position
 User Support Advisor
 Maynooth University
 Maynooth, Co. Kildare
 Full-time, On-site
-20 days ago
+24 days ago
 Community Employment Programme (CE)
 Caretaker with IT Support Skills
 Employment, Development & Information Centre

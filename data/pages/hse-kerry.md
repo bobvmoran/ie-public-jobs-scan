@@ -1,6 +1,6 @@
 # HSE jobs - Kerry
 URL: https://about.hse.ie/jobs/job-search/?county=Kerry
-Fetched: 2026-11-19T20:34:06+00:00
+Fetched: 2026-11-23T16:02:06+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
@@ -10,7 +10,6 @@ Status: ok (HTTP 200), pages read: 2
 - [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
 - [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 - [Programme Facilitator Disability 22949](https://about.hse.ie/jobs/job-search/programme-facilitator-disability-22949/)
-- [Clinical Nurse Specialist DML1882026](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-dml1882026/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Kerry ---
@@ -36,7 +35,7 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 15 results
+Showing 1 to 10 of 14 results
 
 In:
 
@@ -117,13 +116,13 @@ County: Kerry
 
 Date posted: 3 November 2026
 :
-Clinical Nurse Specialist DML1882026
+Social Care Worker BKK07261RP
 
-Category: Nursing and Midwifery
+Category: Health and Social Care Professionals
 
-County: Westmeath, Wicklow, Offaly, Longford, Laois, Kerry, Dublin South
+County: Kerry
 
-Date posted: 23 October 2026
+Date posted: 20 October 2026
 :
 Previous
 Page
@@ -194,19 +193,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 15 of 15 results
+Showing 11 to 14 of 14 results
 
 In:
 
 Kerry
-Social Care Worker BKK07261RP
-
-Category: Health and Social Care Professionals
-
-County: Kerry
-
-Date posted: 20 October 2026
-:
 Social Care Worker TR201026
 
 Category: Health and Social Care Professionals
