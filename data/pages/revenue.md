@@ -1,6 +1,6 @@
 # Revenue career opportunities
 URL: https://www.revenue.ie/en/corporate/information-about-revenue/careers/career-opportunities.aspx
-Fetched: 2026-11-23T16:05:01+00:00
+Fetched: 2026-11-30T17:03:46+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

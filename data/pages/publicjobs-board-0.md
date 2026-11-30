@@ -1,37 +1,35 @@
 # publicjobs job board (from 0)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=0
-Fetched: 2026-11-23T16:00:29+00:00
+Fetched: 2026-11-30T16:58:53+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Director, National Cancer Registry Ireland](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/11058-Director-National-Cancer-Registry-Ireland/en-GB)
-- [Deputy Director – Coastal Units Branch, Irish Coast Guard (IRCG)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10583-Deputy-Director-Coastal-Units-Branch-Irish-Coast-Guard-IRCG/en-GB)
-- [Deputy Director – Response Branch, Irish Coast Guard (IRCG)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10582-Deputy-Director-Response-Branch-Irish-Coast-Guard-IRCG/en-GB)
-- [Head of Financial Accounting - Dublin City Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10348-Head-of-Financial-Accounting-Dublin-City-Council/en-GB)
-- [Clerical Officer with fluency in Irish](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/9106-Clerical-Officer-with-fluency-in-Irish/en-GB)
-- [Senior Executive Architect - Dublin City Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10119-Senior-Executive-Architect-Dublin-City-Council/en-GB)
-- [Senior Assistant Chief Fire Officer - Roscommon County Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10126-Senior-Assistant-Chief-Fire-Officer-Roscommon-County-Council/en-GB)
-- [Senior Executive Parks and Landscape Officer - Kildare County Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10094-Senior-Executive-Parks-and-Landscape-Officer-Kildare-County-Council/en-GB)
-- [Senior Executive Engineer - Kerry County Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10128-Senior-Executive-Engineer-Kerry-County-Council/en-GB)
-- [Non-Executive Director (Major Infrastructure & Marine Projects) / Non-Executive Director (Property Development & Regeneration)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10618-Non-Executive-Director-Major-Infrastructure-Marine-Projects-Non-Executive-Director-Property-Development-Regeneration/en-GB)
-- [042869 – Senior Staff Officer, Lifelong Learning, Exams – Fixed Term (3 Years)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10894-042869-Senior-Staff-Officer-Lifelong-Learning-Exams-Fixed-Term-3-Years/en-GB)
-- [Head of Learning and Development – Grade VIII](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10895-Head-of-Learning-and-Development-Grade-VIII/en-GB)
-- [Staff Officer (Grade V) - Quality Assurance](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10804-Staff-Officer-Grade-V-Quality-Assurance/en-GB)
-- [Regional Project Management Office Lead (Dublin and North East)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10816-Regional-Project-Management-Office-Lead-Dublin-and-North-East/en-GB)
-- [Participation Programme Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10785-Participation-Programme-Manager/en-GB)
-- [Invasive Species Strategy Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10738-Invasive-Species-Strategy-Officer/en-GB)
-- [Invasive Species Risk Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10737-Invasive-Species-Risk-Officer/en-GB)
-- [Invasive Species Field Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10733-Invasive-Species-Field-Officer/en-GB)
-- [Deputy Principal](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10685-Deputy-Principal/en-GB)
-- [042884 – Deputy Librarian, Grade VII – Permanent (readvertisement)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10890-042884-Deputy-Librarian-Grade-VII-Permanent-readvertisement/en-GB)
-- [Head of Engagement and Innovation](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10861-Head-of-Engagement-and-Innovation/en-GB)
-- [Deputy Principal](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10992-Deputy-Principal/en-GB)
-- [Project Manager - Turas, Grade 5, 1 FTE, SPC, 012047](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10839-Project-Manager-Turas-Grade-5-1-FTE-SPC-012047/en-GB)
-- [Programme Director Turas, Assistant Secretary, 1 FTE, SPC 012056](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10818-Programme-Director-Turas-Assistant-Secretary-1-FTE-SPC-012056/en-GB)
-- [Senior Researcher - Health Information and Standards](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10803-Senior-Researcher-Health-Information-and-Standards/en-GB)
-- [TT7326 Regional Technology Transformation Lead, Dublin and North East](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10944-TT7326-Regional-Technology-Transformation-Lead-Dublin-and-North-East/en-GB)
-- [Senior Community Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10885-Senior-Community-Officer/en-GB)
-- [Head of Legal Affairs (Assistant Principal Officer)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ad80a1ea2c66/candidate/so/pm/1/pl/3/opp/10813-Head-of-Legal-Affairs-Assistant-Principal-Officer/en-GB)
+- [Director of the Probation Service 5-year fixed term contract](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11240-Director-of-the-Probation-Service-5-year-fixed-term-contract/en-GB)
+- [Head of Environmental Assessment in the Planning Division](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11122-Head-of-Environmental-Assessment-in-the-Planning-Division/en-GB)
+- [Head of Laboratories (Assistant Secretary General)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11241-Head-of-Laboratories-Assistant-Secretary-General/en-GB)
+- [Chief Executive Officer Irish Auditing and Accounting Supervisory Authority (IAASA)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/10814-Chief-Executive-Officer-Irish-Auditing-and-Accounting-Supervisory-Authority-IAASA/en-GB)
+- [Director, National Cancer Registry Ireland](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11058-Director-National-Cancer-Registry-Ireland/en-GB)
+- [Deputy Director – Coastal Units Branch, Irish Coast Guard (IRCG)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/10583-Deputy-Director-Coastal-Units-Branch-Irish-Coast-Guard-IRCG/en-GB)
+- [Deputy Director – Response Branch, Irish Coast Guard (IRCG)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/10582-Deputy-Director-Response-Branch-Irish-Coast-Guard-IRCG/en-GB)
+- [Head of Financial Accounting - Dublin City Council](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/10348-Head-of-Financial-Accounting-Dublin-City-Council/en-GB)
+- [Clerical Officer with fluency in Irish](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/9106-Clerical-Officer-with-fluency-in-Irish/en-GB)
+- [Head of Data (Ref: 14/26)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11423-Head-of-Data-Ref-14-26/en-GB)
+- [Communications Officer - Content](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11357-Communications-Officer-Content/en-GB)
+- [Grade VII ICT Project Manager NRS15682](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11396-Grade-VII-ICT-Project-Manager-NRS15682/en-GB)
+- [Assistant Staff Officer Panel (Part-time and Full-time roles)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11271-Assistant-Staff-Officer-Panel-Part-time-and-Full-time-roles/en-GB)
+- [Admissions and Registrations Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11272-Admissions-and-Registrations-Officer/en-GB)
+- [Director of Governance](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11265-Director-of-Governance/en-GB)
+- [Head of People](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11261-Head-of-People/en-GB)
+- [Recruitment Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11269-Recruitment-Officer/en-GB)
+- [Head of Global Engagement](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11264-Head-of-Global-Engagement/en-GB)
+- [Assistant Staff Officer (Grade IV) Panel](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11212-Assistant-Staff-Officer-Grade-IV-Panel/en-GB)
+- [Officer, People and Workplace](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11149-Officer-People-and-Workplace/en-GB)
+- [Staff Officer (Grade V) - HR Payroll](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11123-Staff-Officer-Grade-V-HR-Payroll/en-GB)
+- [Senior Executive Officer, Learning and Development Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11150-Senior-Executive-Officer-Learning-and-Development-Manager/en-GB)
+- [Officer, Finance and Governance - Financial Planning & Analysis](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11080-Officer-Finance-and-Governance-Financial-Planning-Analysis/en-GB)
+- [Anti-Doping Clean Sport Education Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/10777-Anti-Doping-Clean-Sport-Education-Manager/en-GB)
+- [Compliance Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11333-Compliance-Officer/en-GB)
+- [Senior Data Analyst - Healthcare Directorate](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-48114905005b/candidate/so/pm/1/pl/3/opp/11125-Senior-Data-Analyst-Healthcare-Directorate/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -61,7 +59,6 @@ Role
  
  
  
-  New filter options available
   New filter options available
   New filter options available
   New filter options available
@@ -108,8 +105,6 @@ County
   New filter options available
   New filter options available
   New filter options available
-  New filter options available
-  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Contract Type
@@ -125,9 +120,6 @@ Sector
  
  
  
-  New filter options available
-Show more
-This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Organisation
  
  
@@ -221,29 +213,52 @@ Organisation
   New filter options available
   New filter options available
   New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Medical Specialism
  
  
+ 
 Job search
 Keyword Search
  
-249 results match
+253 results match
 publicjobs
-Consultant Dermatologist - Sligo University Hospital
-Department/Organisation: HSE West & North West
-Location: Sligo University Hospital
-Advertising Date: 20 Nov 2026
-Closing Date: 25 Nov 2026
+Solicitor for the Commission of Investigation into the Handling of Historical Child Sexual Abuse in Day and Boarding Schools
+Department/Organisation: Department of Education and Youth
+Location: Dublin
+Advertising Date: 27 Nov 2026
+Closing Date: 17 Dec 2026
+publicjobs
+Director of the Probation Service 5-year fixed term contract
+Department/Organisation: Department of Justice, Home Affairs and Migration
+Location: Dublin
+Advertising Date: 27 Nov 2026
+Closing Date: 17 Dec 2026
+publicjobs
+Head of Environmental Assessment in the Planning Division
+Department/Organisation: Department of Housing, Local Government and Heritage
+Location: Dublin
+Advertising Date: 27 Nov 2026
+Closing Date: 17 Dec 2026
+publicjobs
+Head of Laboratories (Assistant Secretary General)
+Department/Organisation: Department of Agriculture, Food and the Marine
+Location: Kildare
+Advertising Date: 27 Nov 2026
+Closing Date: 17 Dec 2026
+publicjobs
+Chief Executive Officer Irish Auditing and Accounting Supervisory Authority (IAASA)
+Department/Organisation: Irish Auditing and Accounting Supervisory Authority
+Location: Kildare
+Advertising Date: 27 Nov 2026
+Closing Date: 17 Dec 2026
+publicjobs
+Control Room Operator in An Garda Síochána
+Department/Organisation: An Garda Síochána
+Location: Cork City, Dublin City, Galway City, Waterford City
+Advertising Date: 26 Nov 2026
+Closing Date: 17 Dec 2026
 publicjobs
 Legal Researcher in the Civil Service
 Department/Organisation: Civil Service
@@ -281,47 +296,29 @@ Location: Longford County Council
 Advertising Date: 13 Nov 2026
 Closing Date: 3 Dec 2026
 publicjobs
-Ombudsman for Children
-Department/Organisation: Office of the Ombudsman for Children
-Location: Dublin
-Advertising Date: 9 Nov 2026
-Closing Date: 26 Nov 2026
-publicjobs
 Clerical Officer with fluency in Irish
 Department/Organisation: Department of Rural and Community Development and The Gaeltacht
 Location: Galway
 Advertising Date: 6 Nov 2026
 Closing Date: 3 Dec 2026
-publicjobs
-Senior Executive Architect - Dublin City Council
-Department/Organisation: Dublin City Council
-Location: Dublin City Council
-Advertising Date: 6 Nov 2026
-Closing Date: 26 Nov 2026
-publicjobs
-Senior Assistant Chief Fire Officer - Roscommon County Council
-Department/Organisation: Roscommon County Council
-Location: Roscommon County Council
-Advertising Date: 6 Nov 2026
-Closing Date: 26 Nov 2026
-publicjobs
-Senior Executive Parks and Landscape Officer - Kildare County Council
-Department/Organisation: Kildare County Council
-Location: Kildare County Council
-Advertising Date: 6 Nov 2026
-Closing Date: 26 Nov 2026
-publicjobs
-Senior Executive Scientist - Meath County Council
-Department/Organisation: Meath County Council
-Location: Meath County Council
-Advertising Date: 6 Nov 2026
-Closing Date: 26 Nov 2026
-publicjobs
-Senior Executive Engineer - Kerry County Council
-Department/Organisation: Kerry County Council
-Location: Kerry County Council
-Advertising Date: 6 Nov 2026
-Closing Date: 26 Nov 2026
+State Boards
+Expression of Interest for Appointment as Independent Chairperson of the Audit and Risk Committee
+Department/Organisation: National Council for Special Education
+Location: Meath
+Advertising Date: 30 Nov 2026
+Closing Date: 11 Dec 2026
+State Boards
+Appointments as Chairperson and Ordinary Member to the Board of the Crawford Art Gallery
+Department/Organisation: Minister for Culture, Communications and Sport
+Location: Dublin
+Advertising Date: 27 Nov 2026
+Closing Date: 18 Dec 2026
+State Boards
+Appointments to the Board of Bus Átha Cliath - Dublin Bus
+Department/Organisation: Minister for Transport
+Location: Dublin
+Advertising Date: 24 Nov 2026
+Closing Date: 15 Dec 2026
 State Boards
 Call for Expressions of Interest - Membership of the Audit and Risk Committee of the Nursing and Midwifery Board of Ireland
 Department/Organisation: Nursing and Midwifery Board of Ireland
@@ -364,180 +361,168 @@ Department/Organisation: Department of Education and Youth
 Location: Other
 Advertising Date: 10 Nov 2026
 Closing Date: 4 Dec 2026
-State Boards
-Non-Executive Director (Major Infrastructure & Marine Projects) / Non-Executive Director (Property Development & Regeneration)
-Department/Organisation: Galway Harbour Company
-Location: Galway City
-Advertising Date: 9 Nov 2026
-Closing Date: 30 Nov 2026
-State Boards
-Appointments as Chairperson and Ordinary Member to the Board of the National Library of Ireland
-Department/Organisation: Minister for Culture, Communications and Sport
-Location: Dublin
-Advertising Date: 5 Nov 2026
-Closing Date: 26 Nov 2026
-State Boards
-Call for Expressions of Interest for appointment to the Staff Performance and Development Sub-Committee (SPDC) of the All Island Institute of Public Health
-Department/Organisation: All Island Institute of Public Health
-Location: Dublin
-Advertising Date: 4 Nov 2026
-Closing Date: 27 Nov 2026
-State Boards
-Appointment as Chairperson of the Board of the Health Service Executive (HSE)
-Department/Organisation: Minister for Health
-Location: Dublin
-Advertising Date: 3 Nov 2026
-Closing Date: 24 Nov 2026
 External Recruiter
-042864 – Technician – Microbiology – Permanent
-Department/Organisation: South East Technological University
-Location: Carlow
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-042869 – Senior Staff Officer, Lifelong Learning, Exams – Fixed Term (3 Years)
-Department/Organisation: South East Technological University
-Location: Carlow
-Advertising Date: 23 Nov 2026
-Closing Date: 8 Dec 2026
-External Recruiter
-Energy Safety Analyst
-Department/Organisation: Commission for Regulation of Utilities
-Location: Tallaght
-Advertising Date: 23 Nov 2026
-Closing Date: 4 Jan 2027
-External Recruiter
-Head of Learning and Development – Grade VIII
-Department/Organisation: Tallaght University Hospital
-Location: Tallaght University Hospital
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Executive Assistant (Grade IV)
-Department/Organisation: Education and Training Boards Ireland
-Location: Kildare
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Staff Officer (Grade V) - Quality Assurance
-Department/Organisation: Kildare and Wicklow Education and Training Board
-Location: Kildare, Wicklow
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Regional Project Management Office Lead (Dublin and North East)
-Department/Organisation: HSE Technology & Transformation
-Location: Dublin
-Advertising Date: 23 Nov 2026
-Closing Date: 8 Dec 2026
-External Recruiter
-Participation Programme Manager
-Department/Organisation: Sport Ireland
-Location: Dublin
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Invasive Species Strategy Officer
-Department/Organisation: National Biodiversity Data Centre
-Location: Waterford
-Advertising Date: 23 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Invasive Species Risk Officer
-Department/Organisation: National Biodiversity Data Centre
-Location: Waterford
-Advertising Date: 23 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Invasive Species Field Officer
-Department/Organisation: National Biodiversity Data Centre
-Location: Waterford
-Advertising Date: 23 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Deputy Principal
-Department/Organisation: St. Mary's Secondary School, Newport
-Location: Tipperary
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
-External Recruiter
-Consultant Cardiologist
-Department/Organisation: Beaumont Hospital
-Location: Mater Misericordiae University Hospital, Our Lady of Lourdes Hospital Drogheda
-Advertising Date: 23 Nov 2026
+Head of Data (Ref: 14/26)
+Department/Organisation: Road Safety Authority
+Location: Ballina, Cork City, Dublin City, Loughrea
+Advertising Date: 30 Nov 2026
 Closing Date: 14 Dec 2026
 External Recruiter
-042867 – Librarian Assistant, Grade IV – Specified Purpose (2 Years)
-Department/Organisation: South East Technological University
-Location: Carlow
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
+Communications Officer - Content
+Department/Organisation: The Arts Council
+Location: Dublin City
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
 External Recruiter
-042884 – Deputy Librarian, Grade VII – Permanent (readvertisement)
-Department/Organisation: South East Technological University
-Location: Carlow
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
+Grade VII ICT Project Manager NRS15682
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
 External Recruiter
-Head of Engagement and Innovation
-Department/Organisation: National College of Art and Design
+Librarian
+Department/Organisation: Laois County Council
+Location: Laois County Council
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Oifigeach Seirbhísí Teicneolaíocht Faisnéise
+Department/Organisation: Údarás na Gaeltachta
+Location: Galway
+Advertising Date: 30 Nov 2026
+Closing Date: 18 Dec 2026
+External Recruiter
+Assistant Staff Officer Panel (Part-time and Full-time roles)
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Admissions and Registrations Officer
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Director of Governance
+Department/Organisation: Health Research Board
+Location: Dublin City
+Advertising Date: 30 Nov 2026
+Closing Date: 21 Dec 2026
+External Recruiter
+Governance Administrator
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Head of People
+Department/Organisation: Health Research Board
+Location: Dublin City
+Advertising Date: 30 Nov 2026
+Closing Date: 21 Dec 2026
+External Recruiter
+Recruitment Officer
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Learning and Development - Human Resources Business Partner
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Head of Global Engagement
+Department/Organisation: Dún Laoghaire Institute of Art, Design and Technology
+Location: Dun Laoghaire
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Assistant Staff Officer (Grade IV) Panel
+Department/Organisation: Kildare and Wicklow Education and Training Board
+Location: Kildare, Wicklow
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Officer, People and Workplace
+Department/Organisation: Fáilte Ireland
 Location: Dublin
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
 External Recruiter
-Micro-credentials Administrator
-Department/Organisation: National College of Art and Design
+Staff Officer (Grade V) - HR Payroll
+Department/Organisation: Kildare and Wicklow Education and Training Board
+Location: Wicklow
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Senior Executive Officer, Learning and Development Manager
+Department/Organisation: Higher Education Authority
 Location: Dublin
-Advertising Date: 23 Nov 2026
-Closing Date: 7 Dec 2026
+Advertising Date: 30 Nov 2026
+Closing Date: 18 Dec 2026
 External Recruiter
-Deputy Principal
+Officer, Finance and Governance - Financial Planning & Analysis
+Department/Organisation: Fáilte Ireland
+Location: Dublin, Galway, Kerry, Sligo
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Anti-Doping Clean Sport Education Manager
+Department/Organisation: Sport Ireland
+Location: Dublin
+Advertising Date: 30 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Adult Education Resource Person
 Department/Organisation: City of Dublin Education and Training Board
 Location: Dublin
-Advertising Date: 22 Nov 2026
-Closing Date: 8 Dec 2026
+Advertising Date: 30 Nov 2026
+Closing Date: 16 Dec 2026
 External Recruiter
-Project Manager - Turas, Grade 5, 1 FTE, SPC, 012047
-Department/Organisation: University of Galway
-Location: Galway
-Advertising Date: 21 Nov 2026
-Closing Date: 10 Dec 2026
+Librarian
+Department/Organisation: Westmeath County Council
+Location: Westmeath
+Advertising Date: 30 Nov 2026
+Closing Date: 18 Dec 2026
 External Recruiter
-Programme Director Turas, Assistant Secretary, 1 FTE, SPC 012056
-Department/Organisation: University of Galway
-Location: Galway
-Advertising Date: 21 Nov 2026
-Closing Date: 10 Dec 2026
+DIB Website and Copy Editor (0.6FTE)
+Department/Organisation: Royal Irish Academy
+Location: Dublin
+Advertising Date: 30 Nov 2026
+Closing Date: 19 Dec 2026
 External Recruiter
-Senior Researcher - Health Information and Standards
+Compliance Officer
+Department/Organisation: National Gallery of Ireland
+Location: Dublin
+Advertising Date: 30 Nov 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+Librarian
+Department/Organisation: National Gallery of Ireland
+Location: Dublin
+Advertising Date: 29 Nov 2026
+Closing Date: 14 Dec 2026
+External Recruiter
+Senior Data Analyst - Healthcare Directorate
 Department/Organisation: Health Information and Quality Authority
 Location: Cork, Dublin, Galway
-Advertising Date: 21 Nov 2026
-Closing Date: 7 Dec 2026
+Advertising Date: 28 Nov 2026
+Closing Date: 14 Dec 2026
 External Recruiter
-TT7326 Regional Technology Transformation Lead, Dublin and North East
-Department/Organisation: HSE Technology & Transformation
-Location: HSE Dublin North County
-Advertising Date: 21 Nov 2026
-Closing Date: 9 Dec 2026
+Feidhmeannach Íocaíochtaí Iníoctha
+Department/Organisation: Údarás na Gaeltachta
+Location: Galway
+Advertising Date: 26 Nov 2026
+Closing Date: 11 Dec 2026
 External Recruiter
-Senior Community Officer
-Department/Organisation: Fingal County Council
-Location: Dublin
-Advertising Date: 21 Nov 2026
-Closing Date: 12 Dec 2026
-External Recruiter
-Senior Librarian
-Department/Organisation: Fingal County Council
-Location: Dublin
-Advertising Date: 21 Nov 2026
-Closing Date: 12 Dec 2026
-External Recruiter
-Head of Legal Affairs (Assistant Principal Officer)
-Department/Organisation: Residential Tenancies Board
-Location: Dublin City
-Advertising Date: 21 Nov 2026
-Closing Date: 7 Dec 2026
+Feidhmeannach Íocaíochtaí Deontais
+Department/Organisation: Údarás na Gaeltachta
+Location: Galway
+Advertising Date: 26 Nov 2026
+Closing Date: 11 Dec 2026
 Next page
 Create New Job Alert
 

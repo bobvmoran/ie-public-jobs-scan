@@ -1,14 +1,10 @@
 # ESB careers - data
 URL: https://careers.esb.ie/search/?q=data
-Fetched: 2026-11-23T16:06:16+00:00
+Fetched: 2026-11-30T17:05:08+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Senior Team Lead, Engineering Modelling Standards](https://careers.esb.ie/job/Dublin-Senior-Team-Lead%2C-Engineering-Modelling-Standards-D/1377248657/)
-- [Senior Professional, Engineering Data & Modelling](https://careers.esb.ie/job/Dublin-Senior-Professional%2C-Engineering-Data-&-Modelling-D/1377245457/)
-- [Operational Technology Solutions Engineer](https://careers.esb.ie/job/Dublin-Cork-Operational-Technology-Solutions-Engineer-D/1377353757/)
 - [IT Project Manager](https://careers.esb.ie/job/Dublin-IT-Project-Manager-D/1377881957/)
-- [Pensions Operations Manager](https://careers.esb.ie/job/Dublin-Pensions-Operations-Manager-D/1377305357/)
 - [Project Management Office Specialist](https://careers.esb.ie/job/The-Sidings-Project-Management-Office-Specialist-D/1377807157/)
 - [Cybersecurity Team Lead](https://careers.esb.ie/job/Dublin-Cybersecurity-Team-Lead-D/1377889457/)
 
@@ -28,32 +24,17 @@ Search by Location
 Show More Options
  
 Select how often (in days) to receive an alert:   Create Alert
-Results 1 – 11 of 11 Page 1 of 1
+Results 1 – 6 of 6 Page 1 of 1
 Title
 	Job Type	Category	Location	Date	
 					
  Reset
-
-Senior Team Lead, Engineering Modelling Standards
-	Full-time	Engineering - Other	Dublin, D, IE	11 Nov 2026	
-
-Senior Professional, Engineering Data & Modelling
-	Full-time	Engineering - Other	Dublin, D, IE	11 Nov 2026	
-
-Operational Technology Solutions Engineer
-	Full-time	Engineering - Electrical	Dublin/ Cork, D, IE	12 Nov 2026	
 
 Operations & Maintenance Package Lead, Tonn Nua
 	Full-time	Engineering - Other	ESB Head Office, Dublin, D, IE	17 Nov 2026	
 
 IT Project Manager
 	Full-time	IT - Project & Portfolio Management	Dublin, D, IE	18 Nov 2026	
-
-Pensions Operations Manager
-	Full-time	Business	Dublin, D, IE	11 Nov 2026	
-
-Admin Team Member - Supply Chain, Kilteel
-	Full-time	Business Support, Customer Service (Entry)	ESB Networks - Kilteel Pole Fi, KE, IE	11 Nov 2026	
 
 ESB Deputy Company Secretary - Subsidiary & JV Governance
 	Full-time	Business	Dublin, D, IE	18 Nov 2026	
@@ -66,7 +47,6 @@ Admin Team Member - Business Support - Clonmel
 
 Cybersecurity Team Lead
 	Full-time	IT - Cybersecurity	Dublin, D, IE	18 Nov 2026	
-Select how often (in days) to receive an alert:   Create Alert
 Accessibility
 Privacy Notice and Cookies Policy
 UK Modern Slavery Act

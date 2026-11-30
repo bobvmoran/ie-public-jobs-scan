@@ -1,11 +1,10 @@
 # HSE jobs - Technology & Transformation team
 URL: https://about.hse.ie/jobs/job-search/?team=Technology%20and%20transformation&health_region=
-Fetched: 2026-11-23T16:02:34+00:00
+Fetched: 2026-11-30T17:01:07+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Head of Planning and Portfolio Management, General manager TT7426](https://about.hse.ie/jobs/job-search/head-of-planning-and-portfolio-management-general-manager-tt7426/)
-- [Grade VII Data and Digital Communications Operations Lead TANDT6926 Extended](https://about.hse.ie/jobs/job-search/grade-vii-data-and-digital-communications-operations-lead-tandt6926/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?team=Technology%20and%20transformation&health_region= ---
@@ -31,7 +30,7 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 2 of 2 results
+Showing 1 to 1 of 1 results
 
 From
 
@@ -43,14 +42,6 @@ Category: Management/Admin/ICT
 County: All
 
 Date posted: 23 November 2026
-:
-Grade VII Data and Digital Communications Operations Lead TANDT6926 Extended
-
-Category: Management/Admin/ICT
-
-County: Dublin
-
-Date posted: 6 November 2026
 :
 HSE Live - we're here to help
 

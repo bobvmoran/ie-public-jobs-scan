@@ -1,10 +1,9 @@
 # HSE jobs - Tipperary
 URL: https://about.hse.ie/jobs/job-search/?county=Tipperary
-Fetched: 2026-11-23T16:01:55+00:00
+Fetched: 2026-11-30T17:00:24+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Interim Chief Information Officer NRS15698](https://about.hse.ie/jobs/job-search/interim-chief-information-officer-nrs15698/)
 - [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
 - [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 
@@ -32,21 +31,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 3 of 3 results
+Showing 1 to 2 of 2 results
 
 In:
 
 Tipperary
-Interim Chief Information Officer NRS15698
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Tipperary, Sligo, Offaly, Meath, Louth, Limerick, Leitrim, Kerry, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 12 November 2026
-:
 Grade VIII, Procurement Manager, Application Service NRS15680
 
 Category: Management/Admin/ICT

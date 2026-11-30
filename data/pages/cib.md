@@ -1,14 +1,14 @@
 # Citizens Information Board vacancies
 URL: https://www.citizensinformationboard.ie/en/news/vacancies.html
-Fetched: 2026-11-23T16:05:19+00:00
+Fetched: 2026-11-30T17:04:12+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Freedom of Information](https://www.citizensinformationboard.ie/en/freedom_of_information/)
 - [Data Hub](https://www.citizensinformationboard.ie/en/data-hub/)
-- [Assistant Principal, Financial Compliance and Reporting Manager](https://www.citizensinformationboard.ie/en/news/vacancies/ap20261109.html)
-- [Information Officer- South Munster CIS (Cornmarket, Cork)](https://www.citizensinformationboard.ie/en/news/vacancies/io_Cornmarket_20261104.html)
-- [Information Officer- South Munster CIS (Mallow)](https://www.citizensinformationboard.ie/en/news/vacancies/io_Mallow_20261104.html)
+- [Information Officer- North Dublin CIS (Joyce Street & Green Street, Dublin)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261127.html)
+- [Information Officer- South Connacht CIS (Castlebar & Westport, Co. Mayo)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261126.html)
+- [Information Officer- North Connacht & Ulster CIS (Buncrana, Co. Donegal)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261124.html)
 - [Data Protection](https://www.citizensinformationboard.ie/en/data_protection/)
 - [Access Officer](https://www.citizensinformationboard.ie/en/notices/access_officer.html)
 - [Re-use of Public Sector Information](https://www.citizensinformationboard.ie/en/notices/psi.html)
@@ -36,21 +36,25 @@ You are here:
 Home  /  News  /  Vacancies
 Vacancies
 Citizens Information Board (CIB)
-Assistant Principal, Financial Compliance and Reporting Manager
+There are currently no vacancies
 
 Volunteer positions
 Volunteers - South Munster CIS (Kerry)
 Volunteers - South Munster CIS (Bantry)
 
 Citizens Information Service (CIS)
-Information Officer- South Munster CIS (Cornmarket, Cork)
-Information Officer- South Munster CIS (Mallow)
+Information Officer- North Dublin CIS (Joyce Street & Green Street, Dublin)
+Information Officer- South Connacht CIS (Castlebar & Westport, Co. Mayo)
+Information Officer- North Connacht & Ulster CIS (Buncrana, Co. Donegal)
 
 Citizens Information Phone Service (CIPS)
 There are currently no vacancies
 
 The Money Advice and Budgeting Service (MABS)
+Administrator (Blanchardstown, Full-Time, Permanent)
+Dedicated Mortgage Arrears Adviser (Navan Co. Meath, Full-Time, Special Purpose)
 Dedicated Mortgage Arrears Adviser (Galway City, Full-Time, Fixed Term)
+
 National Advocacy Service (NAS)
 Senior Advocate Greater Dublin Region (Dublin, Temporary Contract)
 

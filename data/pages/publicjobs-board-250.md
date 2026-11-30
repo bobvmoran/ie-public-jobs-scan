@@ -1,6 +1,6 @@
 # publicjobs job board (from 250)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=250
-Fetched: 2026-11-23T16:01:02+00:00
+Fetched: 2026-11-30T16:59:29+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -49,7 +49,6 @@ Role
   New filter options available
   New filter options available
   New filter options available
-  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 County
@@ -60,8 +59,6 @@ County
  
  
  
-  New filter options available
-  New filter options available
   New filter options available
   New filter options available
   New filter options available
@@ -97,9 +94,6 @@ Sector
  
  
  
-  New filter options available
-Show more
-This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Organisation
  
  
@@ -193,23 +187,34 @@ Organisation
   New filter options available
   New filter options available
   New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
-  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Medical Specialism
  
  
+ 
 Job search
 Keyword Search
  
-249 results match
+253 results match
+External Recruiter
+Professionally Qualified Social Worker Rolling Campaign – South East Region
+Department/Organisation: Child and Family Agency - Tusla
+Location: Carlow, Dublin, Kilkenny, Waterford, Wexford, Wicklow
+Advertising Date: 10 Mar 2026
+Closing Date: 21 Dec 2026
+External Recruiter
+Social Care Leader (Community) Rolling Campaign 2026 Dublin North East
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin, Meath
+Advertising Date: 5 Mar 2026
+Closing Date: 28 Dec 2026
+External Recruiter
+Special Care Worker Children Residential Services Special Care Units
+Department/Organisation: Child and Family Agency - Tusla
+Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
+Advertising Date: 19 Feb 2026
+Closing Date: 31 Dec 2026
 Previous page
 Create New Job Alert
 

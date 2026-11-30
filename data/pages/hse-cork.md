@@ -1,20 +1,21 @@
 # HSE jobs - Cork
 URL: https://about.hse.ie/jobs/job-search/?county=Cork
-Fetched: 2026-11-23T16:01:37+00:00
+Fetched: 2026-11-30T17:00:04+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [General Manager Quality and Patient Safety, Cork University Hospital, HSE South West CUHM104383](https://about.hse.ie/jobs/job-search/general-manager-quality-and-patient-safety-cork-university-hospital-hse-south-west-cuhm104383/)
+- [Grade VII, Health Data Analyst NRS15642](https://about.hse.ie/jobs/job-search/grade-vii-health-data-analyst-nrs15642/)
+- [Grade VII, Financial Analyst NRS15685](https://about.hse.ie/jobs/job-search/grade-vii-financial-analyst-nrs15685/)
+- [Clinical Nurse Manager 2, Breast Care Nurse, BreastCheck South (Cork) NSS202630](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-2-breast-care-nurse-breastcheck-south-cork-nss202630/)
 - [Grade VII Project Manager NRS15684](https://about.hse.ie/jobs/job-search/grade-vii-project-manager-nrs15684/)
 - [Corlann South Disability Social Care Leader or Clinical Nurse Manager 1 CORL106822](https://about.hse.ie/jobs/job-search/corlann-south-disability-social-care-leader-or-clinical-nurse-manager-1-corl106822/)
 - [Corlann South Disability Sector Manager CORL106770](https://about.hse.ie/jobs/job-search/corlann-south-disability-sector-manager-corl106770/)
 - [Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-childrens-neurology-cork-university-hospital-cuhn100690/)
 - [General Manager, ICT Audit NRS15686](https://about.hse.ie/jobs/job-search/general-manager-ict-audit-nrs15686/)
 - [Property Manager (Technical Services Officer, NRS15551Chief Assistant)](https://about.hse.ie/jobs/job-search/property-manager-technical-services-officer-nrs15551chief-assistant/)
-- [Senior House Officer Registrar in Psychiatry with Child and Adolescent Mental Health Services, Cork and Kerry HSE South West – 4 Day week PSYCH2826](https://about.hse.ie/jobs/job-search/senior-house-officer-registrar-in-psychiatry-with-child-and-adolescent-mental-health-services-cork-and-kerry-hse-south-west-4-day-week-psych2826/)
-- [Interim Chief Information Officer NRS15698](https://about.hse.ie/jobs/job-search/interim-chief-information-officer-nrs15698/)
 - [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
 - [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
-- [Clinical Nurse Manager 3 Bainisteoir Altraí Cliniciúla 3 Disability Services HSE South West FSS an Iardheiscirt SWNM106027](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-3-bainisteoir-altrai-cliniciula-3-disability-services-hse-south-west-fss-an-iardheiscirt-swnm106027/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Cork ---
@@ -40,24 +41,72 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 18 results
+Showing 1 to 10 of 20 results
 
 In:
 
 Cork
+General Manager Quality and Patient Safety, Cork University Hospital, HSE South West CUHM104383
+
+Category: Management/Admin/ICT
+
+County: Cork
+
+Date posted: 26 November 2026
+:
+Regional Disability Lead NRS15699
+
+Category: Management/Admin/ICT
+
+County: Kerry, Cork
+
+Date posted: 26 November 2026
+:
+Grade VII, Health Data Analyst NRS15642
+
+Category: Management/Admin/ICT
+
+County: Dublin, Cork
+
+Date posted: 26 November 2026
+:
+Grade VII, Financial Analyst NRS15685
+
+Category: Management/Admin/ICT
+
+County: Cork
+
+Date posted: 26 November 2026
+:
+Corlann South Disability Staff Grade Physiotherapist CORL106987
+
+Category: Health and Social Care Professionals
+
+County: Cork
+
+Date posted: 25 November 2026
+:
+Clinical Nurse Manager 2, Breast Care Nurse, BreastCheck South (Cork) NSS202630
+
+Category: Nursing and Midwifery
+
+County: Cork
+
+Date posted: 25 November 2026
+:
+General Practitioner, General Medical Services Scheme SWMD106635 Amended
+
+Category: Medical and Dental
+
+County: Cork
+
+Date posted: 24 November 2026
+:
 Grade VII Project Manager NRS15684
 
 Category: Management/Admin/ICT
 
 County: Limerick, Cork
-
-Date posted: 23 November 2026
-:
-General Practitioner, General Medical Services Scheme SWMD106635
-
-Category: Medical and Dental
-
-County: Cork
 
 Date posted: 23 November 2026
 :
@@ -76,54 +125,6 @@ Category: Health and Social Care Professionals
 County: Cork
 
 Date posted: 20 November 2026
-:
-Corlann South Disability Sector Manager CORL106770
-
-Category: Management/Admin/ICT
-
-County: Cork
-
-Date posted: 20 November 2026
-:
-Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690
-
-Category: Nursing and Midwifery
-
-County: Cork
-
-Date posted: 19 November 2026
-:
-General Manager, ICT Audit NRS15686
-
-Category: Management/Admin/ICT
-
-County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
-:
-Property Manager (Technical Services Officer, NRS15551Chief Assistant)
-
-Category: General Support
-
-County: Kerry, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
-:
-Endoscopy Operative Band 1, Cork University Hospital, HSE South West CUHG106683
-
-Category: Patient and Client Care
-
-County: Cork
-
-Date posted: 18 November 2026
-:
-Senior House Officer Registrar in Psychiatry with Child and Adolescent Mental Health Services, Cork and Kerry HSE South West – 4 Day week PSYCH2826
-
-Category: Medical and Dental
-
-County: Kerry, Cork
-
-Date posted: 17 November 2026
 :
 Previous
 Page
@@ -194,11 +195,51 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 18 of 18 results
+Showing 11 to 20 of 20 results
 
 In:
 
 Cork
+Corlann South Disability Sector Manager CORL106770
+
+Category: Management/Admin/ICT
+
+County: Cork
+
+Date posted: 20 November 2026
+:
+Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690
+
+Category: Nursing and Midwifery
+
+County: Cork
+
+Date posted: 19 November 2026
+:
+General Manager, ICT Audit NRS15686
+
+Category: Management/Admin/ICT
+
+County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
+
+Date posted: 19 November 2026
+:
+Property Manager (Technical Services Officer, NRS15551Chief Assistant)
+
+Category: General Support
+
+County: Kerry, Galway, Dublin, Cork, Kilkenny
+
+Date posted: 19 November 2026
+:
+Endoscopy Operative Band 1, Cork University Hospital, HSE South West CUHG106683
+
+Category: Patient and Client Care
+
+County: Cork
+
+Date posted: 18 November 2026
+:
 Social Care Worker SWHS103821
 
 Category: Health and Social Care Professionals
@@ -206,24 +247,6 @@ Category: Health and Social Care Professionals
 County: Kerry, Cork
 
 Date posted: 16 November 2026
-:
-Interim Chief Information Officer NRS15698
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Tipperary, Sligo, Offaly, Meath, Louth, Limerick, Leitrim, Kerry, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 12 November 2026
-:
-Corlann South Disability Staff Grade Clinical Educational Psychologist CORL106302
-
-Category: Health and Social Care Professionals
-
-County: Cork
-
-Date posted: 10 November 2026
 :
 Grade VIII, Procurement Manager, Application Service NRS15680
 
@@ -242,14 +265,6 @@ Category: Management/Admin/ICT
 County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny, All
 
 Date posted: 10 November 2026
-:
-Clinical Nurse Manager 3 Bainisteoir Altraí Cliniciúla 3 Disability Services HSE South West FSS an Iardheiscirt SWNM106027
-
-Category: Nursing and Midwifery
-
-County: Cork
-
-Date posted: 6 November 2026
 :
 Nursing and Midwifery Staff Bank, HSE Southwest SBNMSW1 - Amended
 

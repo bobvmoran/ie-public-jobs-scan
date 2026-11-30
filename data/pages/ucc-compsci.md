@@ -1,6 +1,6 @@
 # UCC Computer Science vacancies
 URL: https://www.ucc.ie/en/compsci/vacancies/
-Fetched: 2026-11-23T16:06:43+00:00
+Fetched: 2026-11-30T17:05:37+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -35,14 +35,6 @@ Allow all
 Allow selection
 Reject all
 Skip to main content
-UCC Website User Experience Survey 2026
-
-Your feedback helps us make improvements to the UCC website and deliver the best experience to the people who use it. Participate in the UCC website user experience survey and be in with a chance to win one of 15 UCC hoodies!
-
-Take the survey now!
-(opens in a new tab)
-Maybe later
-I'm not interested. Don't show this again.
 Students
 Staff
 Study

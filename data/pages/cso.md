@@ -1,6 +1,6 @@
 # CSO vacancies
 URL: https://www.cso.ie/en/aboutus/careers/ourvacancies/
-Fetched: 2026-11-23T16:05:06+00:00
+Fetched: 2026-11-30T17:03:51+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

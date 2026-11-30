@@ -1,11 +1,12 @@
 # HSE jobs - Clare
 URL: https://about.hse.ie/jobs/job-search/?county=Clare
-Fetched: 2026-11-23T16:01:48+00:00
+Fetched: 2026-11-30T17:00:16+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193](https://about.hse.ie/jobs/job-search/clinical-engineering-technician-teicneoir-innealtoireachta-cliniciuil-hsemw26193/)
+- [Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198](https://about.hse.ie/jobs/job-search/head-of-service-finance-ceann-na-seirbhise-airgeadais-hsemw26198/)
 - [Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195](https://about.hse.ie/jobs/job-search/quality-and-patient-safety-qps-advisor-grade-vii-supplementary-panel-grad-vii-hsemw26195/)
-- [Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190](https://about.hse.ie/jobs/job-search/expression-of-interest-grade-to-grade-grade-vii-integrated-healthcare-area-managers-office-oifig-bhainisteoir-an-cheantair-curam-slainte-comhthaite-grad-vii-hsemw26190/)
 - [Day Service Manager Disability Services 106682](https://about.hse.ie/jobs/job-search/day-service-manager-disability-services-106682/)
 
 ## Page text
@@ -32,11 +33,35 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 14 results
+Showing 1 to 10 of 12 results
 
 In:
 
 Clare
+Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 30 November 2026
+:
+Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 30 November 2026
+:
+Multi-Task Attendant St. Joseph’s Hospital, Ennis HSEMW30426
+
+Category: Patient and Client Care
+
+County: Clare
+
+Date posted: 24 November 2026
+:
 Support Worker Disability Services 106923
 
 Category: Patient and Client Care
@@ -61,24 +86,6 @@ County: Tipperary (North), Limerick, Clare
 
 Date posted: 20 November 2026
 :
-Expression of Interest Grade to Grade Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite Grád VII HSEMW26190
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 20 November 2026
-:
-Social Care Practitioner Senior, Mental Health HSEMW26191 - Amended
-
-Category: Health and Social Care Professionals
-
-County: Clare
-
-Date posted: 18 November 2026
-:
 Day Service Manager Disability Services 106682
 
 Category: Health and Social Care Professionals
@@ -87,23 +94,7 @@ County: Clare
 
 Date posted: 17 November 2026
 :
-Social Worker, Senior Medical, CAMHS, 5 OVER7 ROLE HSEMW26192
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 17 November 2026
-:
 Support Worker Disability Services 106491
-
-Category: Patient and Client Care
-
-County: Clare
-
-Date posted: 12 November 2026
-:
-Support Worker Disability Services 106436
 
 Category: Patient and Client Care
 
@@ -118,6 +109,14 @@ Category: Health and Social Care Professionals
 County: Clare
 
 Date posted: 12 November 2026
+:
+Multi-Task Attendant St Ita's Hospital Supplementary Panel HSEMW29826
+
+Category: Patient and Client Care
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 9 November 2026
 :
 Previous
 Page
@@ -188,19 +187,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 13 of 13 results
+Showing 11 to 12 of 12 results
 
 In:
 
 Clare
-Multi-Task Attendant St Ita's Hospital Supplementary Panel HSEMW29826
-
-Category: Patient and Client Care
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 9 November 2026
-:
 Staff Nurse Mental Health Altra Foirne, Meabhairshláinte. Rolling Campaign HSEMW26160
 
 Category: Nursing and Midwifery
