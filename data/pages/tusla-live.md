@@ -1,38 +1,44 @@
 # Tusla live jobs
 URL: https://tusla-candidate.thehirelab.com/livejobs
-Fetched: 2026-11-30T17:01:15+00:00
+Fetched: 2026-12-07T17:05:07+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Social Care Worker Airne Villa Rolling 2026](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV554HCRZSY)
 - [General Manager Tusla Education Support Services (TESS)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV62FWAR2GC)
+- [Grade VIII Senior Health and Safety Advisor](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV7GJ2RFGBD)
+- [General Manager Regional Services West North East](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV7TVTFDDR7)
 - [Deputy Social Care Manager - Children Residential Services- Tipperary](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV86J643NRC)
+- [Grade VII Recruitment Officer Tusla Recruit HR Department](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CV9J2HN3FD5)
 - [**EXTENDED Closing date** Deputy Social Care Manager (On Shift) Special Care Dublin units- rolling campaign](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVA5S2N5E5J)
-- [Principal Social Worker Southwest](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVA9EUGGYGP)
-- [Social Care Manager Childrens Residential Services Iolar House, Dublin 9 (Temporary)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVBAM5M94H9)
 - [Social Care Manager - Childrens Residential Services Tipperary](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVBYK4NM5UQ)
-- [Grade VII Legal Advisor](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVE427NC72S)
-- [Grade VII Finance Officer Southwest](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVGJAQ4NYEU)
 - [Social Care Leader Airne Villa Rolling 2026](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVJ7GRPP82Q)
-- [Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVJYBEVPVRN)
-- [Education Welfare Officer (Cork, Bray & Dublin Only)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVUQ6TWANPL)
+- [** Extended closing date** Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVJYBEVPVRN)
+- [Grade VIII Commissioning Manager Dublin North East Region](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVPF9QNAGVY)
+- [Grade VII Freedom Of information Officer Southeast](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVQGXSLTCCT)
+- [Grade VIII Property Manager](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVT7W9B55XY)
 - [Grade VII TEP Business Support Manager](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVYF3MQ5SVB)
+- [Social Care Manager (Community) Cavan / Monaghan](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVYKMQV7HXG)
 - [**Extended closing date** Social Care Manager Children Residential Services- Special Care Units Dublin Units rolling campaign](https://tusla-candidate.thehirelab.com/LiveJobs/ViewJob/CVZNYAH4WE9)
 
 ## Page text
 --- page 1: https://tusla-candidate.thehirelab.com/livejobs ---
 Location:
+Senior Speech and Language Therapist - Assessment, Counselling, and Therapy Services ACTS - Dublin
+
+Location: ACTS Building, Ballyowen, Palmerstown, Dublin 20
+
 Grade VI Midwest
 
 Location: Location of Post The current vacancy is based in 25 Newcastle Road, Co. Galway. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in the Midwest. The future vacancies may arise across Network of Midwest. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
-Grade V Finance Southwest.
-
-Location: Ireland
-
 Social Care Worker Airne Villa Rolling 2026
 
 Location: Airne Villa Assessment & Resource Centre Killarney Co Kerry
+
+Senior Occupational Therapist Dublin Mid Leinster, Dublin North-East and Mid-West Regions
+
+Location: The current vacancies are in Dublin Mid Leinster, Dublin North-East and Mid-West Regions . However, the initial assignment will be confirmed upon appointment.
 
 General Manager Tusla Education Support Services (TESS)
 
@@ -42,9 +48,13 @@ Social Work Team Lead Rolling Campaign Dublin Mid Leinster Region
 
 Location: A panel will be formed to fill existing and future vacancies for the role of Social Work Team Lead by Regional Network Panels. However, the initial assignment will be confirmed upon appointment. As this campaign is to fill vacancies within individual Regional Networks within the Dublin Mid Leinster Region, you will be required in your application questions to state the Regional Network of your preference. The Regional Networks are as follows for the DML Region: Dublin South City Dublin South-West Kildare North / Dublin West Kildare South Longford / Westmeath
 
-Family Support Practitioner Peer Support (15 Hour Week) Sligo, Leitrim, Roscommon
+Grade VIII Senior Health and Safety Advisor
 
-Location: The vacancies are in Sligo, Leitrim, Roscommon However, the initial assignment will be confirmed upon appointment. A panel may be created for the purpose of filling current vacancies. Once vacancies are appointed the panel will cease. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
+Location: The current vacancy is in the Brunel Building, Heuston South Quarter, Dublin.
+
+General Manager Regional Services West North East
+
+Location: The current vacancy is Temporary. Base negotiable, within the West North East Region. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part-time duration will be filled. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
 Deputy Social Care Manager - Children Residential Services- Tipperary
 
@@ -54,29 +64,21 @@ Social Care Worker Childrens Residential Services Dublin North East rolling camp
 
 Location: The current vacancies are in Children’s Residential Centres in the Dublin North East region. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in Children’s Residential Centres in the Dublin North East region.
 
-Senior Psychologist- Dublin South City
-
-Location: The current vacancy is in Lord Edward Street. However, the initial assignment will be confirmed upon appointment.
-
 Social Work Team Lead Rolling Campaign 2026 - Dublin North East Region
 
 Location: A panel will be formed to fill existing and future vacancies for the role of Social Work Team Lead by Regional Network Panels. However, the initial assignment will be confirmed upon appointment. As this campaign is to fill vacancies within individual Regional Networks within the Dublin North-East Region, you will be required in your application questions to state the Regional Network of your preference. The Regional Networks are as follows for the Dublin North-East Region: Region: Dublin North-East Regional Network: Dublin North City OR Dublin North-West OR Meath OR North County Dublin OR North Dublin Important Information: For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/ Individual panels may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in the following Regional Networks of Dublin North-East. The future vacancies may arise across Tusla Area/ Region of Dublin North-East.
+
+Grade VII Recruitment Officer Tusla Recruit HR Department
+
+Location: The current vacancy is based in Brunel Building, Heuston South Quarter, Dublin 8. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part-time duration will be filled in Tusla Recruit, Brunel Building, Heuston South Quarter, Dublin 8. The future vacancies may arise within Tusla Recruit, Brunel Building, Heuston South Quarter, Dublin 8.. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
 **EXTENDED Closing date** Deputy Social Care Manager (On Shift) Special Care Dublin units- rolling campaign
 
 Location: Special Care Units in Dublin
 
-Principal Social Worker Southwest
-
-Location: South West Region
-
 Social Work Team Lead Rolling Campaign Southeast Region
 
 Location: South-East Region, Ireland
-
-Social Care Manager Childrens Residential Services Iolar House, Dublin 9 (Temporary)
-
-Location: The current vacancy is temporary and is in a Children’s Residential Unit in Dublin 9. However, the initial assignment will be confirmed upon appointment.
 
 Social Care Worker Childrens Residential Services Dublin Mid Leinster rolling campaign
 
@@ -102,6 +104,10 @@ GRADUATE SOCIAL CARE WORKER Childrens Residential Services and Special Care 2027
 
 Location: Ireland
 
+Aftercare Worker Midwest
+
+Location: The are two initial vacancies; 1. Temporary and full-time based in Henry Street, Limerick. 2. Temporary and full-time based in Tullamore Primary Care Centre However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in the Midwest. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
+
 Professionally Qualified Social Worker with International Qualification
 
 Location: Nationwide
@@ -110,9 +116,9 @@ Social Care Worker - Childrens Residential Services MidWest rolling campaign
 
 Location: Children’s Residential Centres in the MidWest.
 
-Grade VII Legal Advisor
+Grade V Tusla Recruit Corporate Office Brunel Building, Heuston South Quarter, Dublin 8
 
-Location: Dublin, Ireland
+Location: Heuston South Quarter, Saint John's Road West, Kilmainham, Dublin 8, Ireland
 
 Professionally Qualified Social Worker Rolling Campaign South East Region
 
@@ -122,29 +128,13 @@ Location: Dublin South East/Wicklow/Carlow/Kilkenny/Wexford/Waterford/South Kilk
 
 Location: Special Care Units – Dublin (Portrane and Lucan) & Limerick
 
-Social Care Worker - Childrens Residential Services - The Heathers, Donegal
-
-Location: The Heathers, Donegal
-
 Social Care Worker - Childrens Residential Services NorthWest rolling campaign
 
 Location: Children’s Residential Centres in the NorthWest.
 
-Senior Addiction Counsellor- Dublin Mid Leinster (temporary post) ***CLOSING DATE EXTENDED***
-
-Location: The current vacancy is in ACTS Building Ballyowen Palmerstown Dublin 20. However, the initial assignment will be confirmed upon appointment.
-
 Senior Social Work Practitioner 2026 Rolling Campaign Mid West Region
 
 Location: Clare & South Galway , Galway North, Laois & Offaly, Limerick North & West , North Tipperary – Limerick South & East
-
-Social Care Worker - Childrens Residential Services - Dublin 15
-
-Location: Children’s Residential Unit in Dublin 15
-
-Grade VII Finance Officer Southwest
-
-Location: Southwest Ireland
 
 Senior Social Work Practitioner Rolling Campaign Dublin Mid Leinster Region
 
@@ -158,10 +148,6 @@ Return to Practice Professionally Qualified Social Worker
 
 Location: Ireland
 
-Signs of Safety Learning & Development Practice Lead Regional West North East
-
-Location: The current vacancy will be based in Cavan/Monaghan or Louth. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled. The future vacancies may arise across Tusla Region of West North East / Network of Regional West North East. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
-
 Senior Social Work Practitioner Rolling Campaign 2026 - Dublin North East Region
 
 Location: A panel will be formed to fill existing and future vacancies for the role of Social Work Team Lead by Regional Network Panels. However, the initial assignment will be confirmed upon appointment. As this campaign is to fill vacancies within individual Regional Networks within the Dublin North-East Region, you will be required in your application questions to state the Regional Network of your preference. The Regional Networks are as follows for the Dublin North-East Region: Region: Dublin North-East Regional Network: Dublin North City OR Dublin North-West OR Meath OR North County Dublin OR North Dublin Important Information: For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/ Individual panels may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in the following Regional Networks of Dublin North-East. The future vacancies may arise across Tusla Area/ Region of Dublin North-East.
@@ -174,29 +160,25 @@ Professionally Qualified Social Worker 2026 Rolling Campaign West North East Reg
 
 Location: Mayo, Donegal, Sligo / Leitrim / Roscommon, Cavan / Monaghan, Louth
 
-Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)
+** Extended closing date** Social Care Manager Temporary Emergency Placements (TEP) Fixed Term (1 year)
 
 Location: The current 6 vacancies are nationwide. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled. For Tusla Region/ Networks please check the following link: Find My Network
 
-Social Care Worker Childrens Residential Services Wexford
+Family Support Practitioner- Longford/Westmeath
 
-Location: The current vacancies are in a Children’s Residential Units throughout Wexford. However, the initial assignment will be confirmed upon appointment.
-
-Social Care Leader - Childrens Residential Services Sorel Lodge, Co. Limerick
-
-Location: Limerick, Ireland
+Location: The current vacancies are in Tivoli House, Dublin Road, Longford Town. However, the initial assignment will be confirmed upon appointment.
 
 Senior Child & Family Support Network Co-Ordinator- Carlow/Kilkenny
 
 Location: Carlow
 
-Family Support Practitioner Limerick North West / North Tipperary/ Limerick South East
+Grade VIII Commissioning Manager Dublin North East Region
 
-Location: The current vacancy is based in Civic Offices, Limerick Road, Nenagh, Co. Tipperary. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in the Midwest. The future vacancies may arise across Tusla Region of Midwest / Network of Limerick North West / North Tipperary/ Limerick South East. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
+Location: The current vacancy is in Park House, North Circular Rd, Grangegorman, Dublin 7 D07 EWV4. However, the initial assignment will be confirmed upon appointment. A panel may be created for the purpose of filling current vacancies. Once vacancies are appointed the panel will cease. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
-Social Care Leader - Childrens Residential Services - The Heathers, Donegal
+Grade VII Freedom Of information Officer Southeast
 
-Location: The current vacancies are in The Heathers, Donegal. However, the initial assignment will be confirmed upon appointment.
+Location: Southeast Ireland
 
 Special Care Worker - Children Residential Services -Special Care Units
 
@@ -210,25 +192,21 @@ Senior Social Work Practitioner 2026 Rolling Campaign West North-East Region
 
 Location: Donegal, Sligo Leitrim Roscommon, Mayo, Cavan Monaghan, Louth
 
-Social Care Worker - Childrens Residential Services - Dublin South
+Grade VIII Property Manager
 
-Location: Children’s Residential Centres in the Dublin 8, 14, 22
+Location: The current vacancy is in Estates Department, Brunel Building Heuston South Quarter Dublin 8.
+
+Senior Psychologist ACTS Dublin Mid Leinster, Dublin North-East and Mid-West Regions
+
+Location: The current vacancies are in Dublin Mid Leinster, Dublin North-East and Mid-West Regions . However, the initial assignment will be confirmed upon appointment.
 
 Social Work Team Lead Rolling Campaign Southwest Region
 
 Location: Southwest Ireland
 
-Education Welfare Officer (Cork, Bray & Dublin Only)
-
-Location: The are four initial vacancies that are based in: Cork, Bray & Dublin. However, the initial assignment will be confirmed upon appointment.
-
 Professionally Qualified Social Worker Louth
 
 Location: The current vacancies is/are in Louth. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in Louth. The future vacancies may arise across Tusla Network of Louth. For Tusla Region/ Networks please check the following link: Find My Network
-
-Special Care Multi-Task Attendant Children Special Care Residential Services
-
-Location: The current vacancy/vacancies is/are in: - Crannog Nua, Dublin - Ballydowd, Dublin. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled.
 
 Senior Social Work Practitioner Rolling Campaign 2026 South-East Region
 
@@ -257,6 +235,14 @@ Location: Nationwide
 Grade VII TEP Business Support Manager
 
 Location: Dublin, Ireland
+
+Social Care Manager (Community) Cavan / Monaghan
+
+Location: The current vacancy is in Cavan / Monaghan. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled. The future vacancies may arise across Tusla Region of West North East / Network of Cavan/Monaghan. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
+
+Grade V Mid West
+
+Location: The initial vacancy is temporary and based in Clare/South Galway. However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled in Clare & South Galway, Galway North, Laois & Offaly, Limerick North & West, North Tipperary / Limerick South & East. The future vacancies may arise across Tusla Area/ Region of Mid West. For Tusla Regions & Networks please check the following link: https://www.tusla.ie/get-in-touch/local-area-offices/
 
 Professionally Qualified Social Worker Rolling Campaign South West Region
 

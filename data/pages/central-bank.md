@@ -1,6 +1,6 @@
 # Central Bank current vacancies
 URL: https://www.candidatemanager.net/cm/p/pJobs.aspx?mid=YUYF&sid=BDCXCX&a=1bqO7eBaJhQ%3d
-Fetched: 2026-11-30T17:04:04+00:00
+Fetched: 2026-12-07T17:07:43+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

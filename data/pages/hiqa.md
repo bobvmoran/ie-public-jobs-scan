@@ -1,6 +1,6 @@
 # HIQA careers
 URL: https://www.hiqa.ie/about-us/careers
-Fetched: 2026-11-30T17:04:54+00:00
+Fetched: 2026-12-07T17:08:34+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -102,11 +102,6 @@ Closing date
 Chief Executive Officer/ Príomhoifigeach Feidhmiúcháin
 Closing date
 5:00pm on 09 Dec 2026
-Senior Researcher - Health Information and Standards / Taighdeoir Sinsearach - Faisnéis agus Caighdeáin Sláinte
-Location
-Dublin, Cork or Galway / Baile Átha Cliath, Corcaigh nó Gaillimh
-Closing date
-5:00pm on 07 Dec 2026
 CONTACT US
 Cork office
 Dublin office

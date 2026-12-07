@@ -1,12 +1,10 @@
 # HSE jobs - Kerry
 URL: https://about.hse.ie/jobs/job-search/?county=Kerry
-Fetched: 2026-11-30T17:00:31+00:00
+Fetched: 2026-12-07T17:04:19+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Property Manager (Technical Services Officer, NRS15551Chief Assistant)](https://about.hse.ie/jobs/job-search/property-manager-technical-services-officer-nrs15551chief-assistant/)
-- [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
-- [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Kerry ---
@@ -32,7 +30,7 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 10 results
+Showing 1 to 4 of 4 results
 
 In:
 
@@ -52,56 +50,6 @@ Category: General Support
 County: Kerry, Galway, Dublin, Cork, Kilkenny
 
 Date posted: 19 November 2026
-:
-Social Care Worker SWHS103821
-
-Category: Health and Social Care Professionals
-
-County: Kerry, Cork
-
-Date posted: 16 November 2026
-:
-Grade VIII, Procurement Manager, Application Service NRS15680
-
-Category: Management/Admin/ICT
-
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny
-
-Date posted: 10 November 2026
-:
-Grade VII, Assistant Procurement Manager NRS15679
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny, All
-
-Date posted: 10 November 2026
-:
-Social Care Worker BKK07261RP
-
-Category: Health and Social Care Professionals
-
-County: Kerry
-
-Date posted: 20 October 2026
-:
-Social Care Worker TR201026
-
-Category: Health and Social Care Professionals
-
-County: Kerry
-
-Date posted: 20 October 2026
-:
-Senior Psychologist COD0626B
-
-Category: Health and Social Care Professionals
-
-County: Kerry
-
-Date posted: 20 October 2026
 :
 Nursing and Midwifery Staff Bank, HSE Southwest SBNMSW1 - Amended
 

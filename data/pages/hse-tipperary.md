@@ -1,11 +1,9 @@
 # HSE jobs - Tipperary
 URL: https://about.hse.ie/jobs/job-search/?county=Tipperary
-Fetched: 2026-11-30T17:00:24+00:00
+Fetched: 2026-12-07T17:04:12+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
-- [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Tipperary ---
@@ -31,29 +29,20 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 2 of 2 results
+0 results
 
 In:
 
 Tipperary
-Grade VIII, Procurement Manager, Application Service NRS15680
 
-Category: Management/Admin/ICT
+There are no matching results
 
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny
+improve your search results by:
 
-Date posted: 10 November 2026
-:
-Grade VII, Assistant Procurement Manager NRS15679
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny, All
-
-Date posted: 10 November 2026
-:
+double-checking your spelling
+using fewer keywords
+searching for something less specific
+Reset results
 HSE Live - we're here to help
 
 Monday to Friday: 8am to 8pm

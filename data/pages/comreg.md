@@ -1,6 +1,6 @@
 # ComReg careers
 URL: https://www.comreg.ie/about/careers/
-Fetched: 2026-11-30T17:04:41+00:00
+Fetched: 2026-12-07T17:08:17+00:00
 Status: ok (HTTP 307), pages read: 1
 
 ## Job-like links

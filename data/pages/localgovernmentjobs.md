@@ -1,11 +1,9 @@
 # localgovernmentjobs.ie vacancies
 URL: https://www.localgovernmentjobs.ie/Search/Vacancies
-Fetched: 2026-11-30T17:02:39+00:00
+Fetched: 2026-12-07T17:06:30+00:00
 Status: ok (HTTP 200), pages read: 5
 
 ## Job-like links
-- [Head of Financial Accounting](https://www.localgovernmentjobs.ie/jobs/Dublin-City-Council/Head-of-Financial-Accounting)
-- [Clerical Officer Clerical Officer Advertised Date: 16 Nov 2026 Closing Date: 04 Dec 2026, 12:00 PM Grade: Grade III Salary Scale: €31,935 – €49,413 Pay Type: Annual Salary Location: Laois](https://www.localgovernmentjobs.ie/jobs/Clerical-Officer/Laois)
 - [Senior Enterprise Development Officer](https://www.localgovernmentjobs.ie/jobs/Meath-County-Council/Senior-Enterprise-Development-Officer)
 - [Assistant Engineer](https://www.localgovernmentjobs.ie/jobs/Meath-County-Council/Assistant-Engineer-20261117)
 - [IS Technical Officer (Grade 5) 12 Month FTC](https://www.localgovernmentjobs.ie/jobs/Limerick-City-and-County-Council/IS-Technical-Officer-(Grade-5)-12-Month-FTC)
@@ -15,16 +13,21 @@ Status: ok (HTTP 200), pages read: 5
 - [Assistant Engineer](https://www.localgovernmentjobs.ie/jobs/Roscommon-County-Council/Assistant-Engineer-191126)
 - [GRADUATE ENGINEER (Fire Services)](https://www.localgovernmentjobs.ie/jobs/Mayo-County-Council/GRADUATE-ENGINEER-(Fire-Services))
 - [ASSISTANT ENGINEER](https://www.localgovernmentjobs.ie/jobs/Kerry-County-Council/ASSISTANT-ENGINEER-2026-12)
-- [EXECUTIVE ENGINEER Advertised Date: 26 Nov 2026 Closing Date: 10 Dec 2026, 05:00 PM Grade: EXECUTIVE ENGINEER Salary Scale: €60,858 - €84,596 Pay Type: Annual Salary Location: Kerry](https://www.localgovernmentjobs.ie/jobs/Archived-Kerry-County-Council-Jobs/EXECUTIVE-ENGINEER-2026-12)
+- [EXECUTIVE ENGINEER](https://www.localgovernmentjobs.ie/jobs/Kerry-County-Council/EXECUTIVE-ENGINEER-2026-12)
 - [Clerical Officer](https://www.localgovernmentjobs.ie/jobs/Wexford-County-Council/EOI-Clerical-Officer-2026)
 - [Staff Officer Dublin City Council Advertised Date: 25 Nov 2026 Closing Date: 11 Dec 2026, 12:00 AM Grade: Grade 5 Salary Scale: €52,761 - €63,109 Pay Type: Annual Salary Location: Dublin](https://www.localgovernmentjobs.ie/jobs/Dublin-City-Council/Staff-Officer)
-- [Librarian Clerical Officer Advertised Date: 30 Nov 2026 Closing Date: 11 Dec 2026, 12:00 PM Grade: Grade V Salary Scale: €52,761 - €63,109 Pay Type: Annual Salary Location: Laois](https://www.localgovernmentjobs.ie/jobs/Clerical-Officer/Librarian)
 - [Assistant Staff Officer - December 2026](https://www.localgovernmentjobs.ie/jobs/Limerick-City-and-County-Council/Assistant-Staff-Officer-16th-December-2026)
 - [Executive Fire Prevention Officer](https://www.localgovernmentjobs.ie/jobs/Dublin-City-Council/Executive-Fire-Prevention-Officer)
+- [Information Systems (IS) Project Leader](https://www.localgovernmentjobs.ie/jobs/Local-Government-Management-Agency/Information-Systems-(IS)-Project-Leader)
+- [Assistant Engineer Dec 2026](https://www.localgovernmentjobs.ie/jobs/Leitrim-County-Council/Assistant-Engineer-Dec-2026)
 - [Tenant Liaison Officer](https://www.localgovernmentjobs.ie/jobs/Carlow-County-Council/Tenant-Liaison-Officer)
 - [Temporary Senior Executive Officer](https://www.localgovernmentjobs.ie/jobs/Carlow-County-Council/Temporary-Senior-Executive-Officer-(3-year-Contrac)
-- [Graduate Engineer 25.33](https://www.localgovernmentjobs.ie/jobs/Clerical-Officer/Graduate-Engineer-25-33)
+- [Professionally Qualified Housing Welfare Officer](https://www.localgovernmentjobs.ie/jobs/Laois-County-Council/Professionally-Qualified-Housing-Welfare-Officer)
+- [Health and Safety Officer](https://www.localgovernmentjobs.ie/jobs/Donegal-County-Council/Health-and-Safety-Officer-2026)
+- [Assistant Staff Officer](https://www.localgovernmentjobs.ie/jobs/Louth-County-Council/Assistant-Staff-Officer-(1))
 - [Housing Welfare Officer (Rolling Competition)](https://www.localgovernmentjobs.ie/jobs/Offaly-County-Council/Housing-Welfare-Officer-(Rolling-Competition))
+- [Executive Technician (Architectural)](https://www.localgovernmentjobs.ie/jobs/Offaly-County-Council/26-35-Executive-Technician-(Architectural))
+- [Data & Organisational Performance Analyst](https://www.localgovernmentjobs.ie/jobs/Tipperary-County-Council/Data-Organisational-Performance-Analyst)
 - [Executive Architect](https://www.localgovernmentjobs.ie/jobs/Cork-County-Council/26-053-Executive-Architect)
 - [Assistant Architect](https://www.localgovernmentjobs.ie/jobs/Cork-County-Council/26-074-Assistant-Architect)
 - [Assistant Engineer Advertised Date: 20 May 2026 Closing Date: 19 Dec 2027, 04:00 PM Grade: Assistant Engineer Salary Scale: €47,770 - €74,068 Pay Type: Annual Salary Location: Monaghan](https://www.localgovernmentjobs.ie/jobs/Archived-Monaghan-County-Council-Jobs/Assistant-Engineer-2026)
@@ -44,89 +47,9 @@ Graduates
 Vacancies
  
 Advanced Search
-Showing 1-12 of 52 results
+Showing 1-12 of 61 results
 Show 12 24 36 All
-1 2 3 4 5
-Senior Executive Planner
-
-Longford County Council
-
-Advertised Date: 13 Nov 2026
-
-Closing Date: 03 Dec 2026, 03:00 PM
-
-Grade: Senior Executive Planner
-
-Salary Scale: €80,860 - €100,692 (EL 04 -2026)
-
-Pay Type: Annual Salary
-
-Location: Longford
-
-Head of Financial Accounting
-
-Dublin City Council
-
-Advertised Date: 13 Nov 2026
-
-Closing Date: 03 Dec 2026, 03:00 PM
-
-Grade: Head of Financial Accounting
-
-Salary Scale: €115,332, €120,573, €125,815, €131,055, €136,300
-
-Pay Type: Annual Salary
-
-Location: Dublin
-
-Light Equipment Operator
-
-Offaly County Council
-
-Advertised Date: 12 Nov 2026
-
-Closing Date: 03 Dec 2026, 04:00 PM
-
-Grade: Light Equipment Operator
-
-Salary Scale: €770.66 - €794.39
-
-Pay Type: Weekly Rate
-
-Location: Offaly
-
-Museum Curator (Grade VI)
-
-Sligo County Council
-
-Advertised Date: 12 Nov 2026
-
-Closing Date: 03 Dec 2026, 04:30 PM
-
-Grade: Grade VI
-
-Salary Scale: €58,474 - €71,437
-
-Pay Type: Annual Salary
-
-Location: Sligo
-
-Clerical Officer
-
-Clerical Officer
-
-Advertised Date: 16 Nov 2026
-
-Closing Date: 04 Dec 2026, 12:00 PM
-
-Grade: Grade III
-
-Salary Scale: €31,935 – €49,413
-
-Pay Type: Annual Salary
-
-Location: Laois
-
+1 2 3 4 5 6
 Technician Grade 1
 
 Meath County Council
@@ -239,36 +162,6 @@ Pay Type: Annual Salary
 
 Location: Roscommon
 
-Showing 1-12 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
-By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
-
-Allow all cookies
-
-Allow essential cookies only
-
-Copyright ©  2026
-Privacy Policy
-Contact Us
-Cookie Preferences
-
---- page 2: https://www.localgovernmentjobs.ie/Search/Vacancies ---
-My Account
-English Gaeilge
-Local Government Jobs 
-Search jobs
-Working in local government
-What we offer
-How we recruit
-Graduates
-  Vacancies
-Vacancies
- 
-Advanced Search
-Showing 13-24 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
 Executive Technician (Civil)
 
 Roscommon County Council
@@ -349,6 +242,36 @@ Pay Type: Annual Salary
 
 Location: Mayo
 
+Showing 1-12 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
+By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
+
+Allow all cookies
+
+Allow essential cookies only
+
+Copyright ©  2026
+Privacy Policy
+Contact Us
+Cookie Preferences
+
+--- page 2: https://www.localgovernmentjobs.ie/Search/Vacancies ---
+My Account
+English Gaeilge
+Local Government Jobs 
+Search jobs
+Working in local government
+What we offer
+How we recruit
+Graduates
+  Vacancies
+Vacancies
+ 
+Advanced Search
+Showing 13-24 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
 ASSISTANT ENGINEER
 
 Kerry County Council
@@ -367,7 +290,9 @@ Location: Kerry
 
 EXECUTIVE ENGINEER
 
-Advertised Date: 26 Nov 2026
+Kerry County Council
+
+Advertised Date: 01 Dec 2026
 
 Closing Date: 10 Dec 2026, 05:00 PM
 
@@ -459,36 +384,6 @@ Pay Type: Annual Salary
 
 Location: Dublin
 
-Showing 13-24 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
-By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
-
-Allow all cookies
-
-Allow essential cookies only
-
-Copyright ©  2026
-Privacy Policy
-Contact Us
-Cookie Preferences
-
---- page 3: https://www.localgovernmentjobs.ie/Search/Vacancies ---
-My Account
-English Gaeilge
-Local Government Jobs 
-Search jobs
-Working in local government
-What we offer
-How we recruit
-Graduates
-  Vacancies
-Vacancies
- 
-Advanced Search
-Showing 25-36 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
 Staff Officer
 
 Dublin City Council
@@ -507,7 +402,7 @@ Location: Dublin
 
 Librarian
 
-Clerical Officer
+Laois County Council
 
 Advertised Date: 30 Nov 2026
 
@@ -569,6 +464,36 @@ Pay Type: Weekly Rate
 
 Location: Donegal
 
+Showing 13-24 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
+By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
+
+Allow all cookies
+
+Allow essential cookies only
+
+Copyright ©  2026
+Privacy Policy
+Contact Us
+Cookie Preferences
+
+--- page 3: https://www.localgovernmentjobs.ie/Search/Vacancies ---
+My Account
+English Gaeilge
+Local Government Jobs 
+Search jobs
+Working in local government
+What we offer
+How we recruit
+Graduates
+  Vacancies
+Vacancies
+ 
+Advanced Search
+Showing 25-36 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
 Traffic Warden Supervisor
 
 Donegal County Council
@@ -587,7 +512,7 @@ Location: Donegal
 
 Traffic Litter Warden
 
-Clerical Officer
+Laois County Council
 
 Advertised Date: 26 Nov 2026
 
@@ -633,6 +558,22 @@ Pay Type: Annual Salary
 
 Location: Dublin
 
+Information Systems (IS) Project Leader
+
+Local Government Management Agency
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 17 Dec 2026, 01:00 PM
+
+Grade: Grade 7
+
+Salary Scale: €61,217 - €79,583 (LSI2)
+
+Pay Type: Annual Salary
+
+Location: Dublin
+
 Executive Librarian
 
 Roscommon County Council
@@ -665,6 +606,54 @@ Pay Type: Annual Salary
 
 Location: Roscommon
 
+Assistant Engineer Dec 2026
+
+Leitrim County Council
+
+Advertised Date: 02 Dec 2026
+
+Closing Date: 17 Dec 2026, 04:00 PM
+
+Grade: Assistant Engineer
+
+Salary Scale: €48,248 - €74,809
+
+Pay Type: Annual Salary
+
+Location: Leitrim
+
+Part-Time Branch Librarian November 2026
+
+Leitrim County Council
+
+Advertised Date: 02 Dec 2026
+
+Closing Date: 17 Dec 2026, 04:00 PM
+
+Grade: Branch Librarian
+
+Salary Scale: €17.49 - €27.06
+
+Pay Type: Hourly Rate
+
+Location: Leitrim
+
+INTEGRATION SUPPORT WORKER (GRADE VI)
+
+Mayo County Council
+
+Advertised Date: 01 Dec 2026
+
+Closing Date: 17 Dec 2026, 04:00 PM
+
+Grade: Grade 6
+
+Salary Scale: €58,474 - €71,437
+
+Pay Type: Annual Salary
+
+Location: Mayo
+
 Tenant Liaison Officer
 
 Carlow County Council
@@ -681,9 +670,25 @@ Pay Type: Annual Salary
 
 Location: Carlow
 
-Showing 25-36 of 52 results
+Executive Technician
+
+Carlow County Council
+
+Advertised Date: 26 Nov 2026
+
+Closing Date: 18 Dec 2026, 12:00 PM
+
+Grade: Executive Technician
+
+Salary Scale: €52,964 - €63,367 (LSI 2)
+
+Pay Type: Annual Salary
+
+Location: Carlow
+
+Showing 25-36 of 61 results
 Show 12 24 36 All
-1 2 3 4 5
+1 2 3 4 5 6
 By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
 
 Allow all cookies
@@ -708,25 +713,9 @@ Graduates
 Vacancies
  
 Advanced Search
-Showing 37-48 of 52 results
+Showing 37-48 of 61 results
 Show 12 24 36 All
-1 2 3 4 5
-Executive Technician
-
-Carlow County Council
-
-Advertised Date: 26 Nov 2026
-
-Closing Date: 18 Dec 2026, 12:00 PM
-
-Grade: Executive Technician
-
-Salary Scale: €52,964 - €63,367 (LSI 2)
-
-Pay Type: Annual Salary
-
-Location: Carlow
-
+1 2 3 4 5 6
 Temporary Senior Executive Officer
 
 Carlow County Council
@@ -743,21 +732,117 @@ Pay Type: Annual Salary
 
 Location: Carlow
 
-Graduate Engineer 25.33
+Professionally Qualified Housing Welfare Officer
 
-Clerical Officer
+Laois County Council
 
-Advertised Date: 12 Nov 2025
+Advertised Date: 01 Dec 2026
 
-Closing Date: 31 Dec 2026, 12:00 PM
+Closing Date: 18 Dec 2026, 12:00 PM
 
-Grade: Graduate
+Grade: Professionally Qualified Housing Welfare Officer
 
-Salary Scale: Year 1 €39,346, Year 2 €42,184.
+Salary Scale: €55,776 - €73,081 LSI1.
 
 Pay Type: Annual Salary
 
 Location: Laois
+
+Health and Safety Officer
+
+Donegal County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 21 Dec 2026, 12:00 PM
+
+Grade: Health and Safety Officer
+
+Salary Scale: €60,858 minimum to max LSI2 €84,596
+
+Pay Type: Annual Salary
+
+Location: Donegal
+
+Senior Library Assistant
+
+Donegal County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 21 Dec 2026, 12:00 PM
+
+Grade: Grade IV
+
+Salary Scale: €36,474 minimum to max LSI2 €56,015
+
+Pay Type: Annual Salary
+
+Location: Donegal
+
+Litter Warden
+
+Donegal County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 21 Dec 2026, 12:00 PM
+
+Grade: Litter Warden
+
+Salary Scale: €758.77 minimum to €782.62
+
+Pay Type: Weekly Rate
+
+Location: Donegal
+
+Litter Warden Supervisor
+
+Donegal County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 21 Dec 2026, 12:00 PM
+
+Grade: Litter Warden Supervisor
+
+Salary Scale: €923.97 minimum to €1,088.14 maximum
+
+Pay Type: Weekly Rate
+
+Location: Donegal
+
+Assistant Staff Officer
+
+Louth County Council
+
+Advertised Date: 07 Dec 2026
+
+Closing Date: 22 Dec 2026, 11:59 PM
+
+Grade: Grade IV
+
+Salary Scale: €36,474 – €56,015 (LSI 2) gross per annum
+
+Pay Type: Annual Salary
+
+Location: Louth
+
+Integration Support Co-ordinator
+
+Louth County Council
+
+Advertised Date: 07 Dec 2026
+
+Closing Date: 22 Dec 2026, 11:59 PM
+
+Grade: Grade VII
+
+Salary Scale: €61,217 - €79,583 (LSI 2) gross per annum
+
+Pay Type: Annual Salary
+
+Location: Louth
 
 Lifeguard/Leisure Attendant
 
@@ -774,22 +859,6 @@ Salary Scale: €17.79 - 19.86
 Pay Type: Hourly Rate
 
 Location:
-
-Executive Quantity Surveyor
-
-Kildare County Council
-
-Advertised Date: 16 Sep 2025
-
-Closing Date: 31 Dec 2026, 04:00 PM
-
-Grade: Executive Quantity Surveyor
-
-Salary Scale: €59,658 per annum to €82,929 per annum maximum
-
-Pay Type: Annual Salary
-
-Location: Kildare
 
 Housing Welfare Officer (Rolling Competition)
 
@@ -822,6 +891,84 @@ Salary Scale: €58,474 - €71,437 (LSI2).
 Pay Type: Annual Salary
 
 Location: Offaly
+
+Executive Quantity Surveyor
+
+Kildare County Council
+
+Advertised Date: 16 Sep 2025
+
+Closing Date: 31 Dec 2026, 04:00 PM
+
+Grade: Executive Quantity Surveyor
+
+Salary Scale: €59,658 per annum to €82,929 per annum maximum
+
+Pay Type: Annual Salary
+
+Location: Kildare
+
+Showing 37-48 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
+By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
+
+Allow all cookies
+
+Allow essential cookies only
+
+Copyright ©  2026
+Privacy Policy
+Contact Us
+Cookie Preferences
+
+--- page 5: https://www.localgovernmentjobs.ie/Search/Vacancies ---
+My Account
+English Gaeilge
+Local Government Jobs 
+Search jobs
+Working in local government
+What we offer
+How we recruit
+Graduates
+  Vacancies
+Vacancies
+ 
+Advanced Search
+Showing 49-60 of 61 results
+Show 12 24 36 All
+1 2 3 4 5 6
+Executive Technician (Architectural)
+
+Offaly County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 31 Dec 2026, 04:00 PM
+
+Grade: Executive Technician
+
+Salary Scale: €52,964 - €63,367
+
+Pay Type: Annual Salary
+
+Location: Offaly
+
+Branch Librarian
+
+Offaly County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 31 Dec 2026, 04:00 PM
+
+Grade: Branch Librarian
+
+Salary Scale: €31,377.06-€48,545.64
+
+Pay Type: Annual Salary
+
+Location:
 
 Assistant Planner
 
@@ -871,6 +1018,38 @@ Pay Type: Weekly Rate
 
 Location: Cork
 
+Assistant Planner
+
+Cork County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 07 Jan 2027, 02:00 PM
+
+Grade: Assistant Planner
+
+Salary Scale: €48,248 - €74,809
+
+Pay Type: Annual Salary
+
+Location: Cork
+
+Data & Organisational Performance Analyst
+
+Tipperary County Council
+
+Advertised Date: 03 Dec 2026
+
+Closing Date: 08 Jan 2027, 04:00 PM
+
+Grade: Data & Organisational Performance Analyst
+
+Salary Scale: €58,474 - €71,437 (2nd LSI)
+
+Pay Type: Annual Salary
+
+Location:
+
 Executive Architect
 
 Cork County Council
@@ -903,36 +1082,6 @@ Pay Type: Annual Salary
 
 Location: Cork
 
-Showing 37-48 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
-By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
-
-Allow all cookies
-
-Allow essential cookies only
-
-Copyright ©  2026
-Privacy Policy
-Contact Us
-Cookie Preferences
-
---- page 5: https://www.localgovernmentjobs.ie/Search/Vacancies ---
-My Account
-English Gaeilge
-Local Government Jobs 
-Search jobs
-Working in local government
-What we offer
-How we recruit
-Graduates
-  Vacancies
-Vacancies
- 
-Advanced Search
-Showing 49-52 of 52 results
-Show 12 24 36 All
-1 2 3 4 5
 Retained Firefighter for Urlingford
 
 Kilkenny County Council
@@ -979,25 +1128,9 @@ Pay Type: Annual Salary
 
 Location: Carlow
 
-Executive Planner (Permanent) Rolling Competition
-
-Carlow County Council
-
-Advertised Date: 12 Oct 2026
-
-Closing Date: 31 Dec 2027, 12:00 PM
-
-Grade: Analogous to Executive Engineer
-
-Salary Scale: €60,858 - €84,596 LSI 2
-
-Pay Type: Annual Salary
-
-Location: Carlow
-
-Showing 49-52 of 52 results
+Showing 49-60 of 61 results
 Show 12 24 36 All
-1 2 3 4 5
+1 2 3 4 5 6
 By using this website you are agreeing to our use of cookies. Learn more about our use of cookies.
 
 Allow all cookies

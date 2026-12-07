@@ -1,35 +1,43 @@
 # publicjobs job board (from 50)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=50
-Fetched: 2026-11-30T16:59:00+00:00
+Fetched: 2026-12-07T17:02:53+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Oifigeach Feidhmiúcháin sa Rannóg Airgeadais](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/10947-Oifigeach-Feidhmi%C3%BAch%C3%A1in-sa-Rann%C3%B3g-Airgeadais/en-GB)
-- [National Director of Services & Integration](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11184-National-Director-of-Services-Integration/en-GB)
-- [County Museum Education & Outreach Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11075-County-Museum-Education-Outreach-Officer/en-GB)
-- [Grade VII - SEA Business Support Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11053-Grade-VII-SEA-Business-Support-Manager/en-GB)
-- [General Manager – TUSLA Education Support Services](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11052-General-Manager-TUSLA-Education-Support-Services/en-GB)
-- [Deputy Social Care Manager - Children Residential Services- Tipperary](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11044-Deputy-Social-Care-Manager-Children-Residential-Services-Tipperary/en-GB)
-- [Social Care Manager - Children’s Residential Services – Tipperary](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11043-Social-Care-Manager-Children-s-Residential-Services-Tipperary/en-GB)
-- [Assistant Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11022-Assistant-Engineer/en-GB)
-- [Executive Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11020-Executive-Engineer/en-GB)
-- [General Manager NRS15643](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/10971-General-Manager-NRS15643/en-GB)
-- [Homeless and Resettlement Officer 2 -Year Fixed Term Contract](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11182-Homeless-and-Resettlement-Officer-2-Year-Fixed-Term-Contract/en-GB)
-- [Research Fellow – Emerging AI Innovation, Adoption and Translation – PEACEPLUS ONEHEALTH Project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11115-Research-Fellow-Emerging-AI-Innovation-Adoption-and-Translation-PEACEPLUS-ONEHEALTH-Project/en-GB)
-- [Principal at Hazelwood College, Dromcollogher](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11074-Principal-at-Hazelwood-College-Dromcollogher/en-GB)
-- [Grade V - Staff Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11096-Grade-V-Staff-Officer/en-GB)
-- [Tenant Liaison Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11081-Tenant-Liaison-Officer/en-GB)
-- [Temporary Senior Executive Officer (3 Year Contract)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11073-Temporary-Senior-Executive-Officer-3-Year-Contract/en-GB)
-- [Officer, International Trade and Partnerships](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11071-Officer-International-Trade-and-Partnerships/en-GB)
-- [Assistant Lecturer Carpentry & Joinery](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/10967-Assistant-Lecturer-Carpentry-Joinery/en-GB)
-- [Clinical Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11054-Clinical-Manager/en-GB)
-- [TT7426 Head of Planning and Portfolio Management, General Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11156-TT7426-Head-of-Planning-and-Portfolio-Management-General-Manager/en-GB)
-- [Assistant Staff Officer - Faculty of Engineering & Computing](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11050-Assistant-Staff-Officer-Faculty-of-Engineering-Computing/en-GB)
-- [Assistant Lecturer Industrial Electrical Engineering](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11049-Assistant-Lecturer-Industrial-Electrical-Engineering/en-GB)
-- [Assistant Lecturer in Electrical Craft Apprenticeship](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11045-Assistant-Lecturer-in-Electrical-Craft-Apprenticeship/en-GB)
-- [Assistant Lecturer in Civil Engineering](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11046-Assistant-Lecturer-in-Civil-Engineering/en-GB)
-- [Census Field Support Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/10901-Census-Field-Support-Officer/en-GB)
-- [Graduate Engineer Fire Service](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-7658396a9249/candidate/so/pm/1/pl/3/opp/11039-Graduate-Engineer-Fire-Service/en-GB)
+- [Grade V - Recruitment Officer - Dublin](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11331-Grade-V-Recruitment-Officer-Dublin/en-GB)
+- [Grade VII - Freedom of Information Officer - South-East Region](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11329-Grade-VII-Freedom-of-Information-Officer-South-East-Region/en-GB)
+- [General Manager - Human Resources =- West North-East Region](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11326-General-Manager-Human-Resources-West-North-East-Region/en-GB)
+- [Social Care Manager (Community) – Cavan, Monaghan](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11323-Social-Care-Manager-Community-Cavan-Monaghan/en-GB)
+- [Grade VIII - Commissioning Manager - Dublin North-East Region](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11325-Grade-VIII-Commissioning-Manager-Dublin-North-East-Region/en-GB)
+- [Grade VIII - Senior Health and Safety Advisor](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11322-Grade-VIII-Senior-Health-and-Safety-Advisor/en-GB)
+- [IS Project Leader](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11411-IS-Project-Leader/en-GB)
+- [Technical Support Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11406-Technical-Support-Officer/en-GB)
+- [Data & Organisational Performance Analyst](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11188-Data-Organisational-Performance-Analyst/en-GB)
+- [Senior Staff Officer Grade VI Permanent Initial Duties Finance And Procurement](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11297-Senior-Staff-Officer-Grade-VI-Permanent-Initial-Duties-Finance-And-Procurement/en-GB)
+- [Staff Officer Grade V Permanent Initial Duties FET Finance](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11296-Staff-Officer-Grade-V-Permanent-Initial-Duties-FET-Finance/en-GB)
+- [Residential Leader (Social Care Manager 1/CNM1)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11432-Residential-Leader-Social-Care-Manager-1-CNM1/en-GB)
+- [Educational Support Assistant (Cumas Programme), Access Centre, Grade 3, 0.6 FTE, Specific Purpose Contract 012073](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11383-Educational-Support-Assistant-Cumas-Programme-Access-Centre-Grade-3-0-6-FTE-Specific-Purpose-Contract-012073/en-GB)
+- [Research Officer -Climate Resilience project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11362-Research-Officer-Climate-Resilience-project/en-GB)
+- [Careers and Employability Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11382-Careers-and-Employability-Manager/en-GB)
+- [Lecturer in Pharmacy Practice, Full-time, Permanent, Contract Type B 012072](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11305-Lecturer-in-Pharmacy-Practice-Full-time-Permanent-Contract-Type-B-012072/en-GB)
+- [Engineer Grade 1](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB)
+- [Professor of Observational Astrophysics or Cosmology](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11360-Professor-of-Observational-Astrophysics-or-Cosmology/en-GB)
+- [Networks Manager](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11413-Networks-Manager/en-GB)
+- [Director of Civil Engineering Apprenticeship](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11350-Director-of-Civil-Engineering-Apprenticeship/en-GB)
+- [Assistant Lecturer in Sustainable Operations](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11351-Assistant-Lecturer-in-Sustainable-Operations/en-GB)
+- [Senior Technical Officer in the School of Mechanical & Manufacturing Engineering](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11349-Senior-Technical-Officer-in-the-School-of-Mechanical-Manufacturing-Engineering/en-GB)
+- [042865 - Clerical Officer, Grade III - Global Office (Permanent)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11280-042865-Clerical-Officer-Grade-III-Global-Office-Permanent/en-GB)
+- [Executive Technician (Civil/Architectural)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11414-Executive-Technician-Civil-Architectural/en-GB)
+- [Head of Service Planning and Performance NRS15714](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11346-Head-of-Service-Planning-and-Performance-NRS15714/en-GB)
+- [Biodiversity Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11354-Biodiversity-Officer/en-GB)
+- [Assistant Engineer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11398-Assistant-Engineer/en-GB)
+- [Chief Executive](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11324-Chief-Executive/en-GB)
+- [Director of Further Education and Training](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11281-Director-of-Further-Education-and-Training/en-GB)
+- [Health Promotion Officer, Sports Unit, Grade 4, 1 FTE, Permanent 012013](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11275-Health-Promotion-Officer-Sports-Unit-Grade-4-1-FTE-Permanent-012013/en-GB)
+- [Executive Officers (2)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11276-Executive-Officers-2/en-GB)
+- [EDNIP (Embracing Diversity, Nurturing Integration Project) Project Worker (Higher Executive Officer)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11395-EDNIP-Embracing-Diversity-Nurturing-Integration-Project-Project-Worker-Higher-Executive-Officer/en-GB)
+- [Assistant Staff Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11451-Assistant-Staff-Officer/en-GB)
+- [042964 Assistant Lecturer/Lecturer, Brewing & Distilling, China (Specified Purpose, 1 Year)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-92cdecfd8145/candidate/so/pm/1/pl/3/opp/11283-042964-Assistant-Lecturer-Lecturer-Brewing-Distilling-China-Specified-Purpose-1-Year/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -59,6 +67,8 @@ Role
  
  
  
+  New filter options available
+  New filter options available
   New filter options available
   New filter options available
   New filter options available
@@ -105,10 +115,10 @@ County
   New filter options available
   New filter options available
   New filter options available
+  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Contract Type
- 
  
  
  
@@ -213,6 +223,14 @@ Organisation
   New filter options available
   New filter options available
   New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Medical Specialism
@@ -222,307 +240,307 @@ Medical Specialism
 Job search
 Keyword Search
  
-253 results match
+284 results match
 External Recruiter
-Oifigeach Feidhmiúcháin sa Rannóg Airgeadais
-Department/Organisation: Údarás na Gaeltachta
-Location: Galway
-Advertising Date: 26 Nov 2026
-Closing Date: 11 Dec 2026
+Litter Warden
+Department/Organisation: Donegal County Council
+Location: Donegal County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Executive Librarian
-Department/Organisation: Wexford County Council
-Location: Wexford County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Executive Planner
-Department/Organisation: Wexford County Council
-Location: Wexford County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-IS Analyst/Developer
-Department/Organisation: Wexford County Council
-Location: Wexford County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Emergency Services Controller, Dublin Fire Brigade
-Department/Organisation: Dublin City Council
-Location: Dublin City Council
-Advertising Date: 26 Nov 2026
-Closing Date: 11 Dec 2026
-External Recruiter
-National Director of Services & Integration
+Grade V - Recruitment Officer - Dublin
 Department/Organisation: Child and Family Agency - Tusla
 Location: Dublin
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Senior Child & Family Support Network Co-Ordinator- South East Region
+Grade VII - Freedom of Information Officer - South-East Region
 Department/Organisation: Child and Family Agency - Tusla
 Location: Carlow, Dublin, Kilkenny, Waterford, Wexford, Wicklow
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Family Support Practitioner - South West Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Cork, Kerry, Tipperary
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
-External Recruiter
-County Museum Education & Outreach Officer
-Department/Organisation: Clare County Council
-Location: Clare County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 17 Dec 2026
-External Recruiter
-Building and Facilities Supervisor
-Department/Organisation: Donegal County Council
-Location: Donegal
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
-External Recruiter
-Grade VII - SEA Business Support Manager
+Senior Speech and Language Therapist - Assessment, Counselling, and Therapy Services ACTS - Dublin
 Department/Organisation: Child and Family Agency - Tusla
 Location: Dublin
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-General Manager – TUSLA Education Support Services
+General Manager - Human Resources =- West North-East Region
 Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Location: Cavan, Donegal, Leitrim, Louth, Mayo, Monaghan, Roscommon, Sligo
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Deputy Social Care Manager - Children Residential Services- Tipperary
+Social Care Manager (Community) – Cavan, Monaghan
 Department/Organisation: Child and Family Agency - Tusla
-Location: Tipperary
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Location: Cavan, Monaghan
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Social Care Manager - Children’s Residential Services – Tipperary
+Grade VIII - Commissioning Manager - Dublin North-East Region
 Department/Organisation: Child and Family Agency - Tusla
-Location: Tipperary
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Location: Dublin
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Traffic Warden Supervisor
-Department/Organisation: Donegal County Council
-Location: Donegal County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Grade VIII - Senior Health and Safety Advisor
+Department/Organisation: Child and Family Agency - Tusla
+Location: Dublin
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Traffic Warden
-Department/Organisation: Donegal County Council
-Location: Donegal County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Executive Technician (Arhcitectural)
+Department/Organisation: Offaly County Council
+Location: Offaly County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 31 Dec 2026
 External Recruiter
-Assistant Engineer
-Department/Organisation: Kerry County Council
-Location: Kerry County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Executive Engineer
-Department/Organisation: Kerry County Council
-Location: Kerry County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-General Manager NRS15643
-Department/Organisation: Health Service Executive
-Location: Other
-Advertising Date: 26 Nov 2026
+IS Project Leader
+Department/Organisation: Local Government Management Agency
+Location: Dublin
+Advertising Date: 3 Dec 2026
 Closing Date: 17 Dec 2026
 External Recruiter
-Regional Disability Lead NRS15699
-Department/Organisation: Health Service Executive
-Location: Other
-Advertising Date: 26 Nov 2026
+Technical Support Officer
+Department/Organisation: Local Government Management Agency
+Location: Dublin
+Advertising Date: 3 Dec 2026
 Closing Date: 17 Dec 2026
 External Recruiter
-Senior Library Assistant
-Department/Organisation: Roscommon County Council
-Location: Roscommon County Council
-Advertising Date: 26 Nov 2026
+Branch Librarian
+Department/Organisation: Offaly County Council
+Location: Offaly County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 31 Dec 2026
+External Recruiter
+Data & Organisational Performance Analyst
+Department/Organisation: Tipperary County Council
+Location: Tipperary County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 8 Jan 2027
+External Recruiter
+Senior Staff Officer Grade VI Permanent Initial Duties Finance And Procurement
+Department/Organisation: Longford and Westmeath Education and Training Board
+Location: Mullingar
+Advertising Date: 3 Dec 2026
 Closing Date: 17 Dec 2026
 External Recruiter
-Executive Librarian
-Department/Organisation: Roscommon County Council
-Location: Roscommon County Council
-Advertising Date: 26 Nov 2026
+Staff Officer Grade V Permanent Initial Duties FET Finance
+Department/Organisation: Longford and Westmeath Education and Training Board
+Location: Mullingar
+Advertising Date: 3 Dec 2026
 Closing Date: 17 Dec 2026
 External Recruiter
-General Services Supervisor
-Department/Organisation: Kilkenny County Council
-Location: Kilkenny County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 11 Dec 2026
+Residential Leader (Social Care Manager 1/CNM1)
+Department/Organisation: Muiríosa Foundation
+Location: Mullingar
+Advertising Date: 3 Dec 2026
+Closing Date: 21 Dec 2026
 External Recruiter
-Homeless and Resettlement Officer 2 -Year Fixed Term Contract
-Department/Organisation: Galway County Council
-Location: Galway County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
+Educational Support Assistant (Cumas Programme), Access Centre, Grade 3, 0.6 FTE, Specific Purpose Contract 012073
+Department/Organisation: University of Galway
+Location: Galway
+Advertising Date: 3 Dec 2026
+Closing Date: 17 Dec 2026
 External Recruiter
-Instructional Designer
+Research Officer -Climate Resilience project
+Department/Organisation: Inland Fisheries Ireland
+Location: Dublin City
+Advertising Date: 3 Dec 2026
+Closing Date: 24 Dec 2026
+External Recruiter
+Careers and Employability Manager
 Department/Organisation: Atlantic Technological University
 Location: Galway City, Letterkenny, Sligo Town
-Advertising Date: 26 Nov 2026
+Advertising Date: 3 Dec 2026
 Closing Date: 17 Dec 2026
 External Recruiter
-Research Fellow – Emerging AI Innovation, Adoption and Translation – PEACEPLUS ONEHEALTH Project
-Department/Organisation: Atlantic Technological University
-Location: Letterkenny
-Advertising Date: 26 Nov 2026
-Closing Date: 7 Jan 2027
-External Recruiter
-Clinical Tutor in Gestational Diabetes, 0.8FTE, Fixed Term Contract
+Lecturer in Pharmacy Practice, Full-time, Permanent, Contract Type B 012072
 Department/Organisation: University of Galway
-Location: University of Galway
-Advertising Date: 26 Nov 2026
-Closing Date: 4 Jan 2027
-External Recruiter
-Principal at Hazelwood College, Dromcollogher
-Department/Organisation: Limerick and Clare Education and Training Board
-Location: Dromcollogher
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Grade V - Staff Officer
-Department/Organisation: Louth and Meath Education and Training Board
-Location: Louth, Meath
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Executive Technician
-Department/Organisation: Carlow County Council
-Location: Carlow County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Tenant Liaison Officer
-Department/Organisation: Carlow County Council
-Location: Carlow County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Temporary Senior Executive Officer (3 Year Contract)
-Department/Organisation: Carlow County Council
-Location: Carlow County Council
-Advertising Date: 26 Nov 2026
-Closing Date: 18 Dec 2026
-External Recruiter
-Officer, International Trade and Partnerships
-Department/Organisation: Fáilte Ireland
-Location: Dublin, Galway
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Support, International Trade and Partnerships
-Department/Organisation: Fáilte Ireland
-Location: Dublin, Galway, Westmeath
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Support, Business, Festivals and Major Sports, Events
-Department/Organisation: Fáilte Ireland
-Location: Dublin
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Catering Assistants, Cleaning & Support Staff
-Department/Organisation: Atlantic Technological University
 Location: Galway
-Advertising Date: 26 Nov 2026
-Closing Date: 17 Dec 2026
-External Recruiter
-Assistant Lecturer Carpentry & Joinery
-Department/Organisation: Atlantic Technological University
-Location: Galway
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Clinical Manager
-Department/Organisation: Jigsaw – The National Centre for Youth Mental Health
-Location: Tallaght
-Advertising Date: 26 Nov 2026
-Closing Date: 16 Dec 2026
-External Recruiter
-TT7426 Head of Planning and Portfolio Management, General Manager
-Department/Organisation: HSE Technology & Transformation
-Location: Cork, Dublin, Galway, Kerry, Kilkenny, Leitrim, Limerick, Louth, Meath, Offaly, Sligo, Tipperary
-Advertising Date: 26 Nov 2026
-Closing Date: 15 Dec 2026
-External Recruiter
-Assistant Staff Officer - Faculty of Engineering & Computing
-Department/Organisation: Atlantic Technological University
-Location: Galway City
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Assistant Lecturer Industrial Electrical Engineering
-Department/Organisation: Atlantic Technological University
-Location: Letterkenny
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Assistant Lecturer in Electrical Craft Apprenticeship
-Department/Organisation: Atlantic Technological University
-Location: Sligo Town
-Advertising Date: 26 Nov 2026
+Advertising Date: 3 Dec 2026
 Closing Date: 14 Jan 2027
 External Recruiter
-Assistant Lecturer in Civil Engineering
-Department/Organisation: Atlantic Technological University
-Location: Sligo Town
-Advertising Date: 26 Nov 2026
-Closing Date: 10 Dec 2026
+Dog Warden
+Department/Organisation: Galway County Council
+Location: Galway County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Jan 2027
 External Recruiter
-Social Care Leader - Children’s Residential Services – Dublin
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin
-Advertising Date: 26 Nov 2026
-Closing Date: 14 Dec 2026
+Engineer Grade 1
+Department/Organisation: Irish Prison Service
+Location: Longford Town
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Jan 2027
 External Recruiter
-Consultant General Surgeon SI Upper Gastrointestinal Surgery (37hr TUH) Ref: M26/093
-Department/Organisation: Tallaght University Hospital
-Location: Tallaght University Hospital
-Advertising Date: 26 Nov 2026
-Closing Date: 11 Dec 2026
-External Recruiter
-Census Field Support Officer
-Department/Organisation: Central Statistics Office
-Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
-Advertising Date: 25 Nov 2026
-Closing Date: 4 Dec 2026
-External Recruiter
-Graduate Engineer Fire Service
-Department/Organisation: Mayo County Council
-Location: Mayo County Council
-Advertising Date: 24 Nov 2026
-Closing Date: 10 Dec 2026
-External Recruiter
-Library Caretaker
-Department/Organisation: Kildare County Council
+Professor of Observational Astrophysics or Cosmology
+Department/Organisation: Maynooth University
 Location: Kildare
-Advertising Date: 24 Nov 2026
-Closing Date: 10 Dec 2026
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Feb 2027
 External Recruiter
-Adult Educator Healthcare
+Networks Manager
+Department/Organisation: Tailte Éireann
+Location: Dublin
+Advertising Date: 3 Dec 2026
+Closing Date: 18 Dec 2026
+External Recruiter
+Director of Civil Engineering Apprenticeship
+Department/Organisation: Atlantic Technological University
+Location: Galway City, Letterkenny, Sligo Town
+Advertising Date: 3 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Assistant Lecturer in Sustainable Operations
+Department/Organisation: Atlantic Technological University
+Location: Letterkenny
+Advertising Date: 3 Dec 2026
+Closing Date: 14 Jan 2027
+External Recruiter
+Senior Technical Officer in the School of Mechanical & Manufacturing Engineering
+Department/Organisation: Atlantic Technological University
+Location: Galway City
+Advertising Date: 3 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Technician - Electronics & Robotics
+Department/Organisation: Atlantic Technological University
+Location: Galway City
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Executive Technician
+Department/Organisation: Galway City Council
+Location: Galway City
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Executive Planner
+Department/Organisation: Galway City Council
+Location: Galway City
+Advertising Date: 3 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Collections Assistant, Survivor Engagement – National Centre for Research and Remembrance (NCRR)
+Department/Organisation: National Museum of Ireland
+Location: Dublin City
+Advertising Date: 3 Dec 2026
+Closing Date: 15 Jan 2027
+External Recruiter
+Curator – National Centre for Research and Remembrance (NCRR), Inclusive Histories & Survivor Engagement
+Department/Organisation: National Museum of Ireland
+Location: Dublin City
+Advertising Date: 3 Dec 2026
+Closing Date: 8 Jan 2027
+External Recruiter
+042865 - Clerical Officer, Grade III - Global Office (Permanent)
+Department/Organisation: South East Technological University
+Location: Carlow
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+General Operative- Driver
+Department/Organisation: Oberstown Children Detention Campus
+Location: North County Dublin
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+Executive Quantity Surveyor
+Department/Organisation: Wicklow County Council
+Location: Wicklow County Council
+Advertising Date: 2 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Executive Technician (Civil/Architectural)
+Department/Organisation: Wicklow County Council
+Location: Wicklow County Council
+Advertising Date: 2 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Head of Service Planning and Performance NRS15714
+Department/Organisation: Health Service Executive
+Location: Other
+Advertising Date: 2 Dec 2026
+Closing Date: 23 Dec 2026
+External Recruiter
+Part Time Branch Librarian
+Department/Organisation: Leitrim County Council
+Location: Leitrim County Council
+Advertising Date: 2 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Biodiversity Officer
+Department/Organisation: The Heritage Council
+Location: Kilkenny City
+Advertising Date: 2 Dec 2026
+Closing Date: 31 Dec 2026
+External Recruiter
+Assistant Engineer
+Department/Organisation: Leitrim County Council
+Location: Leitrim County Council
+Advertising Date: 2 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Chief Executive
+Department/Organisation: Education Authority
+Location: Belfast
+Advertising Date: 2 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Director of Further Education and Training
 Department/Organisation: Kildare and Wicklow Education and Training Board
-Location: Wicklow
-Advertising Date: 24 Nov 2026
-Closing Date: 8 Dec 2026
+Location: Kildare
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
 External Recruiter
-Executive, Finance and Governance - Financial Planning & Analysis
-Department/Organisation: Fáilte Ireland
-Location: Dublin, Galway, Kerry
-Advertising Date: 24 Nov 2026
-Closing Date: 8 Dec 2026
+Health Promotion Officer, Sports Unit, Grade 4, 1 FTE, Permanent 012013
+Department/Organisation: University of Galway
+Location: Galway
+Advertising Date: 2 Dec 2026
+Closing Date: 21 Dec 2026
+External Recruiter
+Executive Officers (2)
+Department/Organisation: Legal Services Regulatory Authority
+Location: Dublin
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+Craft Arborist
+Department/Organisation: Office of Public Works
+Location: Dublin
+Advertising Date: 2 Dec 2026
+Closing Date: 18 Dec 2026
+External Recruiter
+EDNIP (Embracing Diversity, Nurturing Integration Project) Project Worker (Higher Executive Officer)
+Department/Organisation: Mary Immaculate College
+Location: Limerick
+Advertising Date: 2 Dec 2026
+Closing Date: 17 Dec 2026
+External Recruiter
+Assistant Staff Officer
+Department/Organisation: Limerick City and County Council
+Location: Limerick
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+School Placement Supervisors – Panel
+Department/Organisation: National College of Art and Design
+Location: Dublin
+Advertising Date: 2 Dec 2026
+Closing Date: 16 Dec 2026
+External Recruiter
+Executive Assistant (2 appointments)
+Department/Organisation: National University of Ireland
+Location: Dublin
+Advertising Date: 1 Dec 2026
+Closing Date: 18 Dec 2026
+External Recruiter
+042964 Assistant Lecturer/Lecturer, Brewing & Distilling, China (Specified Purpose, 1 Year)
+Department/Organisation: South East Technological University
+Location: Carlow
+Advertising Date: 1 Dec 2026
+Closing Date: 16 Dec 2026
 Previous page Next page
 Create New Job Alert
 

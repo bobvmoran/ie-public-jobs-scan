@@ -1,12 +1,10 @@
 # ESB careers - data
 URL: https://careers.esb.ie/search/?q=data
-Fetched: 2026-11-30T17:05:08+00:00
+Fetched: 2026-12-07T17:08:48+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [IT Project Manager](https://careers.esb.ie/job/Dublin-IT-Project-Manager-D/1377881957/)
-- [Project Management Office Specialist](https://careers.esb.ie/job/The-Sidings-Project-Management-Office-Specialist-D/1377807157/)
-- [Cybersecurity Team Lead](https://careers.esb.ie/job/Dublin-Cybersecurity-Team-Lead-D/1377889457/)
+- [Offshore Geotechnical Engineering Specialist](https://careers.esb.ie/job/Dublin-Offshore-Geotechnical-Engineering-Specialist-D/1379325257/)
 
 ## Page text
 --- page 1: https://careers.esb.ie/search/?q=data ---
@@ -24,7 +22,7 @@ Search by Location
 Show More Options
  
 Select how often (in days) to receive an alert:   Create Alert
-Results 1 – 6 of 6 Page 1 of 1
+Results 1 – 3 of 3 Page 1 of 1
 Title
 	Job Type	Category	Location	Date	
 					
@@ -33,20 +31,11 @@ Title
 Operations & Maintenance Package Lead, Tonn Nua
 	Full-time	Engineering - Other	ESB Head Office, Dublin, D, IE	17 Nov 2026	
 
-IT Project Manager
-	Full-time	IT - Project & Portfolio Management	Dublin, D, IE	18 Nov 2026	
+GIS Technician
+	Full-time	Engineering - Planning / Environmental	Dublin, D, IE	4 Dec 2026	
 
-ESB Deputy Company Secretary - Subsidiary & JV Governance
-	Full-time	Business	Dublin, D, IE	18 Nov 2026	
-
-Project Management Office Specialist
-	Full-time	Engineering - Project Management	The Sidings, D, IE	18 Nov 2026	
-
-Admin Team Member - Business Support - Clonmel
-	Full-time	Business Support, Customer Service (Entry)	ESB Clonmel, Co. Tipperary, TA, IE	18 Nov 2026	
-
-Cybersecurity Team Lead
-	Full-time	IT - Cybersecurity	Dublin, D, IE	18 Nov 2026	
+Offshore Geotechnical Engineering Specialist
+	Full-time	Engineering - Civil / Structural	Dublin, D, IE	4 Dec 2026	
 Accessibility
 Privacy Notice and Cookies Policy
 UK Modern Slavery Act

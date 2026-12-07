@@ -1,13 +1,14 @@
 # HSE jobs - Clare
 URL: https://about.hse.ie/jobs/job-search/?county=Clare
-Fetched: 2026-11-30T17:00:16+00:00
+Fetched: 2026-12-07T17:04:04+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [Facilities and Transport Manager Disability Services 106965 Amended](https://about.hse.ie/jobs/job-search/facilities-and-transport-manager-disability-services-106965/)
+- [Director of Nursing Band 5 Older Persons Residential Services HSEMW32026](https://about.hse.ie/jobs/job-search/director-of-nursing-band-5-older-persons-residential-services-hsemw32026/)
+- [Clinical Nurse Manager 1 Theatre HSEMW32126](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-theatre-hsemw32126/)
 - [Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193](https://about.hse.ie/jobs/job-search/clinical-engineering-technician-teicneoir-innealtoireachta-cliniciuil-hsemw26193/)
 - [Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198](https://about.hse.ie/jobs/job-search/head-of-service-finance-ceann-na-seirbhise-airgeadais-hsemw26198/)
-- [Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195](https://about.hse.ie/jobs/job-search/quality-and-patient-safety-qps-advisor-grade-vii-supplementary-panel-grad-vii-hsemw26195/)
-- [Day Service Manager Disability Services 106682](https://about.hse.ie/jobs/job-search/day-service-manager-disability-services-106682/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Clare ---
@@ -38,6 +39,54 @@ Showing 1 to 10 of 12 results
 In:
 
 Clare
+Facilities and Transport Manager Disability Services 106965 Amended
+
+Category: Management/Admin/ICT
+
+County: Clare
+
+Date posted: 4 December 2026
+:
+Person In Charge Disability Services 106964
+
+Category: Health and Social Care Professionals
+
+County: Clare
+
+Date posted: 4 December 2026
+:
+Support Worker Disability Services 107379
+
+Category: Patient and Client Care
+
+County: Clare
+
+Date posted: 4 December 2026
+:
+Support Worker Disability Services 107388
+
+Category: Patient and Client Care
+
+County: Clare
+
+Date posted: 4 December 2026
+:
+Director of Nursing Band 5 Older Persons Residential Services HSEMW32026
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 4 December 2026
+:
+Clinical Nurse Manager 1 Theatre HSEMW32126
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 4 December 2026
+:
 Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193
 
 Category: Health and Social Care Professionals
@@ -61,54 +110,6 @@ Category: Patient and Client Care
 County: Clare
 
 Date posted: 24 November 2026
-:
-Support Worker Disability Services 106923
-
-Category: Patient and Client Care
-
-County: Clare
-
-Date posted: 23 November 2026
-:
-Professionally Qualified Social Worker Social Worker Medical, Supplementary Panel HSEMW26194
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 20 November 2026
-:
-Quality and Patient Safety (QPS) Advisor, Grade VII, Supplementary Panel Grád VII HSEMW26195
-
-Category: Management/Admin/ICT
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 20 November 2026
-:
-Day Service Manager Disability Services 106682
-
-Category: Health and Social Care Professionals
-
-County: Clare
-
-Date posted: 17 November 2026
-:
-Support Worker Disability Services 106491
-
-Category: Patient and Client Care
-
-County: Clare
-
-Date posted: 12 November 2026
-:
-Person in Charge Disability Services 106301
-
-Category: Health and Social Care Professionals
-
-County: Clare
-
-Date posted: 12 November 2026
 :
 Multi-Task Attendant St Ita's Hospital Supplementary Panel HSEMW29826
 

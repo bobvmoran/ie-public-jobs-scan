@@ -1,21 +1,17 @@
 # HSE jobs - Cork
 URL: https://about.hse.ie/jobs/job-search/?county=Cork
-Fetched: 2026-11-30T17:00:04+00:00
+Fetched: 2026-12-07T17:03:52+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [Corlann South Disability Coffee Shop Manager CORL107380](https://about.hse.ie/jobs/job-search/corlann-south-disability-coffee-shop-manager-corl107380/)
+- [Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690 Extended](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-childrens-neurology-cork-university-hospital-cuhn100690/)
+- [Head of Service Planning and Performance NRS15714](https://about.hse.ie/jobs/job-search/head-of-service-planning-and-performance-nrs15714/)
 - [General Manager Quality and Patient Safety, Cork University Hospital, HSE South West CUHM104383](https://about.hse.ie/jobs/job-search/general-manager-quality-and-patient-safety-cork-university-hospital-hse-south-west-cuhm104383/)
 - [Grade VII, Health Data Analyst NRS15642](https://about.hse.ie/jobs/job-search/grade-vii-health-data-analyst-nrs15642/)
 - [Grade VII, Financial Analyst NRS15685](https://about.hse.ie/jobs/job-search/grade-vii-financial-analyst-nrs15685/)
-- [Clinical Nurse Manager 2, Breast Care Nurse, BreastCheck South (Cork) NSS202630](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-2-breast-care-nurse-breastcheck-south-cork-nss202630/)
-- [Grade VII Project Manager NRS15684](https://about.hse.ie/jobs/job-search/grade-vii-project-manager-nrs15684/)
-- [Corlann South Disability Social Care Leader or Clinical Nurse Manager 1 CORL106822](https://about.hse.ie/jobs/job-search/corlann-south-disability-social-care-leader-or-clinical-nurse-manager-1-corl106822/)
-- [Corlann South Disability Sector Manager CORL106770](https://about.hse.ie/jobs/job-search/corlann-south-disability-sector-manager-corl106770/)
-- [Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-childrens-neurology-cork-university-hospital-cuhn100690/)
 - [General Manager, ICT Audit NRS15686](https://about.hse.ie/jobs/job-search/general-manager-ict-audit-nrs15686/)
 - [Property Manager (Technical Services Officer, NRS15551Chief Assistant)](https://about.hse.ie/jobs/job-search/property-manager-technical-services-officer-nrs15551chief-assistant/)
-- [Grade VIII, Procurement Manager, Application Service NRS15680](https://about.hse.ie/jobs/job-search/grade-viii-procurement-manager-application-service-nrs15680/)
-- [Grade VII, Assistant Procurement Manager NRS15679](https://about.hse.ie/jobs/job-search/grade-vii-assistant-procurement-manager-nrs15679/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Cork ---
@@ -41,11 +37,35 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 20 results
+Showing 1 to 10 of 12 results
 
 In:
 
 Cork
+Corlann South Disability Coffee Shop Manager CORL107380
+
+Category: Patient and Client Care
+
+County: Cork
+
+Date posted: 4 December 2026
+:
+Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690 Extended
+
+Category: Nursing and Midwifery
+
+County: Cork
+
+Date posted: 3 December 2026
+:
+Head of Service Planning and Performance NRS15714
+
+Category: Management/Admin/ICT
+
+County: Cork
+
+Date posted: 2 December 2026
+:
 General Manager Quality and Patient Safety, Cork University Hospital, HSE South West CUHM104383
 
 Category: Management/Admin/ICT
@@ -78,22 +98,6 @@ County: Cork
 
 Date posted: 26 November 2026
 :
-Corlann South Disability Staff Grade Physiotherapist CORL106987
-
-Category: Health and Social Care Professionals
-
-County: Cork
-
-Date posted: 25 November 2026
-:
-Clinical Nurse Manager 2, Breast Care Nurse, BreastCheck South (Cork) NSS202630
-
-Category: Nursing and Midwifery
-
-County: Cork
-
-Date posted: 25 November 2026
-:
 General Practitioner, General Medical Services Scheme SWMD106635 Amended
 
 Category: Medical and Dental
@@ -102,29 +106,21 @@ County: Cork
 
 Date posted: 24 November 2026
 :
-Grade VII Project Manager NRS15684
+General Manager, ICT Audit NRS15686
 
 Category: Management/Admin/ICT
 
-County: Limerick, Cork
+County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
 
-Date posted: 23 November 2026
+Date posted: 19 November 2026
 :
-Corlann South Disability Social Care Leader or Clinical Nurse Manager 1 CORL106822
+Property Manager (Technical Services Officer, NRS15551Chief Assistant)
 
-Category: Health and Social Care Professionals
+Category: General Support
 
-County: Cork
+County: Kerry, Galway, Dublin, Cork, Kilkenny
 
-Date posted: 20 November 2026
-:
-Corlann South Disability Staff Grade Occupational Therapist CORL106778
-
-Category: Health and Social Care Professionals
-
-County: Cork
-
-Date posted: 20 November 2026
+Date posted: 19 November 2026
 :
 Previous
 Page
@@ -195,77 +191,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 20 of 20 results
+Showing 11 to 12 of 12 results
 
 In:
 
 Cork
-Corlann South Disability Sector Manager CORL106770
-
-Category: Management/Admin/ICT
-
-County: Cork
-
-Date posted: 20 November 2026
-:
-Clinical Nurse Specialist, Children’s Neurology, Cork University Hospital CUHN100690
-
-Category: Nursing and Midwifery
-
-County: Cork
-
-Date posted: 19 November 2026
-:
-General Manager, ICT Audit NRS15686
-
-Category: Management/Admin/ICT
-
-County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
-:
-Property Manager (Technical Services Officer, NRS15551Chief Assistant)
-
-Category: General Support
-
-County: Kerry, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
-:
-Endoscopy Operative Band 1, Cork University Hospital, HSE South West CUHG106683
-
-Category: Patient and Client Care
-
-County: Cork
-
-Date posted: 18 November 2026
-:
-Social Care Worker SWHS103821
-
-Category: Health and Social Care Professionals
-
-County: Kerry, Cork
-
-Date posted: 16 November 2026
-:
-Grade VIII, Procurement Manager, Application Service NRS15680
-
-Category: Management/Admin/ICT
-
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny
-
-Date posted: 10 November 2026
-:
-Grade VII, Assistant Procurement Manager NRS15679
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Waterford, Tipperary, Sligo, Offaly, Mayo, Louth, Kildare, Kerry, Dublin, Cork, Kilkenny, All
-
-Date posted: 10 November 2026
-:
 Nursing and Midwifery Staff Bank, HSE Southwest SBNMSW1 - Amended
 
 Category: Nursing and Midwifery

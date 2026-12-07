@@ -1,6 +1,6 @@
 # LGMA work with us
 URL: https://www.lgma.ie/en/about-us/work-with-us/
-Fetched: 2026-11-30T17:02:46+00:00
+Fetched: 2026-12-07T17:06:40+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -164,8 +164,67 @@ The General Data Protection Regulation (GDPR) came into force on the 25th May 20
 To make a request to access your personal data please submit your request by email to: dataprotection@lgma.ie, ensuring that you describe the records you seek in the greatest possible detail.
 
 Current vacancies
+Technical Support Officer
+Grade 7
+Permanent, Open Competition
+About the Role
 
-No Current Competitions
+This is a great opportunity to join the Local Government Management Agency (LGMA) at a time of significant transformation and innovation, both within the Agency and across the wider local government sector.
+Technical Support Officers (Grade 7) work as part of the Applications Support and Development team involved in the management and support of the Microsoft 365 environment for the LGMA and, with the Internal IT team which manages the on premise Active Directory (which syncs with the 365 Environment, also managed by Internal IT). Both teams are part of the Digital, ICT and Cybersecurity pillar of the LGMA.
+
+Technical Support Officers (Grade 7) report to Project Managers (Grade 8) in the relevant teams. They work closely with colleagues in the teams in relation to the performance of their duties. They will also work with local authorities, external service providers, external agencies, and other stakeholders to deliver the actions set out in the work programme. The roles involves providing technical support to the LGMA and local authorities in relation to different parts of the Microsoft 365 environment.
+
+The successful candidate will be expected to:
+• Administer and support Microsoft technologies within the LGMA, including SharePoint, Teams, OneDrive, Dynamics 365, Microsoft 365 Tenancy and the Power Platform (Applications and Development Team).
+• Administer and support Microsoft technologies within the LGMA, including Active Directory, Entra ID, Microsoft 365 Tenancy, Defender, Intune and Azure (Internal IT Team).
+• Implement and deliver projects to the highest standard using a full range of project management disciplines.
+• Promote and apply best practice project management methodologies, governance standards and protocols.
+• Create and maintain comprehensive technical documentation, including policies and procedures.
+• Troubleshoot and resolve complex technical issues.
+• Undertake business analysis, requirements gathering and the specification of business systems for migration to Microsoft 365.
+• Manage multiple workstreams and project delivery elements within agreed timeframes.
+• Develop and maintain effective working relationships with key stakeholders across the local government sector and wider public service.
+• Undertake any other duties of a similar level and responsibility as may be required from time to ti
+
+Apply by 1pm, Thursday, 17 December 2026
+Email completed applications to jobapplications@lgma.ie
+
+Role specification
+
+Application Form
+
+Candidate Information Booklet
+
+Privacy Statement
+
+********************************************************************************************
+Information Systems (IS) Project Leader
+Grade 7
+Permanent, Open Competition
+
+About the Role
+
+This is an great opportunity to join the Local Government Management Agency (LGMA) at a time when collaboration, solution reuse and digital transformation are becoming increasingly important to the delivery of local government services.
+
+The IS Project Leader (Grade 7) is an important middle-management position within the LGMA. The role will have responsibility for leading and supporting the design, development, implementation, integration and ongoing improvement of applications, systems and digital services. The postholder will report to a Senior Executive Officer (Grade 8) in the Digital and ICT Strategy pillar of the LGMA.
+The postholder will work across the application development lifecycle, collaborating with developers, technical teams, business stakeholders, local authorities, suppliers and other delivery partners to understand requirements and deliver practical, secure and sustainable solutions. The role will also contribute to the delivery of wider LGMA digital and ICT priorities through effective engagement with internal teams and external stakeholders.
+
+The role requires a strong technical understanding combined with the ability to lead projects and development activities, manage competing priorities, resolve technical and operational issues and work effectively with both technical and non-technical stakeholders. The postholder will provide technical and project leadership across the delivery and ongoing support of digital solutions, ensuring that solutions are appropriately implemented, documented, supported and maintained.
+
+The successful candidate will be expected demonstrate:
+• Significant experience working with applications, business systems or digital solutions in a development, implementation or technical capacity.
+• Experience leading or co-ordinating technical projects or development activities.
+• A strong understanding of the application development lifecycle and the technical considerations involved in implementing and supporting digital solutions.
+• Strong analytical, planning and problem-solving skills.
+• The ability to communicate effectively with technical and non-technical stakeholders.
+• The ability to manage competing priorities, build effective working relationships and deliver agreed outputs within required timeframes.
+
+Apply by 1pm, Thursday, 17 December 2026
+Email completed applications to jobapplications@lgma.ie
+
+Role specification
+
+Application Form
 
 Candidate Information Booklet
 

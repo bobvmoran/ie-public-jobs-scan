@@ -1,6 +1,6 @@
 # UCC HR job vacancies
 URL: https://www.ucc.ie/en/hr/vacancies/
-Fetched: 2026-11-30T17:05:44+00:00
+Fetched: 2026-12-07T17:09:21+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

@@ -1,6 +1,6 @@
 # ATU academic jobs
 URL: https://www.atu.ie/connect/jobs/academic-jobs
-Fetched: 2026-11-30T17:05:31+00:00
+Fetched: 2026-12-07T17:09:08+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -68,7 +68,10 @@ Assistant Lecturer in Construction Management	Galway City Campus	Thursday 10th D
 Assistant Lecturer in Carpentry and Joinery	Connemara Campus	Thursday 10th December 2026 at 12 noon
 Assistant Lecturer in Civil Engineering (Panel)	Sligo Campus	Thursday 10th December 2026 at 12 noon
 Assistant Lecturer Industrial Electrical Engineering	Letterkenny Campus	Thursday 10th December 2026 at 12 noon
+Assistant Lecturer Part Time in Respiratory Physiotherapy	Letterkenny Campus	Thursday 17th December 2026 at 12 noon
 Assistant Lecturer in Electrical Craft Apprenticeship	Sligo Campus	Thursday 14th January 2027 at 12 noon
+Assistant Lecturer in Sustainable Operations	Letterkenny Campus	Thursday 14th January 2027 at 12 noon
+Assistant Lecturer Part Time in Respiratory Physiotherapy	Letterkenny Campus	Thursday 14th January 2027 at 12 noon
 Apply Here
 Contact
 Jobs

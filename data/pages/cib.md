@@ -1,11 +1,13 @@
 # Citizens Information Board vacancies
 URL: https://www.citizensinformationboard.ie/en/news/vacancies.html
-Fetched: 2026-11-30T17:04:12+00:00
+Fetched: 2026-12-07T17:07:51+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Freedom of Information](https://www.citizensinformationboard.ie/en/freedom_of_information/)
 - [Data Hub](https://www.citizensinformationboard.ie/en/data-hub/)
+- [Information Officer- South Munster CIS (Tralee, Co. Kerry)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261202.html)
+- [Information Officer- South Munster CIS (Cornmarket, Cork City)](https://www.citizensinformationboard.ie/en/news/vacancies/io_Cornmarket_20261202.html)
 - [Information Officer- North Dublin CIS (Joyce Street & Green Street, Dublin)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261127.html)
 - [Information Officer- South Connacht CIS (Castlebar & Westport, Co. Mayo)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261126.html)
 - [Information Officer- North Connacht & Ulster CIS (Buncrana, Co. Donegal)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261124.html)
@@ -43,6 +45,8 @@ Volunteers - South Munster CIS (Kerry)
 Volunteers - South Munster CIS (Bantry)
 
 Citizens Information Service (CIS)
+Information Officer- South Munster CIS (Tralee, Co. Kerry)
+Information Officer- South Munster CIS (Cornmarket, Cork City)
 Information Officer- North Dublin CIS (Joyce Street & Green Street, Dublin)
 Information Officer- South Connacht CIS (Castlebar & Westport, Co. Mayo)
 Information Officer- North Connacht & Ulster CIS (Buncrana, Co. Donegal)
@@ -56,7 +60,7 @@ Dedicated Mortgage Arrears Adviser (Navan Co. Meath, Full-Time, Special Purpose)
 Dedicated Mortgage Arrears Adviser (Galway City, Full-Time, Fixed Term)
 
 National Advocacy Service (NAS)
-Senior Advocate Greater Dublin Region (Dublin, Temporary Contract)
+There are currently no vacancies
 
 Sign Language Interpreting Service (SLIS)
 There are currently no vacancies
