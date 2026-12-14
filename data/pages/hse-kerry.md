@@ -1,10 +1,9 @@
 # HSE jobs - Kerry
 URL: https://about.hse.ie/jobs/job-search/?county=Kerry
-Fetched: 2026-12-07T17:04:19+00:00
+Fetched: 2026-12-14T22:44:48+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Property Manager (Technical Services Officer, NRS15551Chief Assistant)](https://about.hse.ie/jobs/job-search/property-manager-technical-services-officer-nrs15551chief-assistant/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Kerry ---
@@ -30,7 +29,7 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 4 of 4 results
+Showing 1 to 3 of 3 results
 
 In:
 
@@ -42,14 +41,6 @@ Category: Management/Admin/ICT
 County: Kerry, Cork
 
 Date posted: 26 November 2026
-:
-Property Manager (Technical Services Officer, NRS15551Chief Assistant)
-
-Category: General Support
-
-County: Kerry, Galway, Dublin, Cork, Kilkenny
-
-Date posted: 19 November 2026
 :
 Nursing and Midwifery Staff Bank, HSE Southwest SBNMSW1 - Amended
 

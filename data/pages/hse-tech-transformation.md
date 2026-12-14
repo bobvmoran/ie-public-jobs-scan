@@ -1,9 +1,10 @@
 # HSE jobs - Technology & Transformation team
 URL: https://about.hse.ie/jobs/job-search/?team=Technology%20and%20transformation&health_region=
-Fetched: 2026-12-07T17:04:50+00:00
+Fetched: 2026-12-14T22:45:11+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
+- [One Health Record Data Work Programme Lead TT7526](https://about.hse.ie/jobs/job-search/one-health-record-data-work-programme-lead-tt7526/)
 - [Head of Planning and Portfolio Management, General manager TT7426](https://about.hse.ie/jobs/job-search/head-of-planning-and-portfolio-management-general-manager-tt7426/)
 
 ## Page text
@@ -30,11 +31,19 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 1 of 1 results
+Showing 1 to 2 of 2 results
 
 From
 
 Technology and transformation
+One Health Record Data Work Programme Lead TT7526
+
+Category: Management/Admin/ICT
+
+County: All
+
+Date posted: 10 December 2026
+:
 Head of Planning and Portfolio Management, General manager TT7426
 
 Category: Management/Admin/ICT

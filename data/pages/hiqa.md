@@ -1,6 +1,6 @@
 # HIQA careers
 URL: https://www.hiqa.ie/about-us/careers
-Fetched: 2026-12-07T17:08:34+00:00
+Fetched: 2026-12-14T22:47:55+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -13,7 +13,6 @@ Status: ok (HTTP 200), pages read: 1
 - [Health Technology Assessments](https://www.hiqa.ie/reports-and-publications/health-technology-assessments)
 - [Freedom of Information](https://www.hiqa.ie/about-us/freedom-of-information)
 - [Data Protection](https://www.hiqa.ie/get-touch/data-protection)
-- [For further information and for details of how to apply](https://www.odgers.com/en-gb/opportunities/?r=0#AssignDetail.aspx?guid=21569)
 - [Freedom of Information](https://www.hiqa.ie/get-touch/make-foi-request)
 - [AIE](https://www.hiqa.ie/access-information-environment)
 
@@ -94,14 +93,6 @@ Download
 Please note that we do not accept unsolicited CVs or respond to employment queries unrelated to advertised posts. Further information and the link to application forms is available below.
 
 Current vacancies
-Senior Data Analyst – Healthcare Regulation Directorate / Anailísí Sonraí Sinsearach – Stiúrthóireacht um Rialáil Cúraim Sláinte
-Location
-Dublin, Cork or Galway / Baile Átha Cliath, Corcaigh nó Gaillimh
-Closing date
-5:00pm on 14 Dec 2026
-Chief Executive Officer/ Príomhoifigeach Feidhmiúcháin
-Closing date
-5:00pm on 09 Dec 2026
 CONTACT US
 Cork office
 Dublin office

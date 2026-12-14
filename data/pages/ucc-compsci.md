@@ -1,6 +1,6 @@
 # UCC Computer Science vacancies
 URL: https://www.ucc.ie/en/compsci/vacancies/
-Fetched: 2026-12-07T17:09:14+00:00
+Fetched: 2026-12-14T22:48:33+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -71,7 +71,7 @@ Lecturer (Across the Bar) in Computer Science, School of Computer Science & Info
 
 Permanent Whole Time Post
 
-University College Cork is an internationally renowned university where excellence in teaching and research is aligned with an inclusive and respectful environment, where all staff and students can flourish and thrive. Founded in 1845, UCC is a comprehensive research-intensive institution comprising four academic Colleges, delivering a rich tradition of collaborative teaching, research and scholarship that has true global impact.  UCC has over 26,000 students from over 130 countries and over 3,000 diverse staff from all over the world. UCC is ranked in the top 1.5% of global universities (https://www.ucc.ie/en/discover/rankings/), ranked 1st in the world for sustainability and the top Irish university for research impact and industry collaboration. UCC has a firm commitment to Equality, Diversity and Inclusion as demonstrated by a recent silver Athena Swan award. UCC is located on a beautiful, green urban campus within walking distance of the city centre of Cork. Cork is the vibrant second city of the Republic of Ireland, with one of the world's largest natural harbours and a beautiful Atlantic coastline, offering extensive recreational opportunities in close proximity to the city.
+University College Cork is an internationally renowned university where excellence in teaching and research is aligned with an inclusive and respectful environment, where all staff and students can flourish and thrive. Founded in 1845, UCC is a comprehensive research-intensive instiution comprising four academic Colleges, delivering a rich tradition of collaborative teaching, research and scholarship that has true global impact.  UCC has over 26,000 students from over 130 countries and over 3,000 diverse staff from all over the world. UCC is ranked in the top 1.5% of global universities (https://www.ucc.ie/en/discover/rankings/), ranked 1st in the world for sustainability and the top Irish university for research impact and industry collaboration. UCC has a firm commitment to Equality, Diversity and Inclusion as demonstrated by a recent silver Athena Swan award. UCC is located on a beautiful, green urban campus within walking distance of the city centre of Cork. Cork is the vibrant second city of the Republic of Ireland, with one of the world's largest natural harbours and a beautiful Atlantic coastline, offering extensive recreational opportunities in close proximity to the city.
  
 We are now seeking to appoint a Lecturer in Computer Science with a specific focus on software engineering (exceptional candidates with expertise in other areas of computer science that align to and strengthen the school’s existing research competencies may also be considered). Given the rapid changes in the field of software engineering in particular, due to the rise of generative and agentic AI the appointee should demonstrate how they have embraced these new developments within their field of expertise. Professional experience in AI-driven software development is an advantage.
  
@@ -109,42 +109,47 @@ Job ID :	099443	Contact Number :	 
 Close Date :	12-Jan-2027 12:00
  
 Research Vacancies
+Research Assistant Admin - nasc Research Centre
 
+24 Months Fixed-Term, Part-Time Post (0.5 FTE)
+
+We seek to appoint a Research Assistant Administrator to join our team at the   nasc research  Centre, supporting the Centre’s staff, students and the cross-campus FSRC in Networks, Cybersecurity & Systems.  The Research Assistant Administrator will hold a key position in the running of the day to day administrative functions of the Centre and FSRC, assisting  the research teams and advising principal investigators and academics on the navigation and implementation of  the various HR related processes such as staff and student recruitment and retention, procurement of product and services, including travel within specific projects, ensuring compliance with budget and with funder, UCC and  relevant national polices. The position will assist staff in onboarding/offboarding and ensuring compliance with all training needs requirements. The position also involves a multifaceted engagement with diverse administrative, financial, and collaborative responsibilities across various levels of operation and across multiple departments within the University. This position provides an excellent opportunity to join a dynamic and inclusive team at University College Cork (UCC).
  
-
-Senior Research Coordinator (Technical and Data Management Officer) Rinn Artificial Intelligence
-
-24 Months Fixed-Term Whole-Time Post
-
-This role is part of a national operations team for a national research centre related to data science and AI. The Technical and Data Management Officer role is a national role and will support sites in ensuring that all Centre research is carried out in a GDPR compliant environment and best practices are used for storage and retrieval of datasets and reporting data. This role will work across all Sites and engage with the Site teams and their respective institutional supports to ensure all data storage is secure and data collected is relevant and compliant with all relevant regulations and best practices. This role reports to the Centre Manager and has as Line Manager the institutional lead of the host site of this position. The Technical and Data Management Officer is a key member of the Centre's national operations team and will support all participating Sites to ensure research data is managed securely and in accordance with GDPR, FAIR data management principles, and other relevant regulatory frameworks and funder requirements.
-
-Project - Rinn Artificial Intelligence
-
-For an information package including full details of the post, selection criteria and application process see https://ore.ucc.ie/ The University, at its discretion, may undertake to make an additional appointment(s) from this competition following the conclusion of the process.
-
-Informal enquiries can be made in confidence to Professor Barry O’Sullivan Email: osullivan.barry@ucc.ie
+Executive Assistants with relevant experience are especially encouraged to apply.
+Project -   nasc research   Centre / FSRC Admin
+For an information package including full details of the post, selection criteria and application process see https://ore.ucc.ie/.
+The University, at its discretion, may undertake to make an additional appointment(s) from this competition following the conclusion of the process.
  
-For further information on College of SEFS - https://www.ucc.ie/en/sefs/schoolsanddepartments/
+Informal inquiries can be made in confidence to Prof. Cormac Sreenan, nasc research Centre, School of Computer Science & IT, Tel: + 353 (0) 21 4205912; Email: cormac.sreenan@ucc.ie   
  
+For further information on the hiring unit, please see:  https://ucc.ie/en/nascresearch
 University College Cork is committed to being a fully inclusive global university which actively recruits, supports and retains colleagues from all sectors of society. Equality, Diversity and Inclusion (EDI) are core values under our UCC Strategic Plan 2023-2028. UCC holds a Silver Athena SWAN award in recognition of our commitment to advancing equality in higher education. We value diversity as well as celebrate, support and thrive on the contributions of all our employees and the communities they represent.  We are proud to be an equal opportunities employer and encourage applications from everybody, regardless of age, care-giving status, disability, ethnicity, gender and/or gender identity or expression status, nationality, marital status/civil partnership, pregnancy and maternity, race, religion/creed, and/or sexual orientation. We are committed to supporting all staff through flexible working schemes, family-friendly policies, training and development, and staff networks. We value the enrichment that comes from a diverse community and seek to promote equality, prevent discrimination and protect the human rights of each individual in line with equality legislation. We encourage applicants to consult our Dignity and Respect Policy and learn more about our EDI related initiatives.
-Salary: €61,471 P.A. Personal Rate
-The rate of remuneration for all appointments may be adjusted from time to time in line with government policy.
+Salary: 50% of €34,129 - €44,311 p.a (IUA RA Salary Scale)
+ 
+Salary placement on appointment will be in accordance with public sector pay policy.
+We encourage you to reach out to us directly should you require assistance or reasonable accommodation during the recruitment process.
+ 
+ 
 Please note interviews will be conducted either online via Microsoft Teams or in person in the first instance. Candidates may also be required to attend interviews in person if an interview takes place online. Candidates will be notified as appropriate.
 Applications must be submitted online via the University College Cork vacancy portal (https://ore.ucc.ie/). Queries relating to the online application process should be referred to hrresearchqueries@ucc.ie quoting the job-title.
-Candidates should apply, in confidence,  before 12 noon (Irish Local Time) on Friday, 4th December 2026
+Candidates should apply, in confidence,  before 12 noon (Irish Local Time) on Tuesday 22nd December 2026.
 No late applications will be accepted.
  
 UNIVERSITY COLLEGE CORK IS AN EQUAL OPPORTUNITIES EMPLOYER
  
 Please note that an appointment to posts advertised will be dependent on University approval, together with the terms of the employment control framework for the higher education sector.
-Contact Person :	Professor Barry O’Sullivan	Contact Email :	osullivan.barry@ucc.ie
-Job ID :	100553	Contact Number :	 
-Close Date :	04-Dec-2026 12:00
+Contact Person :	Prof. Cormac Sreenan	Contact Email :	cormac.sreenan@ucc.ie
+Job ID :	101073	Contact Number :	+ 353 (0) 21 4205912
+Close Date :	22-Dec-2026 12:00
+ 
+
+ 
+
    
 
 Updated
 
-30 November 2026
+11 December 2026
 
 Share
 

@@ -1,17 +1,13 @@
 # HSE jobs - Limerick
 URL: https://about.hse.ie/jobs/job-search/?county=Limerick
-Fetched: 2026-12-07T17:03:39+00:00
+Fetched: 2026-12-14T22:44:17+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-placement-planning-and-review-team-bainisteoir-altra%C3%AD-clinici%C3%BAla-1-hsemw26189/)
 - [Director of Nursing Band 5 Older Persons Residential Services HSEMW32026](https://about.hse.ie/jobs/job-search/director-of-nursing-band-5-older-persons-residential-services-hsemw32026/)
 - [Clinical Nurse Manager 1 Theatre HSEMW32126](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-theatre-hsemw32126/)
-- [Grade IV Assistant Staff Officer Surgical Hub HSEMW31926 Amended](https://about.hse.ie/jobs/job-search/grade-iv-assistant-staff-officer-surgical-hub-hsemw31926/)
-- [Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193](https://about.hse.ie/jobs/job-search/clinical-engineering-technician-teicneoir-innealtoireachta-cliniciuil-hsemw26193/)
 - [Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198](https://about.hse.ie/jobs/job-search/head-of-service-finance-ceann-na-seirbhise-airgeadais-hsemw26198/)
-- [Clinical Nurse Manager 2 – ALERTREDSPOT Emergency Department HSEMW31826](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-2-alertredspot-emergency-department-hsemw31826/)
-- [Clinical Nurse Specialist – Cardiovascular Disease Integrated Care HSEMW31726](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-cardiovascular-disease-integrated-care-hsemw31726/)
-- [General Manager, ICT Audit NRS15686](https://about.hse.ie/jobs/job-search/general-manager-ict-audit-nrs15686/)
 - [Clinical Nurse Manager 1 Emergency Directorate HSEMW05026](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-emergency-directorate-hsemw05026/)
 
 ## Page text
@@ -38,20 +34,34 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 18 results
+Showing 1 to 10 of 14 results
 
 In:
 
 Limerick
-Registrar Obs and Gynae MW26GD07
+Occupational Therapist, Senior Child and Adolescent Mental Health Supplementary Panel Teiripeoir Gairme, Sinsearach CAMHS HSEMW26204
 
-Advertisement Type: Internal and Confined competition
+Category: Health and Social Care Professionals
 
-Category: Medical and Dental
+County: Tipperary (North), Limerick, Clare
 
-County: Limerick
+Date posted: 8 December 2026
+:
+Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189
 
-Date posted: 4 December 2026
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 December 2026
+:
+Health Care Assistant Mental Health Services HSEMW26203
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 December 2026
 :
 Director of Nursing Band 5 Older Persons Residential Services HSEMW32026
 
@@ -69,24 +79,6 @@ County: Tipperary (North), Limerick, Clare
 
 Date posted: 4 December 2026
 :
-Grade IV Assistant Staff Officer Surgical Hub HSEMW31926 Amended
-
-Advertisement Type: Internal and Confined competition
-
-Category: Management/Admin/ICT
-
-County: Limerick
-
-Date posted: 1 December 2026
-:
-Clinical Engineering Technician Teicneoir Innealtóireachta Cliniciúil HSEMW26193
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 30 November 2026
-:
 Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198
 
 Category: Management/Admin/ICT
@@ -94,22 +86,6 @@ Category: Management/Admin/ICT
 County: Tipperary (North), Limerick, Clare
 
 Date posted: 30 November 2026
-:
-Clinical Nurse Manager 2 – ALERTREDSPOT Emergency Department HSEMW31826
-
-Category: Nursing and Midwifery
-
-County: Limerick
-
-Date posted: 25 November 2026
-:
-Clinical Nurse Specialist – Cardiovascular Disease Integrated Care HSEMW31726
-
-Category: Nursing and Midwifery
-
-County: Limerick
-
-Date posted: 25 November 2026
 :
 Medical Scientist Staff Grade Histology HSEMW30926
 
@@ -119,13 +95,29 @@ County: Limerick
 
 Date posted: 23 November 2026
 :
-General Manager, ICT Audit NRS15686
+Staff Bank Nurse HSE Mid West Health Region HSEMW27026 Amended
 
-Category: Management/Admin/ICT
+Category: Nursing and Midwifery
 
-County: Westmeath, Offaly, Meath, Louth, Limerick, Galway, Dublin, Cork, Kilkenny
+County: Limerick
 
-Date posted: 19 November 2026
+Date posted: 23 October 2026
+:
+Staff Bank Healthcare Assistant HSE Mid West Health Region HSEMW27126- Amended
+
+Category: Patient and Client Care
+
+County: Limerick
+
+Date posted: 8 October 2026
+:
+Staff Nurse Mental Health Altra Foirne, Meabhairshláinte. Rolling Campaign HSEMW26160
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 September 2026
 :
 Previous
 Page
@@ -196,43 +188,11 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 18 of 18 results
+Showing 11 to 14 of 14 results
 
 In:
 
 Limerick
-Multi-Task Attendant St Ita's Hospital Supplementary Panel HSEMW29826
-
-Category: Patient and Client Care
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 9 November 2026
-:
-Staff Bank Nurse HSE Mid West Health Region HSEMW27026 Amended
-
-Category: Nursing and Midwifery
-
-County: Limerick
-
-Date posted: 23 October 2026
-:
-Staff Bank Healthcare Assistant HSE Mid West Health Region HSEMW27126- Amended
-
-Category: Patient and Client Care
-
-County: Limerick
-
-Date posted: 8 October 2026
-:
-Staff Nurse Mental Health Altra Foirne, Meabhairshláinte. Rolling Campaign HSEMW26160
-
-Category: Nursing and Midwifery
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 8 September 2026
-:
 Healthcare Assistant Home Support HSEMW25526
 
 Category: Patient and Client Care

@@ -1,6 +1,6 @@
 # CSO vacancies
 URL: https://www.cso.ie/en/aboutus/careers/ourvacancies/
-Fetched: 2026-12-07T17:07:37+00:00
+Fetched: 2026-12-14T22:47:05+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -98,12 +98,6 @@ We regularly recruit directly for Statisticians/Data Analysts, Household Survey 
 We also recruit directly on occasion for specialist roles in areas such as IT, Marketing, HR and other Corporate areas. You can explore our open roles below.
 
 For all other roles, we recruit through Publicjobs.ie, Ireland's Premier Public Sector Recruitment Website.
-
-Open Recruitment
-
-Recruitment for Census 2027 - 3,850 Census Field Support Officers. Apply now on census.ie.
-
-For all queries regarding these positions please only use the following email census2027recruitment@cso.ie
 
 Upcoming Recruitment
 

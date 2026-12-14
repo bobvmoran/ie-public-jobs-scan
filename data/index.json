@@ -1,6 +1,6 @@
 {
-  "run_started": "2026-12-07T17:02:42+00:00",
-  "run_finished": "2026-12-07T17:09:21+00:00",
+  "run_started": "2026-12-14T22:43:25+00:00",
+  "run_finished": "2026-12-14T22:48:39+00:00",
   "page_file_pattern": "data/pages/<slug>.md",
   "sources": [
     {
@@ -11,8 +11,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 24,
-      "chars": 16456
+      "links_found": 17,
+      "chars": 17994
     },
     {
       "slug": "publicjobs-board-50",
@@ -22,8 +22,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 36,
-      "chars": 15944
+      "links_found": 32,
+      "chars": 15874
     },
     {
       "slug": "publicjobs-board-100",
@@ -33,8 +33,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 33,
-      "chars": 15998
+      "links_found": 36,
+      "chars": 15728
     },
     {
       "slug": "publicjobs-board-150",
@@ -44,8 +44,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 30,
-      "chars": 16156
+      "links_found": 32,
+      "chars": 15964
     },
     {
       "slug": "publicjobs-board-200",
@@ -55,8 +55,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 40,
-      "chars": 16178
+      "links_found": 26,
+      "chars": 16722
     },
     {
       "slug": "publicjobs-board-250",
@@ -66,8 +66,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 10,
-      "chars": 14682
+      "links_found": 4,
+      "chars": 10310
     },
     {
       "slug": "publicjobs-news",
@@ -88,8 +88,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 2,
-      "links_found": 9,
-      "chars": 5329
+      "links_found": 5,
+      "chars": 4719
     },
     {
       "slug": "hse-cork",
@@ -98,9 +98,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 2,
-      "links_found": 8,
-      "chars": 4190
+      "pages_read": 1,
+      "links_found": 2,
+      "chars": 2483
     },
     {
       "slug": "hse-clare",
@@ -111,7 +111,7 @@
       "error": null,
       "pages_read": 2,
       "links_found": 5,
-      "chars": 4294
+      "chars": 5227
     },
     {
       "slug": "hse-tipperary",
@@ -132,8 +132,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 1,
-      "chars": 1767
+      "links_found": 0,
+      "chars": 1589
     },
     {
       "slug": "hse-mgmt-admin-ict",
@@ -142,9 +142,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 4,
-      "links_found": 31,
-      "chars": 10433
+      "pages_read": 3,
+      "links_found": 19,
+      "chars": 8147
     },
     {
       "slug": "hse-tech-transformation",
@@ -154,8 +154,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 1,
-      "chars": 1376
+      "links_found": 2,
+      "chars": 1504
     },
     {
       "slug": "tusla-live",
@@ -165,8 +165,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 16,
-      "chars": 17300
+      "links_found": 9,
+      "chars": 18409
     },
     {
       "slug": "jobsireland-data",
@@ -176,8 +176,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 20,
-      "chars": 8125
+      "links_found": 21,
+      "chars": 10069
     },
     {
       "slug": "jobsireland-ict",
@@ -187,8 +187,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 11,
-      "chars": 2938
+      "links_found": 9,
+      "chars": 2867
     },
     {
       "slug": "jobsireland-digital",
@@ -198,8 +198,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 37,
-      "chars": 15575
+      "links_found": 34,
+      "chars": 11520
     },
     {
       "slug": "jobsireland-analytics",
@@ -209,8 +209,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 9,
-      "chars": 5769
+      "links_found": 10,
+      "chars": 6777
     },
     {
       "slug": "analytics-institute",
@@ -238,23 +238,23 @@
       "slug": "localgovernmentjobs",
       "name": "localgovernmentjobs.ie vacancies",
       "url": "https://www.localgovernmentjobs.ie/Search/Vacancies",
-      "status": "ok",
-      "http_status": 200,
-      "error": null,
-      "pages_read": 5,
-      "links_found": 28,
-      "chars": 17325
+      "status": "error",
+      "http_status": 404,
+      "error": "HTTP 404 (page not found or server error)",
+      "pages_read": 0,
+      "links_found": 0,
+      "chars": 0
     },
     {
       "slug": "lgma",
       "name": "LGMA work with us",
       "url": "https://www.lgma.ie/en/about-us/work-with-us/",
-      "status": "ok",
-      "http_status": 200,
-      "error": null,
-      "pages_read": 1,
-      "links_found": 6,
-      "chars": 16734
+      "status": "error",
+      "http_status": 404,
+      "error": "HTTP 404 (page not found or server error)",
+      "pages_read": 0,
+      "links_found": 0,
+      "chars": 0
     },
     {
       "slug": "staffline-garda",
@@ -274,9 +274,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 9,
-      "links_found": 24,
-      "chars": 30881
+      "pages_read": 8,
+      "links_found": 18,
+      "chars": 26421
     },
     {
       "slug": "revenue",
@@ -298,7 +298,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 15,
-      "chars": 2782
+      "chars": 2564
     },
     {
       "slug": "central-bank",
@@ -309,7 +309,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 2,
-      "chars": 388
+      "chars": 348
     },
     {
       "slug": "cib",
@@ -319,8 +319,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 10,
-      "chars": 2251
+      "links_found": 9,
+      "chars": 1911
     },
     {
       "slug": "crr",
@@ -342,7 +342,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 1,
-      "chars": 2501
+      "chars": 2494
     },
     {
       "slug": "comreg",
@@ -352,8 +352,8 @@
       "http_status": 307,
       "error": null,
       "pages_read": 1,
-      "links_found": 6,
-      "chars": 2168
+      "links_found": 5,
+      "chars": 2271
     },
     {
       "slug": "cnam",
@@ -374,8 +374,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 12,
-      "chars": 2725
+      "links_found": 11,
+      "chars": 2397
     },
     {
       "slug": "dpc",
@@ -396,8 +396,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 1,
-      "chars": 1040
+      "links_found": 7,
+      "chars": 1823
     },
     {
       "slug": "esb-ict",
@@ -430,7 +430,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 5,
-      "chars": 2770
+      "chars": 2240
     },
     {
       "slug": "ucc-compsci",
@@ -441,7 +441,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 16,
-      "chars": 12103
+      "chars": 12513
     },
     {
       "slug": "ucc-hr",

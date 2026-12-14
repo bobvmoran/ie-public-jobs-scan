@@ -1,11 +1,10 @@
 # ComReg careers
 URL: https://www.comreg.ie/about/careers/
-Fetched: 2026-12-07T17:08:17+00:00
+Fetched: 2026-12-14T22:47:42+00:00
 Status: ok (HTTP 307), pages read: 1
 
 ## Job-like links
 - [Advice & Information](https://www.comreg.ie/advice-information/)
-- [Data Analyst Division: Market Framework](https://www.comreg.ie/vacancy/data-analyst-3/)
 - [ComReg works on a cross-functional project basis, and it’s invigorating to work closely with economists, accountants, and engineers every day.](https://www.comreg.ie/testimonial/legal-manager/)
 - [The culture within ComReg is one of integrity, openness, and accountability. Sharon, Compliance Manager Wholesale Division Read testimonial](https://www.comreg.ie/testimonial/sharon-compliance-manger/)
 - [I have worked on several key projects around the organisation which I am extremely proud of Renu, IT Data Analyst Corporate Services Division Read testimonial](https://www.comreg.ie/testimonial/renu-it-data-analyst/)
@@ -33,11 +32,8 @@ Engagement
 Careers
 Welcome to the Careers section of our website. We hope you will find the information you are seeking and in the process, learn a little about ComReg and the exciting opportunities available to those interested in learning and developing in a stimulating and friendly environment.
 Current Vacancies
-
-Data Analyst
-
-Division: Market Framework
-
+Thank you for your interest in working with us. We currently have no vacancies, please check again in the future.
+You can sign up for Job Alerts.
 What We Have To Offer
 Recruitment and Competency Framework
 Learning and Development

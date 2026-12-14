@@ -1,10 +1,16 @@
 # ESB careers - data
 URL: https://careers.esb.ie/search/?q=data
-Fetched: 2026-12-07T17:08:48+00:00
+Fetched: 2026-12-14T22:48:07+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
+- [Sustainability Specialist](https://careers.esb.ie/job/Cork-Sustainability-Specialist-C/1379857357/)
+- [Talent Acquisition Programme Manager](https://careers.esb.ie/job/Dublin-Talent-Acquisition-Programme-Manager-D/1379581457/)
+- [Corporate Social Responsibility Team Specialist](https://careers.esb.ie/job/Dublin-Corporate-Social-Responsibility-Team-Specialist-D/1380048857/)
+- [Cybersecurity Third Party Lead](https://careers.esb.ie/job/Dublin-Cybersecurity-Third-Party-Lead-D/1379831557/)
 - [Offshore Geotechnical Engineering Specialist](https://careers.esb.ie/job/Dublin-Offshore-Geotechnical-Engineering-Specialist-D/1379325257/)
+- [Cables Offshore Specialist Lead Engineer](https://careers.esb.ie/job/Dublin-Cables-Offshore-Specialist-Lead-Engineer-D/1380042157/)
+- [Civil Technologist](https://careers.esb.ie/job/Dublin-Civil-Technologist-D/1379708157/)
 
 ## Page text
 --- page 1: https://careers.esb.ie/search/?q=data ---
@@ -22,20 +28,45 @@ Search by Location
 Show More Options
  
 Select how often (in days) to receive an alert:   Create Alert
-Results 1 – 3 of 3 Page 1 of 1
+Results 1 – 11 of 11 Page 1 of 1
 Title
 	Job Type	Category	Location	Date	
 					
  Reset
 
-Operations & Maintenance Package Lead, Tonn Nua
-	Full-time	Engineering - Other	ESB Head Office, Dublin, D, IE	17 Nov 2026	
+Payroll Administrator
+	Full-time	Human Resources	Dublin, D, IE	9 Dec 2026	
+
+Sustainability Specialist
+	Full-time	Safety / Health / Environment	Cork, C, IE	10 Dec 2026	
+
+Talent Acquisition Programme Manager
+	Full-time	Human Resources	Dublin, D, IE	8 Dec 2026	
 
 GIS Technician
 	Full-time	Engineering - Planning / Environmental	Dublin, D, IE	4 Dec 2026	
 
+Corporate Social Responsibility Team Specialist
+	Full-time	Business	Dublin, D, IE	14 Dec 2026	
+
+Cybersecurity Third Party Lead
+	Full-time	IT - Cybersecurity	Dublin, D, IE	10 Dec 2026	
+
 Offshore Geotechnical Engineering Specialist
 	Full-time	Engineering - Civil / Structural	Dublin, D, IE	4 Dec 2026	
+
+Cables Offshore Specialist Lead Engineer
+	Full-time	Engineering - Electrical	Dublin, D, IE	14 Dec 2026	
+
+Technical Support - Power Systems Requirements
+	Full-time	Engineering - Other	Leopardstown, D, IE	10 Dec 2026	
+
+Civil Technologist
+	Full-time	Engineering - Civil / Structural	Dublin, D, IE	9 Dec 2026	
+
+Group Strategy Strategic Initiatives Lead
+	Full-time	Business	Dublin, D, IE	14 Dec 2026	
+Select how often (in days) to receive an alert:   Create Alert
 Accessibility
 Privacy Notice and Cookies Policy
 UK Modern Slavery Act
