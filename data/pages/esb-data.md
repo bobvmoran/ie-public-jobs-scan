@@ -1,6 +1,6 @@
 # ESB careers - data
 URL: https://careers.esb.ie/search/?q=data
-Fetched: 2026-12-14T22:48:07+00:00
+Fetched: 2026-12-21T13:06:33+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -8,7 +8,8 @@ Status: ok (HTTP 200), pages read: 1
 - [Talent Acquisition Programme Manager](https://careers.esb.ie/job/Dublin-Talent-Acquisition-Programme-Manager-D/1379581457/)
 - [Corporate Social Responsibility Team Specialist](https://careers.esb.ie/job/Dublin-Corporate-Social-Responsibility-Team-Specialist-D/1380048857/)
 - [Cybersecurity Third Party Lead](https://careers.esb.ie/job/Dublin-Cybersecurity-Third-Party-Lead-D/1379831557/)
-- [Offshore Geotechnical Engineering Specialist](https://careers.esb.ie/job/Dublin-Offshore-Geotechnical-Engineering-Specialist-D/1379325257/)
+- [Specialist Lead, Programme Control Planning](https://careers.esb.ie/job/The-Sidings-Specialist-Lead%2C-Programme-Control-Planning-D/1380599357/)
+- [Project Planning & Scheduling Specialist](https://careers.esb.ie/job/The-Sidings-Project-Planning-&-Scheduling-Specialist-D/1380160157/)
 - [Cables Offshore Specialist Lead Engineer](https://careers.esb.ie/job/Dublin-Cables-Offshore-Specialist-Lead-Engineer-D/1380042157/)
 - [Civil Technologist](https://careers.esb.ie/job/Dublin-Civil-Technologist-D/1379708157/)
 
@@ -28,7 +29,7 @@ Search by Location
 Show More Options
  
 Select how often (in days) to receive an alert:   Create Alert
-Results 1 – 11 of 11 Page 1 of 1
+Results 1 – 12 of 12 Page 1 of 1
 Title
 	Job Type	Category	Location	Date	
 					
@@ -43,17 +44,17 @@ Sustainability Specialist
 Talent Acquisition Programme Manager
 	Full-time	Human Resources	Dublin, D, IE	8 Dec 2026	
 
-GIS Technician
-	Full-time	Engineering - Planning / Environmental	Dublin, D, IE	4 Dec 2026	
-
 Corporate Social Responsibility Team Specialist
 	Full-time	Business	Dublin, D, IE	14 Dec 2026	
 
 Cybersecurity Third Party Lead
 	Full-time	IT - Cybersecurity	Dublin, D, IE	10 Dec 2026	
 
-Offshore Geotechnical Engineering Specialist
-	Full-time	Engineering - Civil / Structural	Dublin, D, IE	4 Dec 2026	
+Specialist Lead, Programme Control Planning
+	Full-time	Engineering - Programme / Risk / Contractor Mgmt	The Sidings, D, IE	18 Dec 2026	
+
+Project Planning & Scheduling Specialist
+	Full-time	Commercial	The Sidings, D, IE	15 Dec 2026	
 
 Cables Offshore Specialist Lead Engineer
 	Full-time	Engineering - Electrical	Dublin, D, IE	14 Dec 2026	
@@ -66,6 +67,9 @@ Civil Technologist
 
 Group Strategy Strategic Initiatives Lead
 	Full-time	Business	Dublin, D, IE	14 Dec 2026	
+
+HR Business Partner
+	Full-time	Human Resources	ESB Head Office, Dublin, D, IE	15 Dec 2026	
 Select how often (in days) to receive an alert:   Create Alert
 Accessibility
 Privacy Notice and Cookies Policy

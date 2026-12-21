@@ -1,13 +1,12 @@
 # HSE jobs - Clare
 URL: https://about.hse.ie/jobs/job-search/?county=Clare
-Fetched: 2026-12-14T22:44:35+00:00
+Fetched: 2026-12-21T13:02:01+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
+- [Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite, Grád VII HSEMW26206](https://about.hse.ie/jobs/job-search/grade-vii-integrated-healthcare-area-managers-office-oifig-bhainisteoir-an-cheantair-curam-slainte-comhthaite-grad-vii-hsemw26206/)
 - [Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-placement-planning-and-review-team-bainisteoir-altra%C3%AD-clinici%C3%BAla-1-hsemw26189/)
 - [Facilities and Transport Manager Disability Services 106965 Amended](https://about.hse.ie/jobs/job-search/facilities-and-transport-manager-disability-services-106965/)
-- [Director of Nursing Band 5 Older Persons Residential Services HSEMW32026](https://about.hse.ie/jobs/job-search/director-of-nursing-band-5-older-persons-residential-services-hsemw32026/)
-- [Clinical Nurse Manager 1 Theatre HSEMW32126](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-theatre-hsemw32126/)
 - [Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198](https://about.hse.ie/jobs/job-search/head-of-service-finance-ceann-na-seirbhise-airgeadais-hsemw26198/)
 
 ## Page text
@@ -18,7 +17,7 @@ HSE.ie
 HSE Account
 Jobs
 Our work
-Organisation
+Teams
 News
 Publications
 Leadership and operations
@@ -34,11 +33,43 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 18 results
+Showing 1 to 10 of 17 results
 
 In:
 
 Clare
+Support Worker Disability Services 107852
+
+Category: Patient and Client Care
+
+County: Clare
+
+Date posted: 17 December 2026
+:
+Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite, Grád VII HSEMW26206
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 17 December 2026
+:
+Support Worker Disability Services 107742
+
+Category: Patient and Client Care
+
+County: Clare
+
+Date posted: 16 December 2026
+:
+Occupational Therapist, Senior Child and Adolescent Mental Health Supplementary Panel Teiripeoir Gairme, Sinsearach CAMHS HSEMW26205 Amended
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 15 December 2026
+:
 Enhanced Nurse Disability Services 107639
 
 Category: Nursing and Midwifery
@@ -86,38 +117,6 @@ Category: Patient and Client Care
 County: Clare
 
 Date posted: 11 December 2026
-:
-Occupational Therapist, Senior Child and Adolescent Mental Health Supplementary Panel Teiripeoir Gairme, Sinsearach CAMHS HSEMW26204
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 8 December 2026
-:
-Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189
-
-Category: Nursing and Midwifery
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 8 December 2026
-:
-Health Care Assistant Mental Health Services HSEMW26203
-
-Category: Health and Social Care Professionals
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 8 December 2026
-:
-Facilities and Transport Manager Disability Services 106965 Amended
-
-Category: Management/Admin/ICT
-
-County: Clare
-
-Date posted: 4 December 2026
 :
 Previous
 Page
@@ -172,7 +171,7 @@ HSE.ie
 HSE Account
 Jobs
 Our work
-Organisation
+Teams
 News
 Publications
 Leadership and operations
@@ -193,6 +192,30 @@ Showing 11 to 18 of 18 results
 In:
 
 Clare
+Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 December 2026
+:
+Health Care Assistant Mental Health Services HSEMW26203
+
+Category: Health and Social Care Professionals
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 December 2026
+:
+Facilities and Transport Manager Disability Services 106965 Amended
+
+Category: Management/Admin/ICT
+
+County: Clare
+
+Date posted: 4 December 2026
+:
 Person In Charge Disability Services 106964
 
 Category: Health and Social Care Professionals
@@ -206,30 +229,6 @@ Support Worker Disability Services 107379
 Category: Patient and Client Care
 
 County: Clare
-
-Date posted: 4 December 2026
-:
-Support Worker Disability Services 107388
-
-Category: Patient and Client Care
-
-County: Clare
-
-Date posted: 4 December 2026
-:
-Director of Nursing Band 5 Older Persons Residential Services HSEMW32026
-
-Category: Nursing and Midwifery
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 4 December 2026
-:
-Clinical Nurse Manager 1 Theatre HSEMW32126
-
-Category: Nursing and Midwifery
-
-County: Tipperary (North), Limerick, Clare
 
 Date posted: 4 December 2026
 :

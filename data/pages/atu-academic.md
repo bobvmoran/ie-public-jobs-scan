@@ -1,6 +1,6 @@
 # ATU academic jobs
 URL: https://www.atu.ie/connect/jobs/academic-jobs
-Fetched: 2026-12-14T22:48:27+00:00
+Fetched: 2026-12-21T13:06:53+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -64,7 +64,7 @@ Please allow sufficient time to make your online submission and ensure that you 
 Please note, we are not in a position to accept CVs, all applications must be completed through our application system, click the button below to apply.
 
 Job Title	Location	Closing Date
-Assistant Lecturer Part Time in Respiratory Physiotherapy	Letterkenny Campus	Thursday 17th December 2026 at 12 noon
+Assistant Lecturer in Accounting (Panel)	Letterkenny Campus	Thursday 7th January 2027 at 12 noon
 Assistant Lecturer in Electrical Craft Apprenticeship	Sligo Campus	Thursday 14th January 2027 at 12 noon
 Assistant Lecturer in Sustainable Operations	Letterkenny Campus	Thursday 14th January 2027 at 12 noon
 Apply Here

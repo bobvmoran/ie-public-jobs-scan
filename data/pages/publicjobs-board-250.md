@@ -1,11 +1,9 @@
 # publicjobs job board (from 250)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=250
-Fetched: 2026-12-14T22:44:00+00:00
+Fetched: 2026-12-21T13:01:22+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Social Care Leader Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0a30f8e5ad5b/candidate/so/pm/1/pl/3/opp/2626-Social-Care-Leader-Airne-Villa-Rolling-2026/en-GB)
-- [Social Care Worker – Airne Villa Rolling 2026](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0a30f8e5ad5b/candidate/so/pm/1/pl/3/opp/2625-Social-Care-Worker-Airne-Villa-Rolling-2026/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -35,7 +33,6 @@ Role
  
  
  
-  New filter options available
   New filter options available
   New filter options available
   New filter options available
@@ -82,7 +79,6 @@ County
   New filter options available
   New filter options available
   New filter options available
-  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Contract Type
@@ -97,6 +93,9 @@ Sector
  
  
  
+  New filter options available
+Show more
+This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Organisation
  
  
@@ -194,106 +193,33 @@ Organisation
   New filter options available
   New filter options available
   New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
+  New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
 Medical Specialism
  
  
  
+ 
 Job search
 Keyword Search
  
-267 results match
+254 results match
 External Recruiter
-Senior Social Work Practitioner Rolling Campaign – Dublin North-East Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Meath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker Rolling Campaign 2026 – Dublin North-East Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Meath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker Rolling Campaign – West North East Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Cavan, Donegal, Leitrim, Louth, Mayo, Monaghan, Roscommon, Sligo
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Social Work Team Lead Rolling Campaign 2026 – Dublin Mid Leinster Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Kildare, Longford, Westmeath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Social Care Worker - Children’s Residential Services – North-West Rolling Campaign
-Department/Organisation: Child and Family Agency - Tusla
-Location: Cavan, Donegal, Leitrim, Louth, Mayo, Monaghan, Roscommon, Sligo
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Social Care Worker - Children’s Residential Services – Mid-West Rolling Campaign
-Department/Organisation: Child and Family Agency - Tusla
-Location: Clare, Galway, Laois, Limerick, Offaly, Tipperary
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker 2026 Rolling Campaign – Mid West Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Clare, Galway, Laois, Limerick, Offaly, Tipperary
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Social Care Worker (Community) Rolling Campaign 2026 - Dublin Mid Leinster
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Kildare, Longford, Westmeath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Senior Social Work Practitioner Rolling Campaign 2026 – Dublin Mid Leinster Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Kildare, Longford, Westmeath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker Rolling Campaign 2026 – Dublin Mid Leinster Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Dublin, Kildare, Longford, Westmeath
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker Rolling Campaign – South West Region
+Social Work Team Lead Rolling Campaign Southwest Region
 Department/Organisation: Child and Family Agency - Tusla
 Location: Cork, Kerry, Tipperary
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
+Advertising Date: 9 Apr 2026
+Closing Date: 31 Dec 2026
 External Recruiter
-Social Care Leader Airne Villa Rolling 2026
-Department/Organisation: Child and Family Agency - Tusla
-Location: Killarney
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Social Care Worker – Airne Villa Rolling 2026
-Department/Organisation: Child and Family Agency - Tusla
-Location: Killarney
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Senior Social Work Practitioner Rolling Campaign 2026 – South-East Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Dublin, Kilkenny, Waterford, Wexford, Wicklow
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
-External Recruiter
-Professionally Qualified Social Worker Rolling Campaign – South East Region
-Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Dublin, Kilkenny, Waterford, Wexford, Wicklow
-Advertising Date: 10 Mar 2026
-Closing Date: 21 Dec 2026
+Residential Social Care Worker (Full Time/Part Time/Relief Contracts)
+Department/Organisation: Oberstown Children Detention Campus
+Location: Other
+Advertising Date: 19 Mar 2026
+Closing Date: 31 Dec 2026
 External Recruiter
 Social Care Leader (Community) Rolling Campaign 2026 Dublin North East
 Department/Organisation: Child and Family Agency - Tusla

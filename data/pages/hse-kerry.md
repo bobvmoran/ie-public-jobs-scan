@@ -1,9 +1,11 @@
 # HSE jobs - Kerry
 URL: https://about.hse.ie/jobs/job-search/?county=Kerry
-Fetched: 2026-12-14T22:44:48+00:00
+Fetched: 2026-12-21T13:02:15+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
+- [Clinical Nurse Manager 1, Placement Planning and Review Team, Disability Services SWNM107434](https://about.hse.ie/jobs/job-search/clinical-nurse-manager-1-placement-planning-and-review-team-disability-services-swnm107434/)
+- [Project Co-ordinator Housing and Adult Residential Services (Grade VII) NRS15339](https://about.hse.ie/jobs/job-search/project-co-ordinator-housing-and-adult-residential-services-grade-vii-nrs15339/)
 
 ## Page text
 --- page 1: https://about.hse.ie/jobs/job-search/?county=Kerry ---
@@ -13,7 +15,7 @@ HSE.ie
 HSE Account
 Jobs
 Our work
-Organisation
+Teams
 News
 Publications
 Leadership and operations
@@ -29,18 +31,68 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 3 of 3 results
+Showing 1 to 9 of 9 results
 
 In:
 
 Kerry
-Regional Disability Lead NRS15699
+Corlann South Disability Senior Clinical / Educational Psychologist CORL107863
 
-Category: Management/Admin/ICT
+Category: Health and Social Care Professionals
+
+County: Kerry
+
+Date posted: 18 December 2026
+:
+Clinical Nurse Manager 1, Placement Planning and Review Team, Disability Services SWNM107434
+
+Category: Nursing and Midwifery
 
 County: Kerry, Cork
 
-Date posted: 26 November 2026
+Date posted: 18 December 2026
+:
+Social Care Worker BKK12261
+
+Category: Health and Social Care Professionals
+
+County: Kerry
+
+Date posted: 17 December 2026
+:
+Social Care Worker TR161226
+
+Category: Health and Social Care Professionals
+
+County: Kerry
+
+Date posted: 17 December 2026
+:
+Healthcare Assistant TRA12261
+
+Category: Patient and Client Care
+
+County: Kerry
+
+Date posted: 17 December 2026
+:
+Healthcare Assistant BKK12262
+
+Category: Patient and Client Care
+
+County: Kerry
+
+Date posted: 17 December 2026
+:
+Project Co-ordinator Housing and Adult Residential Services (Grade VII) NRS15339
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Kerry
+
+Date posted: 15 December 2026
 :
 Nursing and Midwifery Staff Bank, HSE Southwest SBNMSW1 - Amended
 

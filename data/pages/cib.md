@@ -1,6 +1,6 @@
 # Citizens Information Board vacancies
 URL: https://www.citizensinformationboard.ie/en/news/vacancies.html
-Fetched: 2026-12-14T22:47:18+00:00
+Fetched: 2026-12-21T13:05:45+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -9,7 +9,7 @@ Status: ok (HTTP 200), pages read: 1
 - [Marketing and Campaigns Executive Officer](https://www.citizensinformationboard.ie/en/news/vacancies/eo20261207.html)
 - [Marketing and Engagement Executive Officer](https://www.citizensinformationboard.ie/en/news/vacancies/eom20261207.html)
 - [Information Officer- South Munster CIS (Tralee, Co. Kerry)](https://www.citizensinformationboard.ie/en/news/vacancies/io_20261202.html)
-- [Information Officer- South Munster CIS (Cornmarket, Cork City) aa](https://www.citizensinformationboard.ie/en/news/vacancies/io_Cornmarket_20261202.html)
+- [Information Officer- South Munster CIS (Cornmarket, Cork City)](https://www.citizensinformationboard.ie/en/news/vacancies/io_Cornmarket_20261202.html)
 - [Data Protection](https://www.citizensinformationboard.ie/en/data_protection/)
 - [Access Officer](https://www.citizensinformationboard.ie/en/notices/access_officer.html)
 - [Re-use of Public Sector Information](https://www.citizensinformationboard.ie/en/notices/psi.html)
@@ -45,8 +45,9 @@ Volunteers - South Munster CIS (Kerry)
 Volunteers - South Munster CIS (Bantry)
 
 Citizens Information Service (CIS)
+Administrator- North Connacht and Ulster CIS (Cavan town)
 Information Officer- South Munster CIS (Tralee, Co. Kerry)
-Information Officer- South Munster CIS (Cornmarket, Cork City) aa
+Information Officer- South Munster CIS (Cornmarket, Cork City)
 
 Citizens Information Phone Service (CIPS)
 There are currently no vacancies

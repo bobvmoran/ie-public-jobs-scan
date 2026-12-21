@@ -1,6 +1,6 @@
 # HIQA careers
 URL: https://www.hiqa.ie/about-us/careers
-Fetched: 2026-12-14T22:47:55+00:00
+Fetched: 2026-12-21T13:06:21+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
