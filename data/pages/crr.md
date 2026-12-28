@@ -1,6 +1,6 @@
 # Commission for Railway Regulation careers
 URL: https://www.crr.ie/about/careers/
-Fetched: 2026-12-21T13:05:51+00:00
+Fetched: 2026-12-28T14:26:04+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

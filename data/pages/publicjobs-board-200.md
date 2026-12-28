@@ -1,38 +1,39 @@
 # publicjobs job board (from 200)
 URL: https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/?start=200
-Fetched: 2026-12-21T13:01:16+00:00
+Fetched: 2026-12-28T14:21:45+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Engineer Grade 1](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB)
-- [Professor of Observational Astrophysics or Cosmology](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11360-Professor-of-Observational-Astrophysics-or-Cosmology/en-GB)
-- [Assistant Lecturer in Sustainable Operations](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11351-Assistant-Lecturer-in-Sustainable-Operations/en-GB)
-- [Executive Technician (Civil/Architectural)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11414-Executive-Technician-Civil-Architectural/en-GB)
-- [Head of Service Planning and Performance NRS15714](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11346-Head-of-Service-Planning-and-Performance-NRS15714/en-GB)
-- [Biodiversity Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11354-Biodiversity-Officer/en-GB)
-- [Health Promotion Officer, Sports Unit, Grade 4, 1 FTE, Permanent 012013](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11275-Health-Promotion-Officer-Sports-Unit-Grade-4-1-FTE-Permanent-012013/en-GB)
-- [ICT Operations Manager (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11242-ICT-Operations-Manager-Higher-Executive-Officer-Standard-Scale/en-GB)
-- [Cybersecurity Analyst (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11226-Cybersecurity-Analyst-Higher-Executive-Officer-Standard-Scale/en-GB)
-- [Administrative Officer, People and Corporate Services (Administrative Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11224-Administrative-Officer-People-and-Corporate-Services-Administrative-Officer-Standard-Scale/en-GB)
-- [Facilities & Procurement Manager (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11225-Facilities-Procurement-Manager-Higher-Executive-Officer-Standard-Scale/en-GB)
-- [Executive Officer, Digital Communications (Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11223-Executive-Officer-Digital-Communications-Executive-Officer-Standard-Scale/en-GB)
-- [Assistant Director, Social Impact Fund (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11222-Assistant-Director-Social-Impact-Fund-Assistant-Principal-Officer-Standard-Scale/en-GB)
-- [Investigator, Enforcement (Higher Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11216-Investigator-Enforcement-Higher-Executive-Officer-Standard-Scale/en-GB)
-- [Intelligence Officer, Enforcement (Higher Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11218-Intelligence-Officer-Enforcement-Higher-Executive-Officer-Standard-Scale/en-GB)
-- [Assistant Director, Regulatory and Law Enforcement Liaison (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11205-Assistant-Director-Regulatory-and-Law-Enforcement-Liaison-Assistant-Principal-Officer-Standard-Scale/en-GB)
-- [Assistant Director, Civil and Criminal Enforcement (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11199-Assistant-Director-Civil-and-Criminal-Enforcement-Assistant-Principal-Officer-Standard-Scale/en-GB)
-- [Director of Research](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11219-Director-of-Research/en-GB)
-- [Oifigeach Feidhmiúcháin sa Rannóg Airgeadais](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10947-Oifigeach-Feidhmi%C3%BAch%C3%A1in-sa-Rann%C3%B3g-Airgeadais/en-GB)
-- [General Manager NRS15643](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10971-General-Manager-NRS15643/en-GB)
-- [Research Fellow – Emerging AI Innovation, Adoption and Translation – PEACEPLUS ONEHEALTH Project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11115-Research-Fellow-Emerging-AI-Innovation-Adoption-and-Translation-PEACEPLUS-ONEHEALTH-Project/en-GB)
-- [Assistant Lecturer in Electrical Craft Apprenticeship](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/11045-Assistant-Lecturer-in-Electrical-Craft-Apprenticeship/en-GB)
-- [Professor in Cancer Nursing, Permanent, 1FTE, Joint appointment with Saolta University Health Care Group 012035](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10725-Professor-in-Cancer-Nursing-Permanent-1FTE-Joint-appointment-with-Saolta-University-Health-Care-Group-012035/en-GB)
-- [Services Officer in the Department of Rural and Community Development and the Gaeltacht](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10673-Services-Officer-in-the-Department-of-Rural-and-Community-Development-and-the-Gaeltacht/en-GB)
-- [Professor of Health and Life Sciences (Permanent Wholetime) (Reference: 553/2026) ID 045983](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10675-Professor-of-Health-and-Life-Sciences-Permanent-Wholetime-Reference-553-2026-ID-045983/en-GB)
-- [Professor of Agri-Food and Bioeconomy Systems (Permanent Wholetime) (Reference: 552/2026)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10674-Professor-of-Agri-Food-and-Bioeconomy-Systems-Permanent-Wholetime-Reference-552-2026/en-GB)
-- [Principal, The High School, Dublin](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/10310-Principal-The-High-School-Dublin/en-GB)
-- [Temporary Clerical Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/9416-Temporary-Clerical-Officer/en-GB)
-- [Housing Welfare Officer (Rolling Competition)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a6ca4d0e6a8e/candidate/so/pm/1/pl/3/opp/7627-Housing-Welfare-Officer-Rolling-Competition/en-GB)
+- [Grade VII Administrative Officer (ICT Officer) SUSI](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11587-Grade-VII-Administrative-Officer-ICT-Officer-SUSI/en-GB)
+- [Grade III - Clerical Officer Panel](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11545-Grade-III-Clerical-Officer-Panel/en-GB)
+- [Project Digital Archivist, Library, specific purpose contract, 1FTE 012077](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11446-Project-Digital-Archivist-Library-specific-purpose-contract-1FTE-012077/en-GB)
+- [Head of Research Services - Library, Sub-Librarian Grade, 1FTE, Specific Purpose Contract](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11448-Head-of-Research-Services-Library-Sub-Librarian-Grade-1FTE-Specific-Purpose-Contract/en-GB)
+- [Deputy Principal](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11552-Deputy-Principal/en-GB)
+- [IS Project Leader](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11411-IS-Project-Leader/en-GB)
+- [Data & Organisational Performance Analyst](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11188-Data-Organisational-Performance-Analyst/en-GB)
+- [Technical Support Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11406-Technical-Support-Officer/en-GB)
+- [Lecturer in Pharmacy Practice, Full-time, Permanent, Contract Type B 012072](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11305-Lecturer-in-Pharmacy-Practice-Full-time-Permanent-Contract-Type-B-012072/en-GB)
+- [Engineer Grade 1](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB)
+- [Professor of Observational Astrophysics or Cosmology](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11360-Professor-of-Observational-Astrophysics-or-Cosmology/en-GB)
+- [Assistant Lecturer in Sustainable Operations](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11351-Assistant-Lecturer-in-Sustainable-Operations/en-GB)
+- [Executive Technician (Civil/Architectural)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11414-Executive-Technician-Civil-Architectural/en-GB)
+- [Biodiversity Officer](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11354-Biodiversity-Officer/en-GB)
+- [ICT Operations Manager (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11242-ICT-Operations-Manager-Higher-Executive-Officer-Standard-Scale/en-GB)
+- [Cybersecurity Analyst (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11226-Cybersecurity-Analyst-Higher-Executive-Officer-Standard-Scale/en-GB)
+- [Administrative Officer, People and Corporate Services (Administrative Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11224-Administrative-Officer-People-and-Corporate-Services-Administrative-Officer-Standard-Scale/en-GB)
+- [Facilities & Procurement Manager (Higher Executive Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11225-Facilities-Procurement-Manager-Higher-Executive-Officer-Standard-Scale/en-GB)
+- [Executive Officer, Digital Communications (Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11223-Executive-Officer-Digital-Communications-Executive-Officer-Standard-Scale/en-GB)
+- [Assistant Director, Social Impact Fund (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11222-Assistant-Director-Social-Impact-Fund-Assistant-Principal-Officer-Standard-Scale/en-GB)
+- [Investigator, Enforcement (Higher Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11216-Investigator-Enforcement-Higher-Executive-Officer-Standard-Scale/en-GB)
+- [Intelligence Officer, Enforcement (Higher Executive Officer – Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11218-Intelligence-Officer-Enforcement-Higher-Executive-Officer-Standard-Scale/en-GB)
+- [Assistant Director, Regulatory and Law Enforcement Liaison (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11205-Assistant-Director-Regulatory-and-Law-Enforcement-Liaison-Assistant-Principal-Officer-Standard-Scale/en-GB)
+- [Assistant Director, Civil and Criminal Enforcement (Assistant Principal Officer - Standard Scale)](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11199-Assistant-Director-Civil-and-Criminal-Enforcement-Assistant-Principal-Officer-Standard-Scale/en-GB)
+- [Director of Research](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11219-Director-of-Research/en-GB)
+- [Oifigeach Feidhmiúcháin sa Rannóg Airgeadais](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/10947-Oifigeach-Feidhmi%C3%BAch%C3%A1in-sa-Rann%C3%B3g-Airgeadais/en-GB)
+- [General Manager NRS15643](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/10971-General-Manager-NRS15643/en-GB)
+- [Research Fellow – Emerging AI Innovation, Adoption and Translation – PEACEPLUS ONEHEALTH Project](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11115-Research-Fellow-Emerging-AI-Innovation-Adoption-and-Translation-PEACEPLUS-ONEHEALTH-Project/en-GB)
+- [Assistant Lecturer in Electrical Craft Apprenticeship](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/11045-Assistant-Lecturer-in-Electrical-Craft-Apprenticeship/en-GB)
+- [Professor in Cancer Nursing, Permanent, 1FTE, Joint appointment with Saolta University Health Care Group 012035](https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a58f1ce90659/candidate/so/pm/1/pl/3/opp/10725-Professor-in-Cancer-Nursing-Permanent-1FTE-Joint-appointment-with-Saolta-University-Health-Care-Group-012035/en-GB)
 - [Client Information Hub](https://www.publicjobs.ie/en/client-information-hub)
 - [Data Protection](https://www.publicjobs.ie/en/data-protection)
 
@@ -62,6 +63,7 @@ Role
  
  
  
+  New filter options available
   New filter options available
   New filter options available
   New filter options available
@@ -122,6 +124,7 @@ Sector
  
  
  
+  New filter options available
   New filter options available
 Show more
 This button opens a select. When results are available,use up and down arrows to navigate and enter to select
@@ -236,7 +239,91 @@ Medical Specialism
 Job search
 Keyword Search
  
-254 results match
+264 results match
+External Recruiter
+Grade VII Administrative Officer (ICT Officer) SUSI
+Department/Organisation: City of Dublin Education and Training Board
+Location: Dublin
+Advertising Date: 7 Dec 2026
+Closing Date: 11 Jan 2027
+External Recruiter
+Grade III - Clerical Officer Panel
+Department/Organisation: City of Dublin Education and Training Board
+Location: Dublin
+Advertising Date: 6 Dec 2026
+Closing Date: 6 Jan 2027
+External Recruiter
+Grade IV (Part-Time)
+Department/Organisation: City of Dublin Education and Training Board
+Location: Dublin
+Advertising Date: 6 Dec 2026
+Closing Date: 8 Jan 2027
+External Recruiter
+Internal Auditor Required in the Internal Audit Unit for Education and Training Boards
+Department/Organisation: Cavan and Monaghan Education and Training Board
+Location: Galway, Leitrim, Mayo, Roscommon, Sligo
+Advertising Date: 5 Dec 2026
+Closing Date: 4 Jan 2027
+External Recruiter
+Project Digital Archivist, Library, specific purpose contract, 1FTE 012077
+Department/Organisation: University of Galway
+Location: Galway City
+Advertising Date: 5 Dec 2026
+Closing Date: 4 Jan 2027
+External Recruiter
+Head of Research Services - Library, Sub-Librarian Grade, 1FTE, Specific Purpose Contract
+Department/Organisation: University of Galway
+Location: Galway
+Advertising Date: 5 Dec 2026
+Closing Date: 4 Jan 2027
+External Recruiter
+Consultant Clinical Neurophysiologist
+Department/Organisation: Beaumont Hospital
+Location: Beaumont Hospital
+Advertising Date: 4 Dec 2026
+Closing Date: 7 Jan 2027
+External Recruiter
+Deputy Principal
+Department/Organisation: St Brendan's College
+Location: Killarney
+Advertising Date: 3 Dec 2026
+Closing Date: 15 Jan 2027
+External Recruiter
+Executive Technician (Arhcitectural)
+Department/Organisation: Offaly County Council
+Location: Offaly County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 31 Dec 2026
+External Recruiter
+IS Project Leader
+Department/Organisation: Local Government Management Agency
+Location: Dublin
+Advertising Date: 3 Dec 2026
+Closing Date: 4 Jan 2027
+External Recruiter
+Branch Librarian
+Department/Organisation: Offaly County Council
+Location: Offaly County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 31 Dec 2026
+External Recruiter
+Data & Organisational Performance Analyst
+Department/Organisation: Tipperary County Council
+Location: Tipperary County Council
+Advertising Date: 3 Dec 2026
+Closing Date: 8 Jan 2027
+External Recruiter
+Technical Support Officer
+Department/Organisation: Local Government Management Agency
+Location: Dublin
+Advertising Date: 3 Dec 2026
+Closing Date: 4 Jan 2027
+External Recruiter
+Lecturer in Pharmacy Practice, Full-time, Permanent, Contract Type B 012072
+Department/Organisation: University of Galway
+Location: Galway
+Advertising Date: 3 Dec 2026
+Closing Date: 14 Jan 2027
 External Recruiter
 Dog Warden
 Department/Organisation: Galway County Council
@@ -304,23 +391,11 @@ Location: Wicklow County Council
 Advertising Date: 2 Dec 2026
 Closing Date: 7 Jan 2027
 External Recruiter
-Head of Service Planning and Performance NRS15714
-Department/Organisation: Health Service Executive
-Location: Other
-Advertising Date: 2 Dec 2026
-Closing Date: 23 Dec 2026
-External Recruiter
 Biodiversity Officer
 Department/Organisation: The Heritage Council
 Location: Kilkenny City
 Advertising Date: 2 Dec 2026
 Closing Date: 31 Dec 2026
-External Recruiter
-Health Promotion Officer, Sports Unit, Grade 4, 1 FTE, Permanent 012013
-Department/Organisation: University of Galway
-Location: Galway
-Advertising Date: 2 Dec 2026
-Closing Date: 21 Dec 2026
 External Recruiter
 Craft Arborist
 Department/Organisation: Office of Public Works
@@ -394,12 +469,6 @@ Location: Carlow
 Advertising Date: 1 Dec 2026
 Closing Date: 6 Jan 2027
 External Recruiter
-Locum Consultant Respiratory & General Physician (18.5hr TUH / 18.5hr CHO7) Ref: M26/096
-Department/Organisation: Tallaght University Hospital
-Location: Tallaght University Hospital
-Advertising Date: 1 Dec 2026
-Closing Date: 24 Dec 2026
-External Recruiter
 Oifigeach Seirbhísí Teicneolaíocht Faisnéise
 Department/Organisation: Údarás na Gaeltachta
 Location: Galway
@@ -471,72 +540,6 @@ Department/Organisation: University of Galway
 Location: Galway City
 Advertising Date: 19 Nov 2026
 Closing Date: 4 Jan 2027
-External Recruiter
-Services Officer in the Department of Rural and Community Development and the Gaeltacht
-Department/Organisation: Department of Rural and Community Development and The Gaeltacht
-Location: Na Forbacha
-Advertising Date: 16 Nov 2026
-Closing Date: 15 Jan 2027
-External Recruiter
-Professor of Health and Life Sciences (Permanent Wholetime) (Reference: 553/2026) ID 045983
-Department/Organisation: Technological University Dublin
-Location: Dublin City
-Advertising Date: 15 Nov 2026
-Closing Date: 8 Jan 2027
-External Recruiter
-Professor of Agri-Food and Bioeconomy Systems (Permanent Wholetime) (Reference: 552/2026)
-Department/Organisation: Technological University Dublin
-Location: Dublin
-Advertising Date: 15 Nov 2026
-Closing Date: 8 Jan 2027
-External Recruiter
-Principal, The High School, Dublin
-Department/Organisation: The High and Diocesan School CLG (trading as The High School)
-Location: Dublin
-Advertising Date: 3 Nov 2026
-Closing Date: 15 Jan 2027
-External Recruiter
-Professionally Qualified Social Worker - Graduate Recruitment - 2027
-Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
-Advertising Date: 2 Nov 2026
-Closing Date: 31 Dec 2026
-External Recruiter
-Social Work Team Lead Rolling Campaign – Southwest Region.
-Department/Organisation: Child and Family Agency - Tusla
-Location: Cork, Kerry, Tipperary
-Advertising Date: 22 Oct 2026
-Closing Date: 31 Dec 2026
-External Recruiter
-Executive Planner
-Department/Organisation: Carlow County Council
-Location: Carlow County Council
-Advertising Date: 12 Oct 2026
-Closing Date: 31 Dec 2026
-External Recruiter
-Temporary Clerical Officer
-Department/Organisation: Carlow County Council
-Location: Carlow County Council
-Advertising Date: 12 Oct 2026
-Closing Date: 31 Dec 2026
-External Recruiter
-Archivist (2526)
-Department/Organisation: Offaly County Council
-Location: Offaly County Council
-Advertising Date: 8 Oct 2026
-Closing Date: 31 Dec 2026
-External Recruiter
-Social Care Worker – Children’s Residential Services and Special Care Graduate Campaign 2027
-Department/Organisation: Child and Family Agency - Tusla
-Location: Carlow, Cavan, Clare, Cork, Donegal, Dublin, Galway, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, Tipperary, Waterford, Westmeath, Wexford, Wicklow
-Advertising Date: 1 Oct 2026
-Closing Date: 31 May 2027
-External Recruiter
-Housing Welfare Officer (Rolling Competition)
-Department/Organisation: Offaly County Council
-Location: Offaly County Council
-Advertising Date: 30 Jul 2026
-Closing Date: 31 Dec 2026
 Previous page Next page
 Create New Job Alert
 

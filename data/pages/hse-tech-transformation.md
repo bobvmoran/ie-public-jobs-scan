@@ -1,6 +1,6 @@
 # HSE jobs - Technology & Transformation team
 URL: https://about.hse.ie/jobs/job-search/?team=Technology%20and%20transformation&health_region=
-Fetched: 2026-12-21T13:02:43+00:00
+Fetched: 2026-12-28T14:23:14+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

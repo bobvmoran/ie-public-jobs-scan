@@ -1,6 +1,6 @@
 # Citizens Information Board vacancies
 URL: https://www.citizensinformationboard.ie/en/news/vacancies.html
-Fetched: 2026-12-21T13:05:45+00:00
+Fetched: 2026-12-28T14:25:57+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

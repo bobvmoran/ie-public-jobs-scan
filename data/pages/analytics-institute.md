@@ -1,6 +1,6 @@
 # Analytics Institute job board
 URL: https://analyticsinstitute.org/resources/job-listing.html
-Fetched: 2026-12-21T13:03:27+00:00
+Fetched: 2026-12-28T14:24:03+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links

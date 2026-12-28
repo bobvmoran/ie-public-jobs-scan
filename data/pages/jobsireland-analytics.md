@@ -1,23 +1,18 @@
 # jobsireland.ie search: analytics
 URL: https://jobsireland.ie/search-jobs?what=analytics
-Fetched: 2026-12-21T13:03:21+00:00
+Fetched: 2026-12-28T14:23:56+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
-- [Paid Position Business Analyst – Supply Chain Analytics & International Operations D & S ROE LTD. Dublin 24, Dublin 24 Full-time, On-site 6 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=bfa5f683fa2e4aa991ce90071d2e0eeb)
-- [Paid Position Digital Marketing Executive ATLAS LANGUAGE INSTITUTE LIMITED Dublin 2, Dublin 2 Full-time, On-site 3 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=b7590d74ffa84d8f9b96a656f830f6d5)
-- [Paid Position Brand Manager Radharc Concepts Limited RADHARC CONCEPTS LIMITED Galway, Co. Galway Full-time, On-site 4 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=3df30b502eef4da9a28c6bda555ce8b1)
-- [Paid Position Digital Marketing Executive OPUS WEB DESIGN LIMITED DUBLIN ROAD CAVAN, Cavan Full-time, Hybrid 4 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=9b79a0f832ac472697b2ce058b871106)
-- [Paid Position Marketing Executive – Digital and Social Media MWEDS GLOBAL ADVISORY LIMITED Limerick, Co. Limerick Full-time, On-site 4 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=d33d3428a6474262b85639f529d08f75)
-- [Paid Position Marketing Executive – Digital and Social Media MWEDS GLOBAL ADVISORY LIMITED Limerick, Co. Limerick Full-time, On-site 10 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=2a2593d62c6749bd8bb4ea339b85ac28)
-- [Paid Position Annual Giving Data & Innovation Officer UCD Foundation Belfield, Dublin 4 Full-time, Hybrid 11 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=ad5e62279527462a812a300326a823fd)
-- [Paid Position Director of Media Relations and International Clients Manager North and West Coast Links Galway, Galway Full-time, On-site 12 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=ba65037496084bf8b046318493a1c36b)
-- [Paid Position E-Commerce & Digital Marketing Executive Soho Market Boutique Dublin, Dublin Full-time, On-site 14 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=c473d17c7a0b47b281ea4e103d167908)
-- [Paid Position Business Operations Specialist Family Carers Ireland Loughrea, Co. Galway Full-time, Hybrid 24 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=85e884b1e50f438c8b7c1d7bbd844dea)
-- [Paid Position Digital Marketing Executive Chlosin Publicis Ltd Dublin 12, Dublin 12 Full-time, On-site 24 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=33eff0ecf2d34947b7fcd217f2cbe69d)
-- [Paid Position Solution Architect — SAP BW/4HANA VJ Infotech Consulting Limited Dublin 14, Dublin 14 Full-time, Hybrid 25 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=05ebbe58cfac40b7b3cdf42008ec76b2)
-- [Paid Position Full-Stack Web & Software Developer BARRY O'REILLY CONSTRUCTION LIMITED N/A, Dublin Full-time, On-site 26 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=dd7088c5f7b04e4dbf20691a5dd76a13)
-- [Paid Position Social Media Manager & Marketing Lead AI TOKENOMICS LIMITED Clonmel, Co. Tipperary Full-time, On-site 26 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=d500d0fb02e94a7385b32fcd5fbb5ce2)
+- [Paid Position Business Analyst – Supply Chain Analytics & International Operations D & S ROE LTD. Dublin 24, Dublin 24 Full-time, On-site 13 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=bfa5f683fa2e4aa991ce90071d2e0eeb)
+- [Paid Position Digital Marketing Executive ATLAS LANGUAGE INSTITUTE LIMITED Dublin 2, Dublin 2 Full-time, On-site 10 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=b7590d74ffa84d8f9b96a656f830f6d5)
+- [Paid Position Marketing Executive – Digital and Social Media MWEDS GLOBAL ADVISORY LIMITED Limerick, Co. Limerick Full-time, On-site 11 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=d33d3428a6474262b85639f529d08f75)
+- [Paid Position Brand Manager Radharc Concepts Limited RADHARC CONCEPTS LIMITED Galway, Co. Galway Full-time, On-site 11 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=3df30b502eef4da9a28c6bda555ce8b1)
+- [Paid Position Digital Marketing Executive OPUS WEB DESIGN LIMITED DUBLIN ROAD CAVAN, Cavan Full-time, Hybrid 11 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=9b79a0f832ac472697b2ce058b871106)
+- [Paid Position Marketing Executive – Digital and Social Media MWEDS GLOBAL ADVISORY LIMITED Limerick, Co. Limerick Full-time, On-site 17 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=2a2593d62c6749bd8bb4ea339b85ac28)
+- [Paid Position Annual Giving Data & Innovation Officer UCD Foundation Belfield, Dublin 4 Full-time, Hybrid 18 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=ad5e62279527462a812a300326a823fd)
+- [Paid Position Director of Media Relations and International Clients Manager North and West Coast Links Galway, Galway Full-time, On-site 19 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=ba65037496084bf8b046318493a1c36b)
+- [Paid Position E-Commerce & Digital Marketing Executive Soho Market Boutique Dublin, Dublin Full-time, On-site 21 days ago](https://jobsireland.ie/search-jobs/description?what=analytics&jobId=c473d17c7a0b47b281ea4e103d167908)
 
 ## Page text
 --- page 1: https://jobsireland.ie/search-jobs/description?what=analytics&jobId=bfa5f683fa2e4aa991ce90071d2e0eeb ---
@@ -32,11 +27,17 @@ Discover Jobs
 Search
 More Options
 Select Filter
-18 Analytics Jobs Available
+13 Analytics Jobs Available
 Paid Position
 Business Analyst – Supply Chain Analytics & International Operations
 D & S ROE LTD.
 Dublin 24, Dublin 24
+Full-time, On-site
+13 days ago
+Paid Position
+E-commerce Executive
+PALTEL LIMITED
+X35 C973, Waterford
 Full-time, On-site
 6 days ago
 Paid Position
@@ -44,103 +45,67 @@ Digital Marketing Executive
 ATLAS LANGUAGE INSTITUTE LIMITED
 Dublin 2, Dublin 2
 Full-time, On-site
-3 days ago
+10 days ago
+Paid Position
+Marketing Executive – Digital and Social Media
+MWEDS GLOBAL ADVISORY LIMITED
+Limerick, Co. Limerick
+Full-time, On-site
+11 days ago
 Paid Position
 Brand Manager Radharc Concepts Limited
 RADHARC CONCEPTS LIMITED
 Galway, Co. Galway
 Full-time, On-site
-4 days ago
+11 days ago
 Paid Position
 Marketing Executive
 Bluestone Personnel Limited
 Drogheda, Co. Louth
 Full-time, On-site
-4 days ago
+11 days ago
 Paid Position
 Digital Marketing Executive
 OPUS WEB DESIGN LIMITED
 DUBLIN ROAD CAVAN, Cavan
 Full-time, Hybrid
-4 days ago
+11 days ago
 Paid Position
 Marketing Executive – Digital and Social Media
 MWEDS GLOBAL ADVISORY LIMITED
 Limerick, Co. Limerick
 Full-time, On-site
-4 days ago
-Paid Position
-Marketing Executive – Digital and Social Media
-MWEDS GLOBAL ADVISORY LIMITED
-Limerick, Co. Limerick
-Full-time, On-site
-10 days ago
+17 days ago
 Paid Position
 Annual Giving Data & Innovation Officer
 UCD Foundation
 Belfield, Dublin 4
 Full-time, Hybrid
-11 days ago
+18 days ago
 Paid Position
 Director of Media Relations and International Clients Manager
 North and West Coast Links
 Galway, Galway
 Full-time, On-site
-12 days ago
+19 days ago
 Paid Position
 Portfolio Analyst / Associate
 PIMCO (PGA Global Services LLC)
 Dublin 2, Dublin 2
 Full-time, On-site
-13 days ago
+20 days ago
 Paid Position
 E-Commerce & Digital Marketing Executive
 Soho Market Boutique
 Dublin, Dublin
 Full-time, On-site
-14 days ago
+21 days ago
 Paid Position
 Marketing Executive
 Temple Bar Barber Shop
 Dublin 2, Dublin
 Full-time, On-site
-18 days ago
-Paid Position
-Business Operations Specialist
-Family Carers Ireland
-Loughrea, Co. Galway
-Full-time, Hybrid
-24 days ago
-Paid Position
-Digital Marketing Executive
-Chlosin Publicis Ltd
-Dublin 12, Dublin 12
-Full-time, On-site
-24 days ago
-Paid Position
-Operations Executive & Business Development
-HATCHED LIMITED
-Dublin 8, Dublin 8
-Full-time, Hybrid
 25 days ago
-Paid Position
-Solution Architect — SAP BW/4HANA
-VJ Infotech Consulting Limited
-Dublin 14, Dublin 14
-Full-time, Hybrid
-25 days ago
-Paid Position
-Full-Stack Web & Software Developer
-BARRY O'REILLY CONSTRUCTION LIMITED
-N/A, Dublin
-Full-time, On-site
-26 days ago
-Paid Position
-Social Media Manager & Marketing Lead
-AI TOKENOMICS LIMITED
-Clonmel, Co. Tipperary
-Full-time, On-site
-26 days ago
 Apply
 Requires Sign In / Sign Up
 JOB-3009762 ( Paid Position )

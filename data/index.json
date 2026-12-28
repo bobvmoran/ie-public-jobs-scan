@@ -1,6 +1,6 @@
 {
-  "run_started": "2026-12-21T13:00:46+00:00",
-  "run_finished": "2026-12-21T13:07:05+00:00",
+  "run_started": "2026-12-28T14:21:16+00:00",
+  "run_finished": "2026-12-28T14:27:30+00:00",
   "page_file_pattern": "data/pages/<slug>.md",
   "sources": [
     {
@@ -11,8 +11,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 30,
-      "chars": 16590
+      "links_found": 28,
+      "chars": 16088
     },
     {
       "slug": "publicjobs-board-50",
@@ -22,8 +22,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 33,
-      "chars": 16157
+      "links_found": 36,
+      "chars": 16289
     },
     {
       "slug": "publicjobs-board-100",
@@ -33,8 +33,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 21,
-      "chars": 17951
+      "links_found": 23,
+      "chars": 17988
     },
     {
       "slug": "publicjobs-board-150",
@@ -44,8 +44,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 35,
-      "chars": 15785
+      "links_found": 31,
+      "chars": 16261
     },
     {
       "slug": "publicjobs-board-200",
@@ -55,8 +55,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 31,
-      "chars": 16847
+      "links_found": 32,
+      "chars": 16218
     },
     {
       "slug": "publicjobs-board-250",
@@ -66,8 +66,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 2,
-      "chars": 7155
+      "links_found": 8,
+      "chars": 9794
     },
     {
       "slug": "publicjobs-news",
@@ -88,8 +88,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 2,
-      "links_found": 8,
-      "chars": 5483
+      "links_found": 9,
+      "chars": 5675
     },
     {
       "slug": "hse-cork",
@@ -99,8 +99,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 2,
-      "links_found": 7,
-      "chars": 4456
+      "links_found": 6,
+      "chars": 4328
     },
     {
       "slug": "hse-clare",
@@ -110,8 +110,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 2,
-      "links_found": 4,
-      "chars": 5254
+      "links_found": 5,
+      "chars": 5318
     },
     {
       "slug": "hse-tipperary",
@@ -131,9 +131,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 1,
+      "pages_read": 2,
       "links_found": 2,
-      "chars": 2507
+      "chars": 4080
     },
     {
       "slug": "hse-mgmt-admin-ict",
@@ -142,9 +142,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 4,
-      "links_found": 25,
-      "chars": 10065
+      "pages_read": 3,
+      "links_found": 19,
+      "chars": 7642
     },
     {
       "slug": "hse-tech-transformation",
@@ -166,7 +166,7 @@
       "error": null,
       "pages_read": 1,
       "links_found": 3,
-      "chars": 14370
+      "chars": 14758
     },
     {
       "slug": "jobsireland-data",
@@ -176,8 +176,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 32,
-      "chars": 10536
+      "links_found": 33,
+      "chars": 9012
     },
     {
       "slug": "jobsireland-ict",
@@ -187,8 +187,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 7,
-      "chars": 2637
+      "links_found": 6,
+      "chars": 2547
     },
     {
       "slug": "jobsireland-digital",
@@ -198,8 +198,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 40,
-      "chars": 9162
+      "links_found": 34,
+      "chars": 8970
     },
     {
       "slug": "jobsireland-analytics",
@@ -209,8 +209,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 14,
-      "chars": 6979
+      "links_found": 9,
+      "chars": 6342
     },
     {
       "slug": "analytics-institute",
@@ -274,9 +274,9 @@
       "status": "ok",
       "http_status": 200,
       "error": null,
-      "pages_read": 8,
-      "links_found": 20,
-      "chars": 26311
+      "pages_read": 1,
+      "links_found": 4,
+      "chars": 3346
     },
     {
       "slug": "revenue",
@@ -363,19 +363,19 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 2,
-      "chars": 1383
+      "links_found": 4,
+      "chars": 1602
     },
     {
       "slug": "hiqa",
       "name": "HIQA careers",
       "url": "https://www.hiqa.ie/about-us/careers",
-      "status": "ok",
-      "http_status": 200,
-      "error": null,
-      "pages_read": 1,
-      "links_found": 11,
-      "chars": 2397
+      "status": "error",
+      "http_status": 503,
+      "error": "HTTP 503 (page not found or server error)",
+      "pages_read": 0,
+      "links_found": 0,
+      "chars": 0
     },
     {
       "slug": "dpc",
@@ -396,8 +396,8 @@
       "http_status": 200,
       "error": null,
       "pages_read": 1,
-      "links_found": 8,
-      "chars": 1940
+      "links_found": 11,
+      "chars": 2677
     },
     {
       "slug": "esb-ict",

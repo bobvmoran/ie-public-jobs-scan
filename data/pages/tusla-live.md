@@ -1,6 +1,6 @@
 # Tusla live jobs
 URL: https://tusla-candidate.thehirelab.com/livejobs
-Fetched: 2026-12-21T13:02:49+00:00
+Fetched: 2026-12-28T14:23:21+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
@@ -82,6 +82,10 @@ Location: Ireland
 Senior Social Work Practitioner Rolling Campaign 2027 Dublin Mid Leinster Region
 
 Location: A panel will be formed to fill existing and future vacancies for the role of Social Work Team Lead by Regional Network Panels. However, the initial assignment will be confirmed upon appointment. As this campaign is to fill vacancies within individual Regional Networks within the Dublin Mid Leinster Region, you will be required in your application questions to state the Regional Network of your preference.
+
+Special Care Multi-Task Attendant Children Special Care Residential Services
+
+Location: The current vacancy/vacancies is/are in: - Crannog Nua, Dublin - Ballydowd, Dublin - Coovagh House, Limerick However, the initial assignment will be confirmed upon appointment. A panel may be created from which permanent and specified purpose vacancies of full or part time duration will be filled.
 
 Professionally Qualified Social Worker Rolling Campaign 2027 Midwest Region
 

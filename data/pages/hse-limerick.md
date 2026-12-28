@@ -1,10 +1,11 @@
 # HSE jobs - Limerick
 URL: https://about.hse.ie/jobs/job-search/?county=Limerick
-Fetched: 2026-12-21T13:01:38+00:00
+Fetched: 2026-12-28T14:22:09+00:00
 Status: ok (HTTP 200), pages read: 2
 
 ## Job-like links
-- [Senior House Officer Paediatrics MW26G10](https://about.hse.ie/jobs/job-search/senior-house-officer-paediatrics-mw26g10/)
+- [Director of Nursing Band 4 HSEMW32426](https://about.hse.ie/jobs/job-search/director-of-nursing-band-4-hsemw32426/)
+- [Grade IV Assistant Staff Officer Mental Health Service Grád IV HSEMW26208](https://about.hse.ie/jobs/job-search/grade-iv-assistant-staff-officer-mental-health-service-grad-iv/)
 - [Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite, Grád VII HSEMW26206](https://about.hse.ie/jobs/job-search/grade-vii-integrated-healthcare-area-managers-office-oifig-bhainisteoir-an-cheantair-curam-slainte-comhthaite-grad-vii-hsemw26206/)
 - [Clinical Nurse Specialist Mental Health, CAMHS HSEMW26199](https://about.hse.ie/jobs/job-search/clinical-nurse-specialist-mental-health-camhs-hsemw26199/)
 - [Grade VII Human Resources Senior Executive Officer HSEMW32226](https://about.hse.ie/jobs/job-search/grade-vii-human-resources-senior-executive-officer-hsemw32226/)
@@ -37,34 +38,60 @@ County
 Contract type
 Health Region
 Reset results
-Showing 1 to 10 of 18 results
+Showing 1 to 10 of 20 results
 
 In:
 
 Limerick
-Senior House Officer Paediatrics MW26G10
+Staff Nurse - Oncology HSEMW32626
 
-Category: Medical and Dental
-
-County: Limerick
-
-Date posted: 18 December 2026
-:
-Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite, Grád VII HSEMW26206
-
-Category: Management/Admin/ICT
+Category: Nursing and Midwifery
 
 County: Tipperary (North), Limerick, Clare
 
-Date posted: 17 December 2026
+Date posted: 23 December 2026
 :
-Registrar Paediatrics MW26GD09
+Electrician, Acute Services HSEMW32526
+
+Category: General Support
+
+County: Limerick
+
+Date posted: 23 December 2026
+:
+SHO - Urology MW26CW02
 
 Advertisement Type: Internal and Confined competition
 
 Category: Medical and Dental
 
 County: Limerick
+
+Date posted: 23 December 2026
+:
+Director of Nursing Band 4 HSEMW32426
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 22 December 2026
+:
+Grade IV Assistant Staff Officer Mental Health Service Grád IV HSEMW26208
+
+Advertisement Type: Internal and Confined competition
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 21 December 2026
+:
+Grade VII, Integrated Healthcare Area Managers Office Oifig Bhainisteoir an Cheantair Cúram Sláinte Comhtháite, Grád VII HSEMW26206
+
+Category: Management/Admin/ICT
+
+County: Tipperary (North), Limerick, Clare
 
 Date posted: 17 December 2026
 :
@@ -99,30 +126,6 @@ Category: Health and Social Care Professionals
 County: Tipperary (North), Limerick, Clare
 
 Date posted: 15 December 2026
-:
-Counsellor/Therapist (Employee Assistance Programme) NRS15693
-
-Category: Health and Social Care Professionals
-
-County: Limerick, Kilkenny
-
-Date posted: 15 December 2026
-:
-Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189
-
-Category: Nursing and Midwifery
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 8 December 2026
-:
-Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198
-
-Category: Management/Admin/ICT
-
-County: Tipperary (North), Limerick, Clare
-
-Date posted: 30 November 2026
 :
 Previous
 Page
@@ -193,11 +196,27 @@ County
 Contract type
 Health Region
 Reset results
-Showing 11 to 19 of 19 results
+Showing 11 to 20 of 20 results
 
 In:
 
 Limerick
+Counsellor/Therapist (Employee Assistance Programme) NRS15693
+
+Category: Health and Social Care Professionals
+
+County: Limerick, Kilkenny
+
+Date posted: 15 December 2026
+:
+Clinical Nurse Manager 1 Placement Planning and Review Team Bainisteoir Altraí Cliniciúla 1 HSEMW26189
+
+Category: Nursing and Midwifery
+
+County: Tipperary (North), Limerick, Clare
+
+Date posted: 8 December 2026
+:
 Head of Service, Finance Ceann na Seirbhíse Airgeadais HSEMW26198
 
 Category: Management/Admin/ICT
@@ -205,14 +224,6 @@ Category: Management/Admin/ICT
 County: Tipperary (North), Limerick, Clare
 
 Date posted: 30 November 2026
-:
-Medical Scientist Staff Grade Histology HSEMW30926
-
-Category: Health and Social Care Professionals
-
-County: Limerick
-
-Date posted: 23 November 2026
 :
 Staff Bank Nurse HSE Mid West Health Region HSEMW27026 Amended
 

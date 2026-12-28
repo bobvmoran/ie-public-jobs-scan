@@ -1,10 +1,12 @@
 # Coimisiun na Mean vacancies
 URL: https://www.cnam.ie/about/careers/current-vacancies/
-Fetched: 2026-12-21T13:06:15+00:00
+Fetched: 2026-12-28T14:26:36+00:00
 Status: ok (HTTP 200), pages read: 1
 
 ## Job-like links
 - [Broadcasting, on-demand & digital](https://www.cnam.ie/industry-and-professionals/broadcasting-on-demand-digital/)
+- [Information Pack (PDF)](https://www.cnam.ie/app/uploads/2026/12/AP-Online-Safety-Technology-ENG.pdf)
+- [Information Pack (PDF)](https://www.cnam.ie/app/uploads/2026/12/AP-AI-and-Algorithmic-Systems-ENG.pdf)
 - [Research programme](https://www.cnam.ie/about/research/research-programme/)
 
 ## Page text
@@ -21,8 +23,20 @@ Industry & professionals
 You are here: About/ Careers/ Current vacancies 
 Current vacancies 
 
-There are currently no open roles at Coimisiún na Meán.
+Click on the role below to learn more.
 
+Assistant Director, Online Safety Technology
+
+Closing Date: 19 January 2027
+
+Information Pack (PDF)
+Apply now via CPL
+Assistant Director, AI & Algorithmac Systems
+
+Closing Date: 19 January 2027
+
+Information Pack (PDF)
+Apply now via CPL
 Equality, diversity & inclusion
 
 Coimisiún na Meán is an equal opportunities employer. We are committed to championing an inclusive and diverse workforce that reflects modern Ireland. We work to create a culture where everyone has equal access to opportunity and feels comfortable to be their authentic selves at work. Reasonable accommodations will be provided, if required, during the recruitment process. To discuss and request reasonable accommodations in confidence, please contact amckiernan@cnam.ie.
